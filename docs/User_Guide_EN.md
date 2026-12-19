@@ -143,3 +143,6 @@ and JSON only; there is no pickle or executable code loading.
 catalog; `server.py` local API/jobs; `web.html` browser interface; `exports.py`
 reports; `validation.py` evidence audit; `report.py` detailed PDF builder;
 `test_framework.py` regression tests.
+
+
+[English implementation report](https://zhenwenwan.github.io/Pages/Projects/PDetector/assets/PDetector_Implementation_Report.pdf) · [中文详细实现报告](https://zhenwenwan.github.io/Pages/Projects/PDetector/assets/PDetector_Implementation_Report_CN.pdf)

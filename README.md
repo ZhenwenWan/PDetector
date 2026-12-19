@@ -2,7 +2,7 @@
 
 **Closed-loop, model-based photodetector design and optimization in a local browser app.**
 
-[English project page](https://zhenwenwan.github.io/Pages/Projects/PDetector/index.html) · [中文项目介绍](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html) · [English guide](docs/User_Guide_EN.md) · [中文指南](docs/User_Guide_CN.md) · [Detailed report](output/pdf/PDetector_Framework_Implementation_Report.pdf)
+[English project page](https://zhenwenwan.github.io/Pages/Projects/PDetector/index.html) · [中文项目介绍](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html) · [English guide](docs/User_Guide_EN.md) · [中文指南](docs/User_Guide_CN.md) · [English report](output/pdf/PDetector_Framework_Implementation_Report.pdf) · [中文实现报告](output/pdf/PDetector_Framework_Implementation_Report_CN.pdf)
 
 PDetector connects a **simulator**, **physics-informed neural surrogate**, **calibrator**, and **inverse designer**. The current prototype represents a one-dimensional five-layer all-InP photodetector. Simulator-generated experiments close the loop between proposed design options and accepted model updates.
 

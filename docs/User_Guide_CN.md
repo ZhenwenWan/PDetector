@@ -82,3 +82,6 @@ validate 核查交付证据，复用已保存的八器件计时记录。数值�
 ## 8. 当前边界
 
 尚未进行真实器件实验验证。未实现异质结、隧穿、非局域雪崩、盖革/瞬态或二维/三维器件模型。集成离散度和搜索包络是启发式量。八个留出器件也用于更新版本的选择，最终性能需要额外独立测试集；尚未通过消融证明物理训练改善泛化。源代码保留历史一维与二维对照中的已知不一致，不将其宣称为通过。
+
+
+[English implementation report](https://zhenwenwan.github.io/Pages/Projects/PDetector/assets/PDetector_Implementation_Report.pdf) · [中文详细实现报告](https://zhenwenwan.github.io/Pages/Projects/PDetector/assets/PDetector_Implementation_Report_CN.pdf)

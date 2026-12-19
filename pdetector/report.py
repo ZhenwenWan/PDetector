@@ -27,14 +27,21 @@ def read(path):return json.loads(Path(path).read_text(encoding='utf-8'))
 def pct(x):return f'{100*x:.3f}%'
 
 
-def figures(meta,validation,fit,campaign):
-    FIG.mkdir(parents=True,exist_ok=True)
+def figures(meta,validation,fit,campaign,output=None,translate=None,font_file=None):
+    directory=Path(output) if output else FIG
+    directory.mkdir(parents=True,exist_ok=True)
     plt.rcParams.update({'font.family':'DejaVu Sans','font.size':9,'axes.spines.top':False,
         'axes.spines.right':False,'axes.labelcolor':NAVY,'text.color':NAVY,'axes.edgecolor':'#9ab0b9',
         'axes.prop_cycle':plt.cycler(color=[TEAL,GOLD,'#567fa7','#bc7667','#6c8c69','#8676a1','#b474a2','#495c6c'])})
     def finish(fig,name):
-        fig.tight_layout(pad=1.5);fig.savefig(FIG/(name+'.png'),dpi=220,bbox_inches='tight',facecolor='white')
-        fig.savefig(FIG/(name+'.svg'),bbox_inches='tight',facecolor='white');plt.close(fig)
+        if translate:
+            from matplotlib.text import Text
+            from matplotlib.font_manager import FontProperties
+            for item in fig.findobj(Text):
+                item.set_text(translate(item.get_text()))
+                if font_file:item.set_fontproperties(FontProperties(fname=str(font_file),size=item.get_fontsize(),weight=item.get_fontweight()))
+        fig.tight_layout(pad=1.5);fig.savefig(directory/(name+'.png'),dpi=220,bbox_inches='tight',facecolor='white')
+        fig.savefig(directory/(name+'.svg'),bbox_inches='tight',facecolor='white');plt.close(fig)
     fig,ax=plt.subplots(figsize=(9,3.8));ax.set(xlim=(0,10),ylim=(0,4));ax.axis('off')
     boxes=[(.1,2.4,'1 / SIMULATOR','Five-layer case\nNative coupled physics'),(2.6,2.4,'2 / SURROGATE','Whole-device dataset\nDiscrete PINN + validation'),(5.1,2.4,'3 / CALIBRATOR','Measured I-V + knowns\nInfer unknown options'),(7.6,2.4,'4 / INVERSE DESIGN','Target I-V + bounds\nPropose design options')]
     for x,y,title,body in boxes:
