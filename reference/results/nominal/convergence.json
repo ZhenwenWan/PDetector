@@ -1,0 +1,77 @@
+{
+  "positive_carriers": true,
+  "temperature_range_K": [
+    300.0,
+    303.0422403824243
+  ],
+  "current_mean_A_m2": -23956.85330198006,
+  "current_spread_A_m2": 0.0042607132309058215,
+  "current_relative_spread": 1.77849440606017e-07,
+  "heat_integrals_W_m2": {
+    "joule": 2064958.1566526843,
+    "recombination": 234.15668206016846,
+    "external": 0.0,
+    "total": 2040541.8583490166
+  },
+  "heat_outflow_W_m2": [
+    0.0,
+    2040541.8583366731
+  ],
+  "lattice_balance_W_m2": -1.2343516573309898e-05,
+  "lattice_balance_relative": 6.0491366657368756e-12,
+  "lattice_balance_enforced": true,
+  "gauss_balance_C_m2": 4.751023107299425e-14,
+  "carrier_balance_A_m2": [
+    1.1521362466737628e-05,
+    3.3614887797739357e-06
+  ],
+  "electrical_work_W_m2": 2064958.1566526843,
+  "closure": "steady reduced JE + (Eg + 3kBT)(R_SRH - G_avalanche) + (h nu - Eg)G_opt",
+  "reverse_bias_V": 85.0,
+  "optical_power_W": 1e-05,
+  "current_A": -1.6934101725741506e-05,
+  "terminal_input_W": 0.0014393986466880282,
+  "peak_field_V_m": 43655126.07170103,
+  "avalanche_pairs_per_s": 80115667120093.3,
+  "absorbed_pairs_per_s": 28191052778239.17,
+  "optical_excess_heat_W": 9.043380134403835e-07,
+  "avalanche_pair_energy_W": -1.832871787887228e-05,
+  "semiconductor": "all InP, complete ionization, Boltzmann; local-field avalanche; no nonlocal, tunneling or transient response",
+  "converged": true,
+  "iterations": 4,
+  "tolerance": 1e-11,
+  "history": [
+    {
+      "iteration": 0,
+      "residual": 0.005720561000596487,
+      "l2": 0.024972513599624872,
+      "step": 1.0
+    },
+    {
+      "iteration": 1,
+      "residual": 0.0035978948539760478,
+      "l2": 0.006431052455313927,
+      "step": 1.0
+    },
+    {
+      "iteration": 2,
+      "residual": 1.947483109039629e-05,
+      "l2": 6.905249743562594e-05,
+      "step": 1.0
+    },
+    {
+      "iteration": 3,
+      "residual": 6.801940603514552e-09,
+      "l2": 3.020005526801476e-08,
+      "step": 1.0
+    },
+    {
+      "iteration": 4,
+      "residual": 7.947013986086499e-13,
+      "l2": 4.893164296813964e-12
+    }
+  ],
+  "seconds": 0.4974469000007957,
+  "nodes": 417,
+  "maximum_residual": 7.947013986086499e-13
+}

@@ -1,0 +1,21 @@
+{
+  "status": "Literature-informed illustrative reference; no device-specific measurement fit",
+  "consulted": "2026-12-18",
+  "sources": [
+    {"id": "ioffe_basic", "title": "Ioffe Institute: InP basic parameters", "url": "https://www.ioffe.ru/SVA/NSM/Semicond/InP/basic.html", "used_for": "Relative permittivity 12.5"},
+    {"id": "ioffe_thermal", "title": "Ioffe Institute: InP thermal properties", "url": "https://www.ioffe.ru/SVA/NSM/Semicond/InP/thermal.html", "used_for": "Room-temperature thermal conductivity 68 W/(m K); the T^-1 extension is an explicit modeling assumption"},
+    {"id": "ioffe_electrical", "title": "Ioffe Institute: InP electrical properties", "url": "https://www.ioffe.ru/SVA/NSM/Semicond/InP/electric.html", "used_for": "Low-field mobility starting scales and near-room-temperature powers"},
+    {"id": "ioffe_bands", "title": "Ioffe Institute: InP band structure", "url": "https://www.ioffe.ru/SVA/NSM/Semicond/InP/bandstr.html", "used_for": "Intrinsic density and temperature-dependent bandgap, inherited from APD1DSolver"},
+    {"id": "quay", "title": "R. Quay: Impact Ionization for the Drift-Diffusion Transport Model, Table 3.29", "url": "https://www.iue.tuwien.ac.at/phd/quay/node45.html", "used_for": "Local current-driven avalanche and measured InP coefficient sets at 298, 373, 398, 448 K; log-prefactor/linear-critical-field interpolation is a stated implementation choice"},
+    {"id": "petticrew", "title": "Petticrew et al.: Modeling temperature dependent avalanche characteristics of InP", "url": "https://eprints.whiterose.ac.uk/id/eprint/152395/16/08873622.pdf", "used_for": "Reported 300 K saturation velocity scales 6.8e4 and 7.0e4 m/s; this release uses a simple soft-saturation law, not that paper's Monte Carlo model"},
+    {"id": "verghese", "title": "Verghese et al.: Arrays of InP-based Avalanche Photodiodes for Photon Counting, IEEE JSTQE 13(4), 2007", "url": "https://sites.williams.edu/materials/files/2019/10/KEJ05_arrays_InP_APDs.pdf", "used_for": "Micrometer-scale InP multiplication layers and heavy contact/light multiplication doping are literature scale checks; the present five-layer geometry is a separate synthetic all-InP design"},
+    {"id": "comsol", "title": "COMSOL 6.3: Nonisothermal Models", "url": "https://doc.comsol.com/6.3/doc/com.comsol.help.semicond/semicond_ug_modeling.5.18.html", "used_for": "Scope of the simplified local heat closure; avalanche pair-energy cost follows the project's stated reduced energy convention"}
+  ],
+  "explicit_design_assumptions": [
+    "All five semiconductor regions are InP; the thin transition grades doping rather than composition",
+    "The 100 um substrate is an explicitly thinned device assumption, not a quoted commercial wafer specification",
+    "30 um optical/electrical diameter, 800 nm light, 30% reflection, absorption coefficient 1e6/m, no interference",
+    "20 ns SRH lifetimes, complete ionization, Boltzmann statistics and ideal electrical contacts",
+    "No fitted tunneling, surface current, dead space, hot-carrier energy or Geiger/quenching circuit"
+  ]
+}

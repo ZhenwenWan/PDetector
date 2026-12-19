@@ -1,0 +1,30 @@
+{
+  "framework": "PDetector",
+  "recorded_utc": "2026-12-19T17:38:07.139608+00:00",
+  "method": "Native Chrome UI via Computer Use; visual and accessibility observations, not simulated browser claims.",
+  "observations": {
+    "nominal_simulator_run": "Eight converged points, zero failures, 16.934 uA at 85 V, I-V and electric-field depth charts displayed.",
+    "PINN_prediction": "Completed with PINN engine and plotted current curve.",
+    "PINN_training": "Completed from the delivered dataset in the browser; displayed held-out acceptance passed and training loss charts.",
+    "calibrator": "Delivered example fit completed with identified status, scale 1.034290, weighted residuals and native recheck plotted.",
+    "inverse_designer": "Delivered target loaded; three-experiment campaign reopened, target met at 0.101% RMS, 209 candidates, v2 accepted; rejected trials visible.",
+    "history": "Completed simulator result reopened after page reload; bias and field selectors displayed.",
+    "report": "Header link opened the 19-page PDF in a separate Chrome tab."
+  },
+  "successful_job_ids": {
+    "solve": "d8f68431683444a993bd970e703cc386",
+    "predict": "2283c1b207da45228267032ed49e398e",
+    "calibrate": "bc03e54572684ed9913d28d697a72523",
+    "train": "42f31778598e443fbcde93dad85bce71"
+  },
+  "browser_trained_model_error": {
+    "rms_relative": 0.016319541541259138,
+    "maximum_relative": 0.0461252278096107
+  },
+  "issues_fixed": [
+    "Automatically select a delivered model when no prior selection exists.",
+    "Retry transient Windows file locks during atomic catalog writes.",
+    "Limit inline numerical preview size; retain complete fields in downloadable JSON."
+  ],
+  "scope": "Dataset generation and iterative inverse execution were exercised by CLI/backend evidence; browser controls, training, prediction, calibration, simulator, persisted campaign viewing and report link were exercised directly."
+}

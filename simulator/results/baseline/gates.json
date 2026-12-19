@@ -1,0 +1,614 @@
+[
+  {
+    "suite": "Reference",
+    "name": "Ionization SI table mismatch",
+    "value": 8.881784197001252e-16,
+    "limit": 1e-12,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Zero-field avalanche coefficient",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "m^-1",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Uniform-field independent avalanche BVP",
+    "value": 3.389118652386003e-09,
+    "limit": 1e-07,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Illuminated current relative spread",
+    "value": 1.1044281438953222e-05,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Illuminated species balance",
+    "value": 8.143971229090824e-15,
+    "limit": 1e-10,
+    "unit": "A",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Illuminated lattice balance",
+    "value": 6.0491366657368756e-12,
+    "limit": 2e-06,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Nominal residual",
+    "value": 7.947013986086499e-13,
+    "limit": 1e-11,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Positive n and p",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Avalanche multiplication below unity",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Avalanche gain less than 1.05",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Equilibrium absolute terminal face current",
+    "value": 4.99273336177042e-15,
+    "limit": 1e-11,
+    "unit": "A",
+    "passed": true,
+    "interpretation": "Use an absolute floor near equilibrium; sub-floor dark-current digits are unresolved"
+  },
+  {
+    "suite": "Reference",
+    "name": "Equilibrium lattice deviation",
+    "value": 5.684341886080802e-14,
+    "limit": 1e-07,
+    "unit": "K",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Beer-Lambert photon budget",
+    "value": 2.220446049250313e-16,
+    "limit": 1e-12,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Avalanche conservative projection",
+    "value": 2.220446049250313e-16,
+    "limit": 1e-12,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Avalanche energy has wrong sign",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "W/m3",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Independent depletion solve residual",
+    "value": 2.2e-15,
+    "limit": 1e-05,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Depletion peak-field disagreement",
+    "value": 0.00047152502793712525,
+    "limit": 0.08,
+    "unit": "",
+    "passed": true,
+    "interpretation": "Approximate physical cross-check; neglects mobile carriers and optical space charge"
+  },
+  {
+    "suite": "Reference",
+    "name": "Finest mesh current change",
+    "value": 0.0003099872927878611,
+    "limit": 0.015,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Finest mesh field change",
+    "value": 1.3312845339008561e-05,
+    "limit": 0.01,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Finest mesh temperature change",
+    "value": 0.0009422544696917612,
+    "limit": 0.1,
+    "unit": "K",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "isothermal current conservation",
+    "value": 1.1260851160258552e-07,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "both_fixed current conservation",
+    "value": 1.8630671104248864e-07,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "both_fixed heat balance",
+    "value": 1.2800190763648968e-10,
+    "limit": 2e-06,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "robin_package current conservation",
+    "value": 4.3150529294568343e-07,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "robin_package heat balance",
+    "value": 2.5974141387147725e-10,
+    "limit": 2e-06,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "frozen_ionization current conservation",
+    "value": 9.975023347581131e-08,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "frozen_ionization heat balance",
+    "value": 3.470914912880362e-14,
+    "limit": 2e-06,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "ambient_320K current conservation",
+    "value": 2.173407190496899e-07,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "ambient_320K heat balance",
+    "value": 1.1674749379597168e-12,
+    "limit": 2e-06,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "ionization_minus10pct current conservation",
+    "value": 2.873184924562814e-07,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "ionization_minus10pct heat balance",
+    "value": 6.280195264536871e-14,
+    "limit": 2e-06,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "ionization_plus10pct current conservation",
+    "value": 1.7160591640246685e-07,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "ionization_plus10pct heat balance",
+    "value": 3.377131359713824e-13,
+    "limit": 2e-06,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Power sweep current conservation",
+    "value": 1.7382963024001755e-06,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Power sweep heat balance",
+    "value": 1.3408301076096368e-10,
+    "limit": 2e-06,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Power controls current conservation",
+    "value": 6.772875058999695e-06,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "Reference",
+    "name": "Thermal power response absent",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "K",
+    "passed": true,
+    "interpretation": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Equilibrium current",
+    "value": 4.363516957280107e-07,
+    "limit": 0.0001,
+    "unit": "A/m2",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Equilibrium lattice temperature",
+    "value": 5.684341886080802e-14,
+    "limit": 1e-07,
+    "unit": "K",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Equilibrium mass action",
+    "value": 1.8185453143360064e-13,
+    "limit": 1e-08,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Exact fixed current",
+    "value": 1.6431300764452317e-14,
+    "limit": 1e-08,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Exact fixed temperature",
+    "value": 2.2168933355715126e-12,
+    "limit": 2e-06,
+    "unit": "K",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Exact fixed heat balance",
+    "value": 6.687402832054891e-12,
+    "limit": 1e-07,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Exact robin current",
+    "value": 1.6209256159527285e-14,
+    "limit": 1e-08,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Exact robin temperature",
+    "value": 6.752998160663992e-11,
+    "limit": 2e-06,
+    "unit": "K",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Exact robin heat balance",
+    "value": 3.717453672479323e-11,
+    "limit": 1e-07,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Exact stretched current",
+    "value": 1.4210854715202004e-14,
+    "limit": 1e-08,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Exact stretched temperature",
+    "value": 6.752998160663992e-11,
+    "limit": 2e-06,
+    "unit": "K",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Exact stretched heat balance",
+    "value": 3.717453672479323e-11,
+    "limit": 1e-07,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Manufactured potential order deficit",
+    "value": 0.0,
+    "limit": 0.15,
+    "unit": "",
+    "passed": true,
+    "notes": "Requires final order >= 1.85"
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Manufactured electron order deficit",
+    "value": 0.0,
+    "limit": 0.15,
+    "unit": "",
+    "passed": true,
+    "notes": "Requires final order >= 1.85"
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Manufactured hole order deficit",
+    "value": 0.0,
+    "limit": 0.15,
+    "unit": "",
+    "passed": true,
+    "notes": "Requires final order >= 1.85"
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Manufactured temperature order deficit",
+    "value": 0.0,
+    "limit": 0.15,
+    "unit": "",
+    "passed": true,
+    "notes": "Requires final order >= 1.85"
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Stretched manufactured worst relative L2",
+    "value": 0.00014470208636238298,
+    "limit": 0.002,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Coupled Jacobian directional error",
+    "value": 4.951425159237397e-10,
+    "limit": 2e-06,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Temperature-to-electrical coupling absent",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Biased junction current conservation",
+    "value": 7.160172109230619e-11,
+    "limit": 0.0001,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Biased junction heat balance",
+    "value": 5.284728486967604e-08,
+    "limit": 2e-05,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Biased junction carriers positive",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Junction finest current mesh change",
+    "value": 4.681588550592419e-05,
+    "limit": 0.001,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Junction finest field mesh change",
+    "value": 0.0004842817161589963,
+    "limit": 0.002,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Junction carrier mesh log10 RMS",
+    "value": 4.567385985851064e-05,
+    "limit": 0.01,
+    "unit": "decades",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Self-heated resistor current conservation",
+    "value": 5.376127047732448e-14,
+    "limit": 1e-05,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Self-heated resistor heat balance",
+    "value": 1.96480038866774e-14,
+    "limit": 1e-07,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Self-heating effect below 1 percent",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Finest current mesh change",
+    "value": 1.1087746326632342e-06,
+    "limit": 0.0002,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Finest peak temperature mesh change",
+    "value": 1.045179942593677e-08,
+    "limit": 0.01,
+    "unit": "K",
+    "passed": true,
+    "notes": ""
+  },
+  {
+    "suite": "APD1DSolver",
+    "name": "Nonconverged solution accepted",
+    "value": 0.0,
+    "limit": 0.0,
+    "unit": "",
+    "passed": true,
+    "notes": ""
+  }
+]

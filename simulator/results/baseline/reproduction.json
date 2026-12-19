@@ -1,0 +1,86 @@
+{
+  "recorded_utc": "2026-12-19T12:22:41.779232+00:00",
+  "reproduced_expected_status": true,
+  "returncodes": {
+    "regression": 0,
+    "reference": 0,
+    "apd1dsolver": 0,
+    "fvm": 2
+  },
+  "summary": {
+    "regression_tests": "24 passed",
+    "coupled_gates": "31/31",
+    "reference_gates": "37/37",
+    "legacy_numerical_verification": true,
+    "legacy_self_refinement": true,
+    "legacy_1d_vs_2d_agreement": false
+  },
+  "cases_and_criteria": "gates.json retains each case name, numerical value, acceptance limit, unit and pass status; exact per-suite validation JSON retains references and detailed cases.",
+  "references": [
+    "reference/sources.json",
+    "reference/validation.py (independent depletion and avalanche BVP)",
+    "apd1dsolver/validation.py (manufactured solution, resistor limits and refinement)",
+    "fvm_carriers_1d/validation.py (analytic limits, refinement and archived 2D central profile)"
+  ],
+  "legacy_failed_criterion": {
+    "potential_RMSE_V": 0.0012468656586370446,
+    "potential_max_error_V": 0.004560646203980945,
+    "field_relative_L2": [
+      0.0016543533743241107,
+      0.012213557619753675,
+      0.00890540669626713
+    ],
+    "carrier_log10_RMSE_decades": [
+      3.4981456956957873,
+      0.07015998099666744
+    ],
+    "carrier_max_log10_error_decades": [
+      8.029385531924177,
+      0.41213190234572217
+    ],
+    "agreement_gate": {
+      "potential_RMSE_le_0_01V": true,
+      "electron_log_RMSE_le_0_1dec": false,
+      "hole_log_RMSE_le_0_1dec": true
+    },
+    "agreement_passed": false
+  },
+  "untested": [
+    "Experimental I-V validation",
+    "Heterojunction offsets/material interfaces",
+    "Nonlocal avalanche, tunneling, Geiger/transient response",
+    "Mesh independence over the full configurable domain",
+    "Absolute dark current below its numerical floor",
+    "Global calibration uniqueness",
+    "Animation render/media verification was not part of this numerical reproduction"
+  ],
+  "source_sha256": {
+    "reference\\bias_audit.py": "6a9a1915c4574174c478faa911fa7a3ae87d31d75901906840c9c704051d26c6",
+    "reference\\finalize.py": "e309f77de986f8e2603454b26c2e560cd9ceb7d8aebb0bf287f91d14cebc7ac9",
+    "reference\\model.py": "4748c7e15a4f5b028db3bec7b71dbcf9e1cc53616d2b0c21510d8ff1e61a9c14",
+    "reference\\report.py": "d8b011f72c6c5b7abb8fcbe3c16ec331b634019b7700550769824932f330e404",
+    "reference\\test_reference.py": "3353368e5d3177ee879732fa51e6badb058bd48f945b0ed8afc42dee2a434b19",
+    "reference\\validation.py": "8451039414513d47ef83d2bc59663c6c3c80bc86ea3af6f4cf6d6bc1fb22f4cb",
+    "reference\\__init__.py": "f7b337ffddf7e2355a3baa1bb26f76fd3e70849b0e3d0314380ebd521f1856e3",
+    "reference\\__main__.py": "8c26f9d4a1683b8e2d5f72253f4155fd6167c6e68ba6b005ceb992fdf3d4b4ef",
+    "apd1dsolver\\cases.py": "2e01a57cfbee4750eb46daac2d9307273c51f07e105b8abed6b4f5d06286a0a1",
+    "apd1dsolver\\report.py": "1c270d6740c7ae7a5c727262a89cc131c3c2535780e0eb2dc5ee3b56b995c281",
+    "apd1dsolver\\solver.py": "c1fef10cf8e51d0d72433c9fc5cbfe0b19c5837edba6383135e5e78c36102d7e",
+    "apd1dsolver\\test_solver.py": "ce2ba5f601574541a93a2588d1f26e151af179c8e7054802f9bb391aee0cf871",
+    "apd1dsolver\\validation.py": "0b341ae6ce401b24679754504cb1ca39ec50695c552276e655c517560b3b37fc",
+    "apd1dsolver\\__init__.py": "ae39a858a4ed235f00c83f92328df6c9388fde75770ba66a6e02589e05618a85",
+    "apd1dsolver\\__main__.py": "0a283b588458225cfe07d3115c6752f46255fcf45a865f55eeb8daa6e25ecbf2",
+    "fvm_carriers_1d\\reference.py": "7a17dcec280c08926cafd20077684f2b35573fd6d1db7624f964a99692e2ea1a",
+    "fvm_carriers_1d\\report.py": "465cdf578ed40b0c49ae7933246879323249badca8c662a4e1ba1b3c7f462efc",
+    "fvm_carriers_1d\\solver.py": "d93e5f33fb2fc2029eb5504d33f94d23d8936e3706abf355ece3dd40fafc21c9",
+    "fvm_carriers_1d\\test_solver.py": "6b32ec3ba878315c7e597e3ea13324954b94c009f196e8e3c7160ae531141c3a",
+    "fvm_carriers_1d\\validation.py": "4be7baffbd36d1a857f14862759538fcfc8f80b0b0496f302cf5ef14177a4143",
+    "fvm_carriers_1d\\vtu_reader.py": "4793c53fc443548283069413960ea3d21ac6490fe3bebc32823a4a89cfeeb7df",
+    "fvm_carriers_1d\\__init__.py": "ba6d9da24fa50f465c00f87b27d3fbc5e847de9115f2bbcb855453c242ac5e83",
+    "fvm_carriers_1d\\__main__.py": "29233c03fbb49fa95c8b04d1325fe822e64287d19bd3d07cb636f237cf627743"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  }
+}

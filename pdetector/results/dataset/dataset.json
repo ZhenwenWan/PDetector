@@ -1,0 +1,327 @@
+{
+  "format": 1,
+  "framework": "PDetector",
+  "solver_fingerprint": "b11e88d8fd8024a57ef9735c63284ee7642232b11bac57e8c1238302ef2bc551",
+  "base_config": {
+    "p_contact_um": 0.2,
+    "p_layer_um": 0.6,
+    "transition_um": 0.08,
+    "n_layer_um": 1.2,
+    "substrate_um": 100.0,
+    "p_contact_cm3": 2e+17,
+    "p_layer_cm3": 1e+16,
+    "n_layer_cm3": 1000000000000000.0,
+    "substrate_cm3": 1e+17,
+    "interface_smoothing_um": 0.015,
+    "diameter_um": 30.0,
+    "wavelength_nm": 800.0,
+    "absorption_m_inv": 1000000.0,
+    "reflectance": 0.3,
+    "optical_power_W": 1e-05,
+    "ambient_K": 300.0,
+    "mesh_factor": 1,
+    "avalanche": true,
+    "ionization_law": "quay_temperature_table",
+    "ionization_scale": 1.0,
+    "saturation": true,
+    "electron_vsat_m_s": 68000.0,
+    "hole_vsat_m_s": 70000.0,
+    "thermal_option": "substrate_sink",
+    "heat_transfer_W_m2K": 200000.0,
+    "isothermal": false,
+    "material": {},
+    "voltages_V": [
+      0.0,
+      20.0,
+      40.0,
+      60.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0
+    ]
+  },
+  "domain": {
+    "n_layer_um": [
+      1.1,
+      1.3
+    ],
+    "ionization_scale": [
+      0.9,
+      1.1
+    ]
+  },
+  "created_utc": "2026-12-19T16:49:16.552523+00:00",
+  "train": [
+    {
+      "id": 0,
+      "features": [
+        0.0,
+        0.0
+      ],
+      "file": "train/0000.json"
+    },
+    {
+      "id": 1,
+      "features": [
+        0.0,
+        0.25
+      ],
+      "file": "train/0001.json"
+    },
+    {
+      "id": 2,
+      "features": [
+        0.0,
+        0.5
+      ],
+      "file": "train/0002.json"
+    },
+    {
+      "id": 3,
+      "features": [
+        0.0,
+        0.75
+      ],
+      "file": "train/0003.json"
+    },
+    {
+      "id": 4,
+      "features": [
+        0.0,
+        1.0
+      ],
+      "file": "train/0004.json"
+    },
+    {
+      "id": 5,
+      "features": [
+        0.25,
+        0.0
+      ],
+      "file": "train/0005.json"
+    },
+    {
+      "id": 6,
+      "features": [
+        0.25,
+        0.25
+      ],
+      "file": "train/0006.json"
+    },
+    {
+      "id": 7,
+      "features": [
+        0.25,
+        0.5
+      ],
+      "file": "train/0007.json"
+    },
+    {
+      "id": 8,
+      "features": [
+        0.25,
+        0.75
+      ],
+      "file": "train/0008.json"
+    },
+    {
+      "id": 9,
+      "features": [
+        0.25,
+        1.0
+      ],
+      "file": "train/0009.json"
+    },
+    {
+      "id": 10,
+      "features": [
+        0.5,
+        0.0
+      ],
+      "file": "train/0010.json"
+    },
+    {
+      "id": 11,
+      "features": [
+        0.5,
+        0.25
+      ],
+      "file": "train/0011.json"
+    },
+    {
+      "id": 12,
+      "features": [
+        0.5,
+        0.5
+      ],
+      "file": "train/0012.json"
+    },
+    {
+      "id": 13,
+      "features": [
+        0.5,
+        0.75
+      ],
+      "file": "train/0013.json"
+    },
+    {
+      "id": 14,
+      "features": [
+        0.5,
+        1.0
+      ],
+      "file": "train/0014.json"
+    },
+    {
+      "id": 15,
+      "features": [
+        0.75,
+        0.0
+      ],
+      "file": "train/0015.json"
+    },
+    {
+      "id": 16,
+      "features": [
+        0.75,
+        0.25
+      ],
+      "file": "train/0016.json"
+    },
+    {
+      "id": 17,
+      "features": [
+        0.75,
+        0.5
+      ],
+      "file": "train/0017.json"
+    },
+    {
+      "id": 18,
+      "features": [
+        0.75,
+        0.75
+      ],
+      "file": "train/0018.json"
+    },
+    {
+      "id": 19,
+      "features": [
+        0.75,
+        1.0
+      ],
+      "file": "train/0019.json"
+    },
+    {
+      "id": 20,
+      "features": [
+        1.0,
+        0.0
+      ],
+      "file": "train/0020.json"
+    },
+    {
+      "id": 21,
+      "features": [
+        1.0,
+        0.25
+      ],
+      "file": "train/0021.json"
+    },
+    {
+      "id": 22,
+      "features": [
+        1.0,
+        0.5
+      ],
+      "file": "train/0022.json"
+    },
+    {
+      "id": 23,
+      "features": [
+        1.0,
+        0.75
+      ],
+      "file": "train/0023.json"
+    },
+    {
+      "id": 24,
+      "features": [
+        1.0,
+        1.0
+      ],
+      "file": "train/0024.json"
+    }
+  ],
+  "heldout": [
+    {
+      "id": 0,
+      "features": [
+        0.5333627978712329,
+        0.5436261716250181
+      ],
+      "file": "heldout/0000.json"
+    },
+    {
+      "id": 1,
+      "features": [
+        0.8058916708829997,
+        0.10043815454692544
+      ],
+      "file": "heldout/0001.json"
+    },
+    {
+      "id": 2,
+      "features": [
+        0.10428041662767053,
+        0.7055091609941846
+      ],
+      "file": "heldout/0002.json"
+    },
+    {
+      "id": 3,
+      "features": [
+        0.1804548467896212,
+        0.7887750699032946
+      ],
+      "file": "heldout/0003.json"
+    },
+    {
+      "id": 4,
+      "features": [
+        0.8915088685564225,
+        0.13968596312079795
+      ],
+      "file": "heldout/0004.json"
+    },
+    {
+      "id": 5,
+      "features": [
+        0.6861113974273514,
+        0.4552060209690294
+      ],
+      "file": "heldout/0005.json"
+    },
+    {
+      "id": 6,
+      "features": [
+        0.37236631532820674,
+        0.9691638713220693
+      ],
+      "file": "heldout/0006.json"
+    },
+    {
+      "id": 7,
+      "features": [
+        0.45886732362709043,
+        0.29178064202560094
+      ],
+      "file": "heldout/0007.json"
+    }
+  ],
+  "excluded": [],
+  "split": "Entire configurations; all voltage points stay within one split",
+  "seconds": 486.0789039999945,
+  "complete": true
+}

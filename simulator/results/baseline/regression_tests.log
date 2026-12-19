@@ -1,0 +1,29 @@
+test_biased_junction_srh_current_conservation (fvm_carriers_1d.test_solver.SolverTests.test_biased_junction_srh_current_conservation) ... ok
+test_exact_biased_constant_density_current (fvm_carriers_1d.test_solver.SolverTests.test_exact_biased_constant_density_current) ... ok
+test_manufactured_solution_second_order (fvm_carriers_1d.test_solver.SolverTests.test_manufactured_solution_second_order) ... ok
+test_sg_equilibrium_identity_and_cutoff_continuity (fvm_carriers_1d.test_solver.SolverTests.test_sg_equilibrium_identity_and_cutoff_continuity) ... ok
+test_srh_jacobian_directional_finite_difference (fvm_carriers_1d.test_solver.SolverTests.test_srh_jacobian_directional_finite_difference) ... ok
+test_uniform_neutral_and_insulating_half_control_volume (fvm_carriers_1d.test_solver.SolverTests.test_uniform_neutral_and_insulating_half_control_volume) ... ok
+test_continuum_four_field_second_order (apd1dsolver.test_solver.CoupledSolverTests.test_continuum_four_field_second_order) ... ok
+test_exact_self_heating_and_current (apd1dsolver.test_solver.CoupledSolverTests.test_exact_self_heating_and_current) ... ok
+test_external_pair_generation_sign_and_charge_conservation (apd1dsolver.test_solver.CoupledSolverTests.test_external_pair_generation_sign_and_charge_conservation) ... ok
+test_independent_jacobian_direction (apd1dsolver.test_solver.CoupledSolverTests.test_independent_jacobian_direction) ... ok
+test_insulated_end_exact_heat_solution (apd1dsolver.test_solver.CoupledSolverTests.test_insulated_end_exact_heat_solution) ... ok
+test_invalid_inputs_and_thermal_gauge (apd1dsolver.test_solver.CoupledSolverTests.test_invalid_inputs_and_thermal_gauge) ... ok
+test_junction_pair_balance_and_current (apd1dsolver.test_solver.CoupledSolverTests.test_junction_pair_balance_and_current) ... ok
+test_nonconvergence_is_explicit (apd1dsolver.test_solver.CoupledSolverTests.test_nonconvergence_is_explicit) ... ok
+test_temperature_feedback_reduces_resistor_current (apd1dsolver.test_solver.CoupledSolverTests.test_temperature_feedback_reduces_resistor_current) ... ok
+test_zero_bias_built_in_equilibrium (apd1dsolver.test_solver.CoupledSolverTests.test_zero_bias_built_in_equilibrium) ... ok
+test_depletion_independent_equations_close (reference.test_reference.ReferenceTests.test_depletion_independent_equations_close) ... ok
+test_five_layers_and_nested_mesh (reference.test_reference.ReferenceTests.test_five_layers_and_nested_mesh) ... ok
+test_independent_avalanche_limit_including_equal_coefficients (reference.test_reference.ReferenceTests.test_independent_avalanche_limit_including_equal_coefficients) ... ok
+test_invalid_reference_parameters_are_rejected (reference.test_reference.ReferenceTests.test_invalid_reference_parameters_are_rejected) ... ok
+test_photon_budget_matches_analytic_absorption (reference.test_reference.ReferenceTests.test_photon_budget_matches_analytic_absorption) ... ok
+test_reverse_bias_is_cathode_high_with_builtin_offset (reference.test_reference.ReferenceTests.test_reverse_bias_is_cathode_high_with_builtin_offset) ... ok
+test_saturated_drift_speed_has_expected_bound (reference.test_reference.ReferenceTests.test_saturated_drift_speed_has_expected_bound) ... ok
+test_tabulated_ionization_and_temperature_direction (reference.test_reference.ReferenceTests.test_tabulated_ionization_and_temperature_direction) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 4.580s
+
+OK

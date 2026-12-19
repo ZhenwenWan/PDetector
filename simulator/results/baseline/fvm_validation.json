@@ -1,0 +1,1321 @@
+{
+  "subtask": "Independent 1D Poisson/SG FVM",
+  "numerical_verification": {
+    "uniform_relative_error": 6.537845315129646e-16,
+    "biased_linear_field_error": 1.734723475976807e-18,
+    "analytic_current_A_cm2": -0.0006562871862374316,
+    "analytic_current_relative_error": 2.5936776559072127e-14,
+    "manufactured_cases": [
+      {
+        "nodes": 41,
+        "errors": {
+          "potential_RMSE_V": 1.1279990846261461e-05,
+          "potential_max_error_V": 1.595232321057946e-05,
+          "field_relative_L2": [
+            0.0005142055965635826,
+            0.00012022410364480572,
+            8.203159630673277e-05
+          ],
+          "carrier_log10_RMSE_decades": [
+            4.836570138591058e-05,
+            3.7705929527142945e-05
+          ],
+          "carrier_max_log10_error_decades": [
+            8.159302318944128e-05,
+            6.112148184556077e-05
+          ],
+          "agreement_gate": {
+            "potential_RMSE_le_0_01V": true,
+            "electron_log_RMSE_le_0_1dec": true,
+            "hole_log_RMSE_le_0_1dec": true
+          },
+          "agreement_passed": true
+        },
+        "maximum_residual": 1.2385056501008958e-16
+      },
+      {
+        "nodes": 81,
+        "errors": {
+          "potential_RMSE_V": 2.819345223465046e-06,
+          "potential_max_error_V": 3.9871580355781144e-06,
+          "field_relative_L2": [
+            0.00012852165505356013,
+            2.9964851893574353e-05,
+            2.0502541319357392e-05
+          ],
+          "carrier_log10_RMSE_decades": [
+            1.2054428993530862e-05,
+            9.422893001975166e-06
+          ],
+          "carrier_max_log10_error_decades": [
+            2.0339128383284333e-05,
+            1.5271920522863525e-05
+          ],
+          "agreement_gate": {
+            "potential_RMSE_le_0_01V": true,
+            "electron_log_RMSE_le_0_1dec": true,
+            "hole_log_RMSE_le_0_1dec": true
+          },
+          "agreement_passed": true
+        },
+        "maximum_residual": 2.5259000453924777e-16
+      },
+      {
+        "nodes": 161,
+        "errors": {
+          "potential_RMSE_V": 7.047955347298122e-07,
+          "potential_max_error_V": 9.96731849205873e-07,
+          "field_relative_L2": [
+            3.212855518506082e-05,
+            7.484960923194911e-06,
+            5.125300586596824e-06
+          ],
+          "carrier_log10_RMSE_decades": [
+            3.011079969821163e-06,
+            2.355499020565106e-06
+          ],
+          "carrier_max_log10_error_decades": [
+            5.080372295296343e-06,
+            3.817452492782536e-06
+          ],
+          "agreement_gate": {
+            "potential_RMSE_le_0_01V": true,
+            "electron_log_RMSE_le_0_1dec": true,
+            "hole_log_RMSE_le_0_1dec": true
+          },
+          "agreement_passed": true
+        },
+        "maximum_residual": 6.8589318813835685e-12
+      }
+    ],
+    "manufactured_orders": [
+      [
+        2.0003338478832076,
+        2.0043830216775183,
+        2.000376958154731
+      ],
+      [
+        2.0000834548634465,
+        2.0012045536334298,
+        2.0000942221120237
+      ]
+    ],
+    "analytic_jacobian_directional_error": 1.347714788891952e-11,
+    "bernoulli_identity_max_error": 1.5265566588595902e-16,
+    "biased_srh_control": {
+      "convergence": {
+        "converged": true,
+        "iterations": 6,
+        "seconds": 0.17940440005622804,
+        "nodes": 201,
+        "tolerance": 1e-12,
+        "history": [
+          {
+            "iteration": 0,
+            "maximum_normalized_residual": 0.4652913462660572,
+            "l2": 0.4652913462748608,
+            "step_factor": 0.4051421486727969
+          },
+          {
+            "iteration": 1,
+            "maximum_normalized_residual": 0.03465328392697707,
+            "l2": 0.03628996121925183,
+            "step_factor": 1.0
+          },
+          {
+            "iteration": 2,
+            "maximum_normalized_residual": 0.0015760815995647535,
+            "l2": 0.0016083529662628737,
+            "step_factor": 1.0
+          },
+          {
+            "iteration": 3,
+            "maximum_normalized_residual": 3.0147695772999593e-06,
+            "l2": 3.0667618598897114e-06,
+            "step_factor": 1.0
+          },
+          {
+            "iteration": 4,
+            "maximum_normalized_residual": 1.0567817836978142e-08,
+            "l2": 1.0595749981872728e-08,
+            "step_factor": 1.0
+          },
+          {
+            "iteration": 5,
+            "maximum_normalized_residual": 8.969416577447948e-11,
+            "l2": 9.112456276943803e-11,
+            "step_factor": 1.0
+          },
+          {
+            "iteration": 6,
+            "maximum_normalized_residual": 5.559206360824392e-15,
+            "l2": 1.675762691959836e-14
+          }
+        ],
+        "maximum_normalized_residual": [
+          3.450813030870007e-15,
+          5.559206360824392e-15,
+          1.833441388982199e-16
+        ],
+        "positive_carriers": true,
+        "field_minimum": [
+          -0.3057851847123348,
+          11129.066984024053,
+          11129.066984024053
+        ],
+        "field_maximum": [
+          0.3557851847123348,
+          9999925467225444.0,
+          9999925467225444.0
+        ],
+        "field_order": [
+          "potential_V",
+          "electron_cm3",
+          "hole_cm3"
+        ],
+        "recombination": "srh",
+        "unknown_definition": "u=Psi/Vt, a=log(n/ni)-u, b=log(p/ni)+u; all logarithms natural",
+        "endpoint_normalized_errors": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "natural_boundary_flux": "Zero exterior Poisson, electron and hole flux; boundary half-control-volumes retained",
+        "integrated_free_control_volume_balance": [
+          -8.940696716308594e-07,
+          -5107.959228515625,
+          21216440.775146484
+        ],
+        "global_balance_units": [
+          "cm^-2",
+          "cm^-2 s^-1",
+          "cm^-2 s^-1"
+        ],
+        "volume_integrated_net_charge_per_cm2": -1.605560302734375,
+        "total_current_A_cm2_range": [
+          -2.8528208253131926e-07,
+          -2.852677902732907e-07
+        ]
+      },
+      "total_current_relative_spread": 5.009868794325892e-05,
+      "maximum_recombination_cm3_s": 4.2990953078481325e+17
+    },
+    "passed": true
+  },
+  "mesh_cases": [
+    {
+      "nodes": 201,
+      "convergence": {
+        "converged": true,
+        "iterations": 0,
+        "seconds": 0.03959570010192692,
+        "nodes": 201,
+        "tolerance": 1e-10,
+        "history": [
+          {
+            "iteration": 0,
+            "maximum_normalized_residual": 1.440039174748518e-12,
+            "l2": 4.4044700551681204e-12
+          }
+        ],
+        "maximum_normalized_residual": [
+          1.440039174748518e-12,
+          0.0,
+          0.0
+        ],
+        "positive_carriers": true,
+        "field_minimum": [
+          0.027882448509699922,
+          123.65537817777754,
+          1.3907753106723335
+        ],
+        "field_maximum": [
+          1.0881350324145576,
+          8.001999999999992e+19,
+          9.000000000000017e+17
+        ],
+        "field_order": [
+          "potential_V",
+          "electron_cm3",
+          "hole_cm3"
+        ],
+        "recombination": "none",
+        "unknown_definition": "u=Psi/Vt, a=log(n/ni)-u, b=log(p/ni)+u; all logarithms natural",
+        "endpoint_normalized_errors": [
+          [
+            0.0,
+            1.023744063984004e-15,
+            1.1175868758583511e-15
+          ]
+        ],
+        "natural_boundary_flux": "Zero exterior Poisson, electron and hole flux; boundary half-control-volumes retained",
+        "integrated_free_control_volume_balance": [
+          -13.28703260421753,
+          0.0,
+          0.0
+        ],
+        "global_balance_units": [
+          "cm^-2",
+          "cm^-2 s^-1",
+          "cm^-2 s^-1"
+        ],
+        "volume_integrated_net_charge_per_cm2": -3943946808.283206,
+        "total_current_A_cm2_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "reference_comparison": {
+        "potential_RMSE_V": 0.0014018569690295208,
+        "potential_max_error_V": 0.0051379204896437325,
+        "field_relative_L2": [
+          0.0018599963952749795,
+          0.012209669193403187,
+          0.008746338064971089
+        ],
+        "carrier_log10_RMSE_decades": [
+          3.498745858794609,
+          0.06753926526512084
+        ],
+        "carrier_max_log10_error_decades": [
+          8.029385531924174,
+          0.38566389857902195
+        ],
+        "agreement_gate": {
+          "potential_RMSE_le_0_01V": true,
+          "electron_log_RMSE_le_0_1dec": false,
+          "hole_log_RMSE_le_0_1dec": true
+        },
+        "agreement_passed": false
+      },
+      "interpolation_sensitivity": {
+        "potential_RMSE_V": 0.0,
+        "potential_max_error_V": 0.0,
+        "field_relative_L2": [
+          0.0,
+          0.013396930167303964,
+          0.011817937303044349
+        ],
+        "carrier_log10_RMSE_decades": [
+          0.04132239333530653,
+          0.0863378722240091
+        ],
+        "carrier_max_log10_error_decades": [
+          0.2508190819101763,
+          0.4638402887445583
+        ],
+        "agreement_gate": {
+          "potential_RMSE_le_0_01V": true,
+          "electron_log_RMSE_le_0_1dec": true,
+          "hole_log_RMSE_le_0_1dec": true
+        },
+        "agreement_passed": true
+      }
+    },
+    {
+      "nodes": 401,
+      "convergence": {
+        "converged": true,
+        "iterations": 0,
+        "seconds": 0.1803397999610752,
+        "nodes": 401,
+        "tolerance": 1e-10,
+        "history": [
+          {
+            "iteration": 0,
+            "maximum_normalized_residual": 1.6151049866041233e-12,
+            "l2": 6.9272285013252396e-12
+          }
+        ],
+        "maximum_normalized_residual": [
+          1.6151049866041233e-12,
+          0.0,
+          0.0
+        ],
+        "positive_carriers": true,
+        "field_minimum": [
+          0.02788244850969993,
+          123.65537817777754,
+          1.3907753106723335
+        ],
+        "field_maximum": [
+          1.0881350324145576,
+          8.001999999999992e+19,
+          9.000000000000017e+17
+        ],
+        "field_order": [
+          "potential_V",
+          "electron_cm3",
+          "hole_cm3"
+        ],
+        "recombination": "none",
+        "unknown_definition": "u=Psi/Vt, a=log(n/ni)-u, b=log(p/ni)+u; all logarithms natural",
+        "endpoint_normalized_errors": [
+          [
+            0.0,
+            1.023744063984004e-15,
+            1.1175868758583511e-15
+          ]
+        ],
+        "natural_boundary_flux": "Zero exterior Poisson, electron and hole flux; boundary half-control-volumes retained",
+        "integrated_free_control_volume_balance": [
+          -58.99155044555664,
+          0.0,
+          0.0
+        ],
+        "global_balance_units": [
+          "cm^-2",
+          "cm^-2 s^-1",
+          "cm^-2 s^-1"
+        ],
+        "volume_integrated_net_charge_per_cm2": -2067693150.9299843,
+        "total_current_A_cm2_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "reference_comparison": {
+        "potential_RMSE_V": 0.0011569529443582094,
+        "potential_max_error_V": 0.004234491411063801,
+        "field_relative_L2": [
+          0.0015350561103483762,
+          0.012206772505740964,
+          0.008918771920120194
+        ],
+        "carrier_log10_RMSE_decades": [
+          3.497940435161864,
+          0.07141317871177906
+        ],
+        "carrier_max_log10_error_decades": [
+          8.029385531924174,
+          0.40123209456596953
+        ],
+        "agreement_gate": {
+          "potential_RMSE_le_0_01V": true,
+          "electron_log_RMSE_le_0_1dec": false,
+          "hole_log_RMSE_le_0_1dec": true
+        },
+        "agreement_passed": false
+      },
+      "interpolation_sensitivity": {
+        "potential_RMSE_V": 0.0,
+        "potential_max_error_V": 0.0,
+        "field_relative_L2": [
+          0.0,
+          0.013398743714609307,
+          0.011792974548694013
+        ],
+        "carrier_log10_RMSE_decades": [
+          0.04145180038167932,
+          0.08693464794295921
+        ],
+        "carrier_max_log10_error_decades": [
+          0.2508190819101763,
+          0.4638402887445583
+        ],
+        "agreement_gate": {
+          "potential_RMSE_le_0_01V": true,
+          "electron_log_RMSE_le_0_1dec": true,
+          "hole_log_RMSE_le_0_1dec": true
+        },
+        "agreement_passed": true
+      }
+    },
+    {
+      "nodes": 801,
+      "convergence": {
+        "converged": true,
+        "iterations": 0,
+        "seconds": 0.10857160005252808,
+        "nodes": 801,
+        "tolerance": 1e-10,
+        "history": [
+          {
+            "iteration": 0,
+            "maximum_normalized_residual": 4.759538376645141e-13,
+            "l2": 2.8900994453280803e-12
+          }
+        ],
+        "maximum_normalized_residual": [
+          4.759538376645141e-13,
+          0.0,
+          0.0
+        ],
+        "positive_carriers": true,
+        "field_minimum": [
+          0.027882448509699946,
+          123.65537817777798,
+          1.3907753106723335
+        ],
+        "field_maximum": [
+          1.0881350324145576,
+          8.001999999999992e+19,
+          8.999999999999986e+17
+        ],
+        "field_order": [
+          "potential_V",
+          "electron_cm3",
+          "hole_cm3"
+        ],
+        "recombination": "none",
+        "unknown_definition": "u=Psi/Vt, a=log(n/ni)-u, b=log(p/ni)+u; all logarithms natural",
+        "endpoint_normalized_errors": [
+          [
+            0.0,
+            1.023744063984004e-15,
+            1.1175868758583511e-15
+          ]
+        ],
+        "natural_boundary_flux": "Zero exterior Poisson, electron and hole flux; boundary half-control-volumes retained",
+        "integrated_free_control_volume_balance": [
+          -69.8661196231842,
+          0.0,
+          0.0
+        ],
+        "global_balance_units": [
+          "cm^-2",
+          "cm^-2 s^-1",
+          "cm^-2 s^-1"
+        ],
+        "volume_integrated_net_charge_per_cm2": -1206447292.7315643,
+        "total_current_A_cm2_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "reference_comparison": {
+        "potential_RMSE_V": 0.0013150394336930156,
+        "potential_max_error_V": 0.004820195312109532,
+        "field_relative_L2": [
+          0.0017448070133654007,
+          0.012214424112730486,
+          0.008866630312223506
+        ],
+        "carrier_log10_RMSE_decades": [
+          3.498349599383474,
+          0.0691873299885561
+        ],
+        "carrier_max_log10_error_decades": [
+          8.029385531924174,
+          0.4076878740495644
+        ],
+        "agreement_gate": {
+          "potential_RMSE_le_0_01V": true,
+          "electron_log_RMSE_le_0_1dec": false,
+          "hole_log_RMSE_le_0_1dec": true
+        },
+        "agreement_passed": false
+      },
+      "interpolation_sensitivity": {
+        "potential_RMSE_V": 0.0,
+        "potential_max_error_V": 0.0,
+        "field_relative_L2": [
+          0.0,
+          0.013393132736133231,
+          0.011794734936781608
+        ],
+        "carrier_log10_RMSE_decades": [
+          0.04144417612995182,
+          0.08697297939499032
+        ],
+        "carrier_max_log10_error_decades": [
+          0.2508190819101763,
+          0.4813249388096903
+        ],
+        "agreement_gate": {
+          "potential_RMSE_le_0_01V": true,
+          "electron_log_RMSE_le_0_1dec": true,
+          "hole_log_RMSE_le_0_1dec": true
+        },
+        "agreement_passed": true
+      }
+    },
+    {
+      "nodes": 1601,
+      "convergence": {
+        "converged": true,
+        "iterations": 0,
+        "seconds": 0.18558869999833405,
+        "nodes": 1601,
+        "tolerance": 1e-10,
+        "history": [
+          {
+            "iteration": 0,
+            "maximum_normalized_residual": 2.9507841432674446e-13,
+            "l2": 2.49366990412052e-12
+          }
+        ],
+        "maximum_normalized_residual": [
+          2.9507841432674446e-13,
+          0.0,
+          0.0
+        ],
+        "positive_carriers": true,
+        "field_minimum": [
+          0.027882448509699738,
+          123.65537817777665,
+          1.3907753106723335
+        ],
+        "field_maximum": [
+          1.0881350324145576,
+          8.001999999999992e+19,
+          9.000000000000082e+17
+        ],
+        "field_order": [
+          "potential_V",
+          "electron_cm3",
+          "hole_cm3"
+        ],
+        "recombination": "none",
+        "unknown_definition": "u=Psi/Vt, a=log(n/ni)-u, b=log(p/ni)+u; all logarithms natural",
+        "endpoint_normalized_errors": [
+          [
+            0.0,
+            1.023744063984004e-15,
+            1.1175868758583511e-15
+          ]
+        ],
+        "natural_boundary_flux": "Zero exterior Poisson, electron and hole flux; boundary half-control-volumes retained",
+        "integrated_free_control_volume_balance": [
+          -169.49545633792877,
+          0.0,
+          0.0
+        ],
+        "global_balance_units": [
+          "cm^-2",
+          "cm^-2 s^-1",
+          "cm^-2 s^-1"
+        ],
+        "volume_integrated_net_charge_per_cm2": -866347104.7006979,
+        "total_current_A_cm2_range": [
+          0.0,
+          0.0
+        ]
+      },
+      "reference_comparison": {
+        "potential_RMSE_V": 0.0012468656586370446,
+        "potential_max_error_V": 0.004560646203980945,
+        "field_relative_L2": [
+          0.0016543533743241107,
+          0.012213557619753675,
+          0.00890540669626713
+        ],
+        "carrier_log10_RMSE_decades": [
+          3.4981456956957873,
+          0.07015998099666744
+        ],
+        "carrier_max_log10_error_decades": [
+          8.029385531924177,
+          0.41213190234572217
+        ],
+        "agreement_gate": {
+          "potential_RMSE_le_0_01V": true,
+          "electron_log_RMSE_le_0_1dec": false,
+          "hole_log_RMSE_le_0_1dec": true
+        },
+        "agreement_passed": false
+      },
+      "interpolation_sensitivity": {
+        "potential_RMSE_V": 0.0,
+        "potential_max_error_V": 0.0,
+        "field_relative_L2": [
+          0.0,
+          0.013392897541260777,
+          0.0117937620498372
+        ],
+        "carrier_log10_RMSE_decades": [
+          0.04143430253947131,
+          0.0869897721876827
+        ],
+        "carrier_max_log10_error_decades": [
+          0.2508190819101763,
+          0.4813249388096903
+        ],
+        "agreement_gate": {
+          "potential_RMSE_le_0_01V": true,
+          "electron_log_RMSE_le_0_1dec": true,
+          "hole_log_RMSE_le_0_1dec": true
+        },
+        "agreement_passed": true
+      }
+    }
+  ],
+  "successive_mesh_comparisons": [
+    {
+      "coarse": 201,
+      "fine": 401,
+      "potential_RMSE_V": 0.00027999811061854243,
+      "potential_max_error_V": 0.0010101091469865153,
+      "field_relative_L2": [
+        0.00037165749242865174,
+        0.001985312961840608,
+        0.0014159350456675473
+      ],
+      "carrier_log10_RMSE_decades": [
+        0.004703636071566492,
+        0.004703636071566766
+      ],
+      "carrier_max_log10_error_decades": [
+        0.01696863528646464,
+        0.016968635286465528
+      ],
+      "agreement_gate": {
+        "potential_RMSE_le_0_01V": true,
+        "electron_log_RMSE_le_0_1dec": true,
+        "hole_log_RMSE_le_0_1dec": true
+      },
+      "agreement_passed": true
+    },
+    {
+      "coarse": 401,
+      "fine": 801,
+      "potential_RMSE_V": 0.00016628081556948484,
+      "potential_max_error_V": 0.0005931632270392562,
+      "field_relative_L2": [
+        0.00022073005331383136,
+        0.0004949174996521547,
+        0.00045773655499814855
+      ],
+      "carrier_log10_RMSE_decades": [
+        0.0027933204277500417,
+        0.002793320427749708
+      ],
+      "carrier_max_log10_error_decades": [
+        0.009964438491621763,
+        0.009964438491621763
+      ],
+      "agreement_gate": {
+        "potential_RMSE_le_0_01V": true,
+        "electron_log_RMSE_le_0_1dec": true,
+        "hole_log_RMSE_le_0_1dec": true
+      },
+      "agreement_passed": true
+    },
+    {
+      "coarse": 801,
+      "fine": 1601,
+      "potential_RMSE_V": 7.569726281020501e-05,
+      "potential_max_error_V": 0.00026965806579853924,
+      "field_relative_L2": [
+        0.00010048213371308842,
+        0.00012334239201270322,
+        9.474814668731747e-05
+      ],
+      "carrier_log10_RMSE_decades": [
+        0.0012716242087718185,
+        0.0012716242087720407
+      ],
+      "carrier_max_log10_error_decades": [
+        0.004529935585910749,
+        0.004529935585914302
+      ],
+      "agreement_gate": {
+        "potential_RMSE_le_0_01V": true,
+        "electron_log_RMSE_le_0_1dec": true,
+        "hole_log_RMSE_le_0_1dec": true
+      },
+      "agreement_passed": true
+    }
+  ],
+  "primary_reference_agreement": {
+    "potential_RMSE_V": 0.0012468656586370446,
+    "potential_max_error_V": 0.004560646203980945,
+    "field_relative_L2": [
+      0.0016543533743241107,
+      0.012213557619753675,
+      0.00890540669626713
+    ],
+    "carrier_log10_RMSE_decades": [
+      3.4981456956957873,
+      0.07015998099666744
+    ],
+    "carrier_max_log10_error_decades": [
+      8.029385531924177,
+      0.41213190234572217
+    ],
+    "agreement_gate": {
+      "potential_RMSE_le_0_01V": true,
+      "electron_log_RMSE_le_0_1dec": false,
+      "hole_log_RMSE_le_0_1dec": true
+    },
+    "agreement_passed": false
+  },
+  "self_refinement_passed": true,
+  "reference_top_conditioned": {
+    "convergence": {
+      "converged": true,
+      "iterations": 15,
+      "seconds": 2.4066825000336394,
+      "nodes": 801,
+      "tolerance": 1e-10,
+      "history": [
+        {
+          "iteration": 0,
+          "maximum_normalized_residual": 0.6271056426409293,
+          "l2": 0.627105642641299,
+          "step_factor": 1.882286503912713e-08
+        },
+        {
+          "iteration": 1,
+          "maximum_normalized_residual": 0.6271056045917625,
+          "l2": 0.6271056045921322,
+          "step_factor": 1.0233197499661792e-07
+        },
+        {
+          "iteration": 2,
+          "maximum_normalized_residual": 0.6271054591692043,
+          "l2": 0.627105459169574,
+          "step_factor": 5.563445543008299e-07
+        },
+        {
+          "iteration": 3,
+          "maximum_normalized_residual": 0.627104453159669,
+          "l2": 0.6271044531600387,
+          "step_factor": 3.0259067755088925e-06
+        },
+        {
+          "iteration": 4,
+          "maximum_normalized_residual": 0.627099801815908,
+          "l2": 0.6270998018162778,
+          "step_factor": 1.6493949624580617e-05
+        },
+        {
+          "iteration": 5,
+          "maximum_normalized_residual": 0.6270713547385706,
+          "l2": 0.6270713547389466,
+          "step_factor": 8.970834599999295e-05
+        },
+        {
+          "iteration": 6,
+          "maximum_normalized_residual": 0.6269287984072854,
+          "l2": 0.6269287984078761,
+          "step_factor": 0.0004879614640541063
+        },
+        {
+          "iteration": 7,
+          "maximum_normalized_residual": 0.6261082894115417,
+          "l2": 0.6261082894190434,
+          "step_factor": 0.0026552855461457344
+        },
+        {
+          "iteration": 8,
+          "maximum_normalized_residual": 0.6218239209567733,
+          "l2": 0.6218239211350479,
+          "step_factor": 0.014502165004634329
+        },
+        {
+          "iteration": 9,
+          "maximum_normalized_residual": 0.5979802764250743,
+          "l2": 0.5979802789772843,
+          "step_factor": 0.08086988311505491
+        },
+        {
+          "iteration": 10,
+          "maximum_normalized_residual": 0.47387115956028025,
+          "l2": 0.4738712095297372,
+          "step_factor": 0.5087775178343739
+        },
+        {
+          "iteration": 11,
+          "maximum_normalized_residual": 0.11192712019442098,
+          "l2": 0.11193262431618238,
+          "step_factor": 1.0
+        },
+        {
+          "iteration": 12,
+          "maximum_normalized_residual": 0.008063533349099629,
+          "l2": 0.008064951257737055,
+          "step_factor": 1.0
+        },
+        {
+          "iteration": 13,
+          "maximum_normalized_residual": 5.0967023148350534e-05,
+          "l2": 5.1042505467718256e-05,
+          "step_factor": 1.0
+        },
+        {
+          "iteration": 14,
+          "maximum_normalized_residual": 2.0707889619895137e-09,
+          "l2": 2.204653622391024e-09,
+          "step_factor": 1.0
+        },
+        {
+          "iteration": 15,
+          "maximum_normalized_residual": 1.0232175343378887e-14,
+          "l2": 7.042210673197644e-14
+        }
+      ],
+      "maximum_normalized_residual": [
+        1.0232175343378887e-14,
+        5.949806875351471e-15,
+        2.692925531680255e-17
+      ],
+      "positive_carriers": true,
+      "field_minimum": [
+        0.02788248338686811,
+        319680903.5023594,
+        1.3907753106723335
+      ],
+      "field_maximum": [
+        1.0881350324145576,
+        8.001999999999992e+19,
+        9.000000115450995e+17
+      ],
+      "field_order": [
+        "potential_V",
+        "electron_cm3",
+        "hole_cm3"
+      ],
+      "recombination": "none",
+      "unknown_definition": "u=Psi/Vt, a=log(n/ni)-u, b=log(p/ni)+u; all logarithms natural",
+      "endpoint_normalized_errors": [
+        [
+          0.0,
+          1.023744063984004e-15,
+          1.1175868758583511e-15
+        ],
+        [
+          0.0,
+          0.0,
+          2.844444471522199e-16
+        ]
+      ],
+      "natural_boundary_flux": "Zero exterior Poisson, electron and hole flux; boundary half-control-volumes retained",
+      "integrated_free_control_volume_balance": [
+        0.03476285934448242,
+        -11443173277836.0,
+        -5.5128174586219725
+      ],
+      "global_balance_units": [
+        "cm^-2",
+        "cm^-2 s^-1",
+        "cm^-2 s^-1"
+      ],
+      "volume_integrated_net_charge_per_cm2": -1206456695.1156259,
+      "total_current_A_cm2_range": [
+        0.004488932251659575,
+        0.004510235504081031
+      ]
+    },
+    "comparison": {
+      "potential_RMSE_V": 0.0013150369606860193,
+      "potential_max_error_V": 0.0048201753802114,
+      "field_relative_L2": [
+        0.0017448037321558486,
+        0.012214424113217886,
+        0.00886662901800864
+      ],
+      "carrier_log10_RMSE_decades": [
+        0.15232759111091965,
+        0.06918719745883883
+      ],
+      "carrier_max_log10_error_decades": [
+        0.7478477575935827,
+        0.4076876425057687
+      ],
+      "agreement_gate": {
+        "potential_RMSE_le_0_01V": true,
+        "electron_log_RMSE_le_0_1dec": false,
+        "hole_log_RMSE_le_0_1dec": true
+      },
+      "agreement_passed": false
+    },
+    "interpretation": "Uses 2D endpoint data as a virtual reservoir; not the real top BC and not independent validation"
+  },
+  "legacy_affine_attempt": {
+    "mode": "reference_affine",
+    "converged": false,
+    "reason": "Newton iteration limit: max residual 1.9260194284573264e-07"
+  },
+  "reference_manifest": {
+    "source_case": "<local-user>\\Documents\\Codex\\TLaser\\runs\\scsolver_diagnosis_20261217\\figure_scaled",
+    "coordinate_definition": "raw mesh x=0 cm; s_cm=y_cm+5e-5; screenshot x=0.625 um",
+    "original_files": {
+      "runs\\scsolver_diagnosis_20261217\\figure_scaled\\mesh\\case_t0001.vtu": "94e0efd757456fe69469ad764887df993bc907c45b3c28f702f19b19751017e4",
+      "runs\\scsolver_diagnosis_20261217\\figure_scaled\\SPhotonics.sif": "8f779242ccd26ff2eb972c393af3fc5b309c652f8c0618f363cc0828417f28f9",
+      "runs\\scsolver_diagnosis_20261217\\figure_scaled\\field_checks.json": "0cb99a3a760fa423fa2c4728a86ecb7e5e52d7802b902323deb89afdf545858e"
+    },
+    "archived_sha256": "ba6f8a3c54eb4454ff94023fa014d18a989dd6c3fd9c464f53f0170822bea7ad",
+    "reference_checks": {
+      "name": "figure_scaled",
+      "finite": true,
+      "positive_carriers": true,
+      "nonpositive_carrier_nodes": [
+        0,
+        0
+      ],
+      "minimum": [
+        0.02788248341602145,
+        123.65537817777775,
+        0.5564492018
+      ],
+      "maximum": [
+        1.088134988375491,
+        2e+20,
+        9.000000102845185e+17
+      ],
+      "iterations": 63.0,
+      "ierr": 0.0,
+      "final_residual": 2.2701478912426092e-07,
+      "stop_tolerance": 9.999999974752427e-07,
+      "independent_cutoff_residual_max": [
+        1.8407101901719286e-10,
+        0.0013677749643143276,
+        1.865433082756343e-05
+      ],
+      "independent_smooth_residual_max": [
+        1.8407101901719286e-10,
+        1.004555050250032e-08,
+        1.6894567509883215e-09
+      ],
+      "contacts": [
+        {
+          "tag": 1,
+          "applied_voltage_V": 0.5,
+          "expected_potential_range_V": [
+            1.088134988375491,
+            1.088134988375491
+          ],
+          "normalized_max_error": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "tag": 2,
+          "applied_voltage_V": 0.5,
+          "expected_potential_range_V": [
+            1.088134988375491,
+            1.088134988375491
+          ],
+          "normalized_max_error": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "tag": 5,
+          "applied_voltage_V": 0.5,
+          "expected_potential_range_V": [
+            0.027882483861473295,
+            0.027882483861473295
+          ],
+          "normalized_max_error": [
+            1.6653345369377348e-16,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "tag": 6,
+          "applied_voltage_V": 0.5,
+          "expected_potential_range_V": [
+            0.027882483861473295,
+            0.027882483861473295
+          ],
+          "normalized_max_error": [
+            1.6653345369377348e-16,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "tag": 9,
+          "applied_voltage_V": 0.0,
+          "expected_potential_range_V": [
+            0.6118171023661838,
+            0.6118171023661838
+          ],
+          "normalized_max_error": [
+            1.1102230246251565e-16,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "tag": 10,
+          "applied_voltage_V": 0.0,
+          "expected_potential_range_V": [
+            0.6118171023661838,
+            0.6118171023661838
+          ],
+          "normalized_max_error": [
+            1.1102230246251565e-16,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "residual_scope": "Supplied frozen affine SRH term, historical 1e4 transport scale",
+      "carrier_log10_range_decades": [
+        18.208816985665113,
+        18.208816990627902
+      ],
+      "smooth_case_gate": true
+    },
+    "limitations": [
+      "Only fixed-mesh numerical qualification",
+      "Not measured-device truth",
+      "Historical affine frozen recombination, not consistent SRH"
+    ]
+  },
+  "physical_srh_control": {
+    "convergence": {
+      "converged": true,
+      "iterations": 0,
+      "seconds": 0.09297160001005977,
+      "nodes": 401,
+      "tolerance": 1e-10,
+      "history": [
+        {
+          "iteration": 0,
+          "maximum_normalized_residual": 1.6151049866041233e-12,
+          "l2": 6.9272285013252396e-12
+        }
+      ],
+      "maximum_normalized_residual": [
+        1.6151049866041233e-12,
+        6.719769986950882e-29,
+        4.7242880895482125e-24
+      ],
+      "positive_carriers": true,
+      "field_minimum": [
+        0.02788244850969993,
+        123.65537817777754,
+        1.3907753106723335
+      ],
+      "field_maximum": [
+        1.0881350324145576,
+        8.001999999999992e+19,
+        9.000000000000017e+17
+      ],
+      "field_order": [
+        "potential_V",
+        "electron_cm3",
+        "hole_cm3"
+      ],
+      "recombination": "srh",
+      "unknown_definition": "u=Psi/Vt, a=log(n/ni)-u, b=log(p/ni)+u; all logarithms natural",
+      "endpoint_normalized_errors": [
+        [
+          0.0,
+          1.023744063984004e-15,
+          1.1175868758583511e-15
+        ]
+      ],
+      "natural_boundary_flux": "Zero exterior Poisson, electron and hole flux; boundary half-control-volumes retained",
+      "integrated_free_control_volume_balance": [
+        -58.99155044555664,
+        -1.7989614406338825e-05,
+        -1.7989614406338825e-05
+      ],
+      "global_balance_units": [
+        "cm^-2",
+        "cm^-2 s^-1",
+        "cm^-2 s^-1"
+      ],
+      "volume_integrated_net_charge_per_cm2": -2067693150.9299843,
+      "total_current_A_cm2_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "difference_from_R0": {
+      "potential_RMSE_V": 0.0,
+      "potential_max_error_V": 0.0,
+      "field_relative_L2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "carrier_log10_RMSE_decades": [
+        0.0,
+        0.0
+      ],
+      "carrier_max_log10_error_decades": [
+        0.0,
+        0.0
+      ],
+      "agreement_gate": {
+        "potential_RMSE_le_0_01V": true,
+        "electron_log_RMSE_le_0_1dec": true,
+        "hole_log_RMSE_le_0_1dec": true
+      },
+      "agreement_passed": true
+    }
+  },
+  "case_config": {
+    "length_cm": 0.0001,
+    "raw_vertical_origin_cm": -5e-05,
+    "raw_x_cm": 0.0,
+    "temperature_K": 300.0,
+    "epsilon_relative": 12.0,
+    "electron_mobility": 1471.0,
+    "hole_mobility": 470.5,
+    "intrinsic_cm3": 10549400000.0,
+    "profiles": [
+      {
+        "species": "acceptor",
+        "integers": [
+          0,
+          1,
+          2,
+          1,
+          4
+        ],
+        "floats": [
+          10000.0,
+          0.625,
+          -0.5,
+          0.0,
+          0.625,
+          -0.11335,
+          0.0,
+          1.4034,
+          0.2267,
+          6.0,
+          9.2e+17,
+          2e+16,
+          0.0767
+        ]
+      },
+      {
+        "species": "donor",
+        "integers": [
+          0,
+          1,
+          2,
+          1,
+          4
+        ],
+        "floats": [
+          10000.0,
+          0.625,
+          -0.5,
+          0.0,
+          0.225,
+          -0.03225,
+          0.0,
+          0.579,
+          0.0645,
+          6.0,
+          2.009e+20,
+          9e+17,
+          0.0645
+        ]
+      },
+      {
+        "species": "donor",
+        "integers": [
+          0,
+          1,
+          2,
+          1,
+          1
+        ],
+        "floats": [
+          10000.0,
+          0.625,
+          -0.5,
+          0.0,
+          0.625,
+          -0.9323,
+          0.0,
+          1.5208,
+          0.1354,
+          6.0,
+          8e+19,
+          2e+16,
+          0.1354
+        ]
+      },
+      {
+        "species": "donor",
+        "integers": [
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "floats": [
+          10000.0,
+          0.625,
+          -0.5,
+          0.0,
+          0.625,
+          -0.5,
+          0.0,
+          1.25,
+          1.0,
+          6.0,
+          2e+16,
+          2e+16,
+          0.0
+        ]
+      }
+    ],
+    "bottom_applied_V": 0.5,
+    "top_boundary": "zero_flux",
+    "recombination": "none",
+    "comment": "Original mesh x=0, screenshot x=0.625 um. Top is an insulating boundary, not the side electrode."
+  },
+  "environment": {
+    "python": "3.12.14",
+    "dependencies": {
+      "numpy": "2.5.2",
+      "scipy": "1.18.0",
+      "matplotlib": "3.11.1",
+      "reportlab": "4.4.9",
+      "pypdf": "6.21.4"
+    }
+  },
+  "source_sha256": {
+    "reference.py": "7a17dcec280c08926cafd20077684f2b35573fd6d1db7624f964a99692e2ea1a",
+    "report.py": "465cdf578ed40b0c49ae7933246879323249badca8c662a4e1ba1b3c7f462efc",
+    "solver.py": "d93e5f33fb2fc2029eb5504d33f94d23d8936e3706abf355ece3dd40fafc21c9",
+    "test_solver.py": "6b32ec3ba878315c7e597e3ea13324954b94c009f196e8e3c7160ae531141c3a",
+    "validation.py": "4be7baffbd36d1a857f14862759538fcfc8f80b0b0496f302cf5ef14177a4143",
+    "vtu_reader.py": "4793c53fc443548283069413960ea3d21ac6490fe3bebc32823a4a89cfeeb7df",
+    "__init__.py": "ba6d9da24fa50f465c00f87b27d3fbc5e847de9115f2bbcb855453c242ac5e83",
+    "__main__.py": "29233c03fbb49fa95c8b04d1325fe822e64287d19bd3d07cb636f237cf627743"
+  },
+  "primary_model_recombination": "none; a true equilibrium physical SRH control gives the same state",
+  "coordinate": "raw mesh x=0 cm, s=y+5e-5 cm; screenshot x=0.625 um",
+  "reference_quasi_fermi_endpoints_V": [
+    [
+      0.49999995596093305,
+      0.49999995596093305
+    ],
+    [
+      0.022026666733408914,
+      0.5000000352088034
+    ]
+  ],
+  "one_dimensional_quasi_fermi_endpoints_V": [
+    [
+      0.4999999999999999,
+      0.4999999999999999
+    ],
+    [
+      0.4999999999999999,
+      0.4999999999999999
+    ]
+  ],
+  "seconds": 14.959015600034036,
+  "limitations": [
+    "2D reference has lateral contact injection and is not x-invariant",
+    "Confirmed 2D reference uses historical frozen affine recombination",
+    "Shared 2D reference mesh is not mesh independent or experimentally calibrated",
+    "No agreement claim is made when the explicit comparison gates fail"
+  ]
+}

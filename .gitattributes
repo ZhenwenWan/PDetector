@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.zip binary
+*.npz binary
+*.pdf binary
+*.png binary
+fvm_carriers_1d/solver.py -text
+apd1dsolver/solver.py -text
+reference/model.py -text
+pdetector/config.py -text
+pdetector/physics.py -text

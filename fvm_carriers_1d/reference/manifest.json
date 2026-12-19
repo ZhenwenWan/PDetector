@@ -1,0 +1,134 @@
+{
+  "source_case": "<local-user>\\Documents\\Codex\\TLaser\\runs\\scsolver_diagnosis_20261217\\figure_scaled",
+  "coordinate_definition": "raw mesh x=0 cm; s_cm=y_cm+5e-5; screenshot x=0.625 um",
+  "original_files": {
+    "runs\\scsolver_diagnosis_20261217\\figure_scaled\\mesh\\case_t0001.vtu": "94e0efd757456fe69469ad764887df993bc907c45b3c28f702f19b19751017e4",
+    "runs\\scsolver_diagnosis_20261217\\figure_scaled\\SPhotonics.sif": "8f779242ccd26ff2eb972c393af3fc5b309c652f8c0618f363cc0828417f28f9",
+    "runs\\scsolver_diagnosis_20261217\\figure_scaled\\field_checks.json": "0cb99a3a760fa423fa2c4728a86ecb7e5e52d7802b902323deb89afdf545858e"
+  },
+  "archived_sha256": "ba6f8a3c54eb4454ff94023fa014d18a989dd6c3fd9c464f53f0170822bea7ad",
+  "reference_checks": {
+    "name": "figure_scaled",
+    "finite": true,
+    "positive_carriers": true,
+    "nonpositive_carrier_nodes": [
+      0,
+      0
+    ],
+    "minimum": [
+      0.02788248341602145,
+      123.65537817777775,
+      0.5564492018
+    ],
+    "maximum": [
+      1.088134988375491,
+      2e+20,
+      9.000000102845185e+17
+    ],
+    "iterations": 63.0,
+    "ierr": 0.0,
+    "final_residual": 2.2701478912426092e-07,
+    "stop_tolerance": 9.999999974752427e-07,
+    "independent_cutoff_residual_max": [
+      1.8407101901719286e-10,
+      0.0013677749643143276,
+      1.865433082756343e-05
+    ],
+    "independent_smooth_residual_max": [
+      1.8407101901719286e-10,
+      1.004555050250032e-08,
+      1.6894567509883215e-09
+    ],
+    "contacts": [
+      {
+        "tag": 1,
+        "applied_voltage_V": 0.5,
+        "expected_potential_range_V": [
+          1.088134988375491,
+          1.088134988375491
+        ],
+        "normalized_max_error": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "tag": 2,
+        "applied_voltage_V": 0.5,
+        "expected_potential_range_V": [
+          1.088134988375491,
+          1.088134988375491
+        ],
+        "normalized_max_error": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "tag": 5,
+        "applied_voltage_V": 0.5,
+        "expected_potential_range_V": [
+          0.027882483861473295,
+          0.027882483861473295
+        ],
+        "normalized_max_error": [
+          1.6653345369377348e-16,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "tag": 6,
+        "applied_voltage_V": 0.5,
+        "expected_potential_range_V": [
+          0.027882483861473295,
+          0.027882483861473295
+        ],
+        "normalized_max_error": [
+          1.6653345369377348e-16,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "tag": 9,
+        "applied_voltage_V": 0.0,
+        "expected_potential_range_V": [
+          0.6118171023661838,
+          0.6118171023661838
+        ],
+        "normalized_max_error": [
+          1.1102230246251565e-16,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "tag": 10,
+        "applied_voltage_V": 0.0,
+        "expected_potential_range_V": [
+          0.6118171023661838,
+          0.6118171023661838
+        ],
+        "normalized_max_error": [
+          1.1102230246251565e-16,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "residual_scope": "Supplied frozen affine SRH term, historical 1e4 transport scale",
+    "carrier_log10_range_decades": [
+      18.208816985665113,
+      18.208816990627902
+    ],
+    "smooth_case_gate": true
+  },
+  "limitations": [
+    "Only fixed-mesh numerical qualification",
+    "Not measured-device truth",
+    "Historical affine frozen recombination, not consistent SRH"
+  ]
+}

@@ -1,0 +1,1183 @@
+{
+  "subtask": "APD1DSolver",
+  "date": "2026-12-18",
+  "status": "passed",
+  "experimental_validation": false,
+  "checks": [
+    {
+      "name": "Equilibrium current",
+      "value": 4.363516957280107e-07,
+      "limit": 0.0001,
+      "unit": "A/m2",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Equilibrium lattice temperature",
+      "value": 5.684341886080802e-14,
+      "limit": 1e-07,
+      "unit": "K",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Equilibrium mass action",
+      "value": 1.8185453143360064e-13,
+      "limit": 1e-08,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Exact fixed current",
+      "value": 1.6431300764452317e-14,
+      "limit": 1e-08,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Exact fixed temperature",
+      "value": 2.2168933355715126e-12,
+      "limit": 2e-06,
+      "unit": "K",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Exact fixed heat balance",
+      "value": 6.687402832054891e-12,
+      "limit": 1e-07,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Exact robin current",
+      "value": 1.6209256159527285e-14,
+      "limit": 1e-08,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Exact robin temperature",
+      "value": 6.752998160663992e-11,
+      "limit": 2e-06,
+      "unit": "K",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Exact robin heat balance",
+      "value": 3.717453672479323e-11,
+      "limit": 1e-07,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Exact stretched current",
+      "value": 1.4210854715202004e-14,
+      "limit": 1e-08,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Exact stretched temperature",
+      "value": 6.752998160663992e-11,
+      "limit": 2e-06,
+      "unit": "K",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Exact stretched heat balance",
+      "value": 3.717453672479323e-11,
+      "limit": 1e-07,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Manufactured potential order deficit",
+      "value": 0.0,
+      "limit": 0.15,
+      "unit": "",
+      "passed": true,
+      "notes": "Requires final order >= 1.85"
+    },
+    {
+      "name": "Manufactured electron order deficit",
+      "value": 0.0,
+      "limit": 0.15,
+      "unit": "",
+      "passed": true,
+      "notes": "Requires final order >= 1.85"
+    },
+    {
+      "name": "Manufactured hole order deficit",
+      "value": 0.0,
+      "limit": 0.15,
+      "unit": "",
+      "passed": true,
+      "notes": "Requires final order >= 1.85"
+    },
+    {
+      "name": "Manufactured temperature order deficit",
+      "value": 0.0,
+      "limit": 0.15,
+      "unit": "",
+      "passed": true,
+      "notes": "Requires final order >= 1.85"
+    },
+    {
+      "name": "Stretched manufactured worst relative L2",
+      "value": 0.00014470208636238298,
+      "limit": 0.002,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Coupled Jacobian directional error",
+      "value": 4.951425159237397e-10,
+      "limit": 2e-06,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Temperature-to-electrical coupling absent",
+      "value": 0.0,
+      "limit": 0.0,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Biased junction current conservation",
+      "value": 7.160172109230619e-11,
+      "limit": 0.0001,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Biased junction heat balance",
+      "value": 5.284728486967604e-08,
+      "limit": 2e-05,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Biased junction carriers positive",
+      "value": 0.0,
+      "limit": 0.0,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Junction finest current mesh change",
+      "value": 4.681588550592419e-05,
+      "limit": 0.001,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Junction finest field mesh change",
+      "value": 0.0004842817161589963,
+      "limit": 0.002,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Junction carrier mesh log10 RMS",
+      "value": 4.567385985851064e-05,
+      "limit": 0.01,
+      "unit": "decades",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Self-heated resistor current conservation",
+      "value": 5.376127047732448e-14,
+      "limit": 1e-05,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Self-heated resistor heat balance",
+      "value": 1.96480038866774e-14,
+      "limit": 1e-07,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Self-heating effect below 1 percent",
+      "value": 0.0,
+      "limit": 0.0,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Finest current mesh change",
+      "value": 1.1087746326632342e-06,
+      "limit": 0.0002,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Finest peak temperature mesh change",
+      "value": 1.045179942593677e-08,
+      "limit": 0.01,
+      "unit": "K",
+      "passed": true,
+      "notes": ""
+    },
+    {
+      "name": "Nonconverged solution accepted",
+      "value": 0.0,
+      "limit": 0.0,
+      "unit": "",
+      "passed": true,
+      "notes": ""
+    }
+  ],
+  "details": {
+    "exact": {
+      "current_A_m2": -801088.317,
+      "temperature_peak_K": 300.14725888180146
+    },
+    "manufactured": {
+      "nodes": [
+        21,
+        41,
+        81,
+        161
+      ],
+      "relative_L2": [
+        [
+          0.0015192379793942958,
+          2.030955578435592e-05,
+          0.00011566718234560543,
+          3.734238434951611e-05
+        ],
+        [
+          0.00037918723769092463,
+          5.072872519054071e-06,
+          2.8810727933718535e-05,
+          9.327567803219678e-06
+        ],
+        [
+          9.475800508425393e-05,
+          1.2679403122039965e-06,
+          7.196045699959437e-06,
+          2.3313903794360125e-06
+        ],
+        [
+          2.3687077350820487e-05,
+          3.1696778456835023e-07,
+          1.7985965489651684e-06,
+          5.828162497376941e-07
+        ]
+      ],
+      "orders": [
+        [
+          2.002365563587152,
+          2.001283873787526,
+          2.0053015767659774,
+          2.0012412007445097
+        ],
+        [
+          2.0005906769249173,
+          2.0003160733259913,
+          2.001329858323712,
+          2.0003103455798388
+        ],
+        [
+          2.000147624747031,
+          2.000078710021311,
+          2.0003327430839555,
+          2.000077589180258
+        ]
+      ],
+      "fields": [
+        "potential",
+        "electron",
+        "hole",
+        "temperature"
+      ]
+    },
+    "junction": [
+      {
+        "voltage_V": 0.0,
+        "positive_carriers": true,
+        "temperature_range_K": [
+          299.99999999999994,
+          300.00000000000006
+        ],
+        "current_mean_A_m2": 2.591784513658771e-09,
+        "current_spread_A_m2": 4.514001793631211e-07,
+        "current_relative_spread": 1.0344870520326641,
+        "heat_integrals_W_m2": {
+          "joule": 2.1454669676208897e-10,
+          "recombination": 2.2342006953434904e-19,
+          "external": 0.0,
+          "total": 2.1454669698550903e-10
+        },
+        "heat_outflow_W_m2": [
+          0.0,
+          1.3090046086089964e-10
+        ],
+        "lattice_balance_W_m2": -8.36462361246094e-11,
+        "lattice_balance_relative": 0.38987426653442747,
+        "lattice_balance_enforced": true,
+        "gauss_balance_C_m2": 1.6224215530966277e-18,
+        "carrier_balance_A_m2": [
+          -1.5904887694206984e-19,
+          4.3635169572816714e-07
+        ],
+        "electrical_work_W_m2": 2.1454669676208897e-10,
+        "closure": "steady reduced JE + (Eg + 3 kB T) R_SRH + Q_external; no avalanche, optical or carrier-energy model",
+        "converged": true,
+        "iterations": 2,
+        "tolerance": 1e-11,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.00047736772332905705,
+            "l2": 0.00047740662765667884,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 2.131032457644744e-07,
+            "l2": 2.1312825127042182e-07,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 4.389559004876286e-14,
+            "l2": 4.7162476643929487e-14
+          }
+        ],
+        "seconds": 0.08332380000501871,
+        "nodes": 161,
+        "maximum_residual": 4.389559004876286e-14
+      },
+      {
+        "voltage_V": 0.1,
+        "positive_carriers": true,
+        "temperature_range_K": [
+          300.0,
+          300.0000000000002
+        ],
+        "current_mean_A_m2": -2.7341142763708913e-05,
+        "current_spread_A_m2": 6.503825871077216e-07,
+        "current_relative_spread": 0.023475894345750356,
+        "heat_integrals_W_m2": {
+          "joule": -2.293427360075709e-05,
+          "recombination": 3.896136945154154e-05,
+          "external": 0.0,
+          "total": 1.6027095850784443e-05
+        },
+        "heat_outflow_W_m2": [
+          0.0003092221748022885,
+          -6.002916931586961e-09
+        ],
+        "lattice_balance_W_m2": 0.0002931890760345724,
+        "lattice_balance_relative": 0.9481318235519559,
+        "lattice_balance_enforced": true,
+        "gauss_balance_C_m2": -1.2684602766807353e-19,
+        "carrier_balance_A_m2": [
+          9.213661939438139e-08,
+          2.9654931325910324e-09
+        ],
+        "electrical_work_W_m2": -2.2934273600757086e-05,
+        "closure": "steady reduced JE + (Eg + 3 kB T) R_SRH + Q_external; no avalanche, optical or carrier-energy model",
+        "converged": true,
+        "iterations": 6,
+        "tolerance": 1e-11,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.006092338485087977,
+            "l2": 0.011136441955470432,
+            "step": 0.17795083559039165
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0006217589448785871,
+            "l2": 0.002414943873233125,
+            "step": 0.5
+          },
+          {
+            "iteration": 2,
+            "residual": 0.00046509298964160284,
+            "l2": 0.0013570630522524694,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 0.00018112573196308514,
+            "l2": 0.00029746531348607305,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.4246055455826178e-06,
+            "l2": 3.841746480267874e-06,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 1.512745451167925e-10,
+            "l2": 2.3888621339848676e-10,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 6.449954447669195e-15,
+            "l2": 1.8824978927159798e-14
+          }
+        ],
+        "seconds": 0.16229350003413856,
+        "nodes": 161,
+        "maximum_residual": 6.449954447669195e-15
+      },
+      {
+        "voltage_V": 0.2,
+        "positive_carriers": true,
+        "temperature_range_K": [
+          300.0,
+          300.0000000000014
+        ],
+        "current_mean_A_m2": -0.0002264024336521097,
+        "current_spread_A_m2": 8.645864649179128e-07,
+        "current_relative_spread": 0.0038111956967923515,
+        "heat_integrals_W_m2": {
+          "joule": -0.00016727835320960288,
+          "recombination": 0.0003196935482900065,
+          "external": 0.0,
+          "total": 0.00015241519508040366
+        },
+        "heat_outflow_W_m2": [
+          -3.540464286817494e-08,
+          -3.539084650711413e-08
+        ],
+        "lattice_balance_W_m2": -0.00015248599056977895,
+        "lattice_balance_relative": 1.0004644910196647,
+        "lattice_balance_enforced": true,
+        "gauss_balance_C_m2": 2.2536484763906167e-20,
+        "carrier_balance_A_m2": [
+          8.868087630277042e-08,
+          -4.2402460386750836e-10
+        ],
+        "electrical_work_W_m2": -0.00016727835320960288,
+        "closure": "steady reduced JE + (Eg + 3 kB T) R_SRH + Q_external; no avalanche, optical or carrier-energy model",
+        "converged": true,
+        "iterations": 7,
+        "tolerance": 1e-11,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.0057076578457759776,
+            "l2": 0.01933577385328469,
+            "step": 0.13334500003900154
+          },
+          {
+            "iteration": 1,
+            "residual": 0.003121639196759612,
+            "l2": 0.00966658398159268,
+            "step": 0.25
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0011361548783647684,
+            "l2": 0.003636232348422245,
+            "step": 0.5
+          },
+          {
+            "iteration": 3,
+            "residual": 0.00012432320488647342,
+            "l2": 0.000866965846878001,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 6.561281631533586e-06,
+            "l2": 6.122097665965606e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 1.1470388826705666e-07,
+            "l2": 4.1326225447427715e-07,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 1.7681760879610097e-11,
+            "l2": 4.882485203042193e-11,
+            "step": 1.0
+          },
+          {
+            "iteration": 7,
+            "residual": 1.7061094648640687e-14,
+            "l2": 3.35567458152968e-14
+          }
+        ],
+        "seconds": 0.2537019000155851,
+        "nodes": 161,
+        "maximum_residual": 1.7061094648640687e-14
+      },
+      {
+        "voltage_V": 0.30000000000000004,
+        "positive_carriers": true,
+        "temperature_range_K": [
+          300.0,
+          300.00000000001097
+        ],
+        "current_mean_A_m2": -0.0018232715756704438,
+        "current_spread_A_m2": 8.198764721726107e-07,
+        "current_relative_spread": 0.0004495692115123426,
+        "heat_integrals_W_m2": {
+          "joule": -0.001164810205722679,
+          "recombination": 0.0024509689540714915,
+          "external": 0.0,
+          "total": 0.0012861587483488125
+        },
+        "heat_outflow_W_m2": [
+          0.0006182597940843285,
+          0.000618259839849448
+        ],
+        "lattice_balance_W_m2": -4.9639114415036016e-05,
+        "lattice_balance_relative": 0.038594858122112344,
+        "lattice_balance_enforced": true,
+        "gauss_balance_C_m2": 7.201759576303081e-20,
+        "carrier_balance_A_m2": [
+          4.23235234848357e-07,
+          1.197387342706177e-09
+        ],
+        "electrical_work_W_m2": -0.0011648102057226788,
+        "closure": "steady reduced JE + (Eg + 3 kB T) R_SRH + Q_external; no avalanche, optical or carrier-energy model",
+        "converged": true,
+        "iterations": 7,
+        "tolerance": 1e-11,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.005298949780945265,
+            "l2": 0.023973292697176782,
+            "step": 0.12844992708163808
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0032388586729855126,
+            "l2": 0.012413760603115484,
+            "step": 0.25
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0011443197502273175,
+            "l2": 0.0040821099622923756,
+            "step": 0.5
+          },
+          {
+            "iteration": 3,
+            "residual": 0.00012325677394353163,
+            "l2": 0.0008696348165029419,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.2725502179817126e-05,
+            "l2": 0.00010883855488477421,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 4.1119093805695437e-07,
+            "l2": 1.6233463046642378e-06,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 6.03897492241839e-11,
+            "l2": 2.3438838398634206e-10,
+            "step": 1.0
+          },
+          {
+            "iteration": 7,
+            "residual": 1.1409710548762896e-14,
+            "l2": 3.294261567803226e-14
+          }
+        ],
+        "seconds": 0.22857439995277673,
+        "nodes": 161,
+        "maximum_residual": 1.1409710548762896e-14
+      },
+      {
+        "voltage_V": 0.4,
+        "positive_carriers": true,
+        "temperature_range_K": [
+          300.0,
+          300.0000000000801
+        ],
+        "current_mean_A_m2": -0.017784674472296154,
+        "current_spread_A_m2": 8.047297701020695e-07,
+        "current_relative_spread": 4.5247449327365336e-05,
+        "heat_integrals_W_m2": {
+          "joule": -0.009583406103276342,
+          "recombination": 0.018984891003483627,
+          "external": 0.0,
+          "total": 0.009401484900207282
+        },
+        "heat_outflow_W_m2": [
+          0.004946377909445373,
+          0.004637149717700257
+        ],
+        "lattice_balance_W_m2": 0.00018204272693834837,
+        "lattice_balance_relative": 0.018995377696069543,
+        "lattice_balance_enforced": true,
+        "gauss_balance_C_m2": 4.457335088850749e-20,
+        "carrier_balance_A_m2": [
+          8.636882869658691e-08,
+          1.0009600266702723e-10
+        ],
+        "electrical_work_W_m2": -0.009583406103276343,
+        "closure": "steady reduced JE + (Eg + 3 kB T) R_SRH + Q_external; no avalanche, optical or carrier-energy model",
+        "converged": true,
+        "iterations": 7,
+        "tolerance": 1e-11,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.004860599782639932,
+            "l2": 0.026479302009581936,
+            "step": 0.13821798280697306
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0028728291854366052,
+            "l2": 0.01126071778343067,
+            "step": 0.25
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0011370450337898443,
+            "l2": 0.004137306321249254,
+            "step": 0.5
+          },
+          {
+            "iteration": 3,
+            "residual": 0.00012105919077288454,
+            "l2": 0.0008648940912646507,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.9531288389266734e-05,
+            "l2": 0.000150900668892902,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 5.18185043088568e-07,
+            "l2": 2.3859007639689216e-06,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 7.048494339065784e-11,
+            "l2": 3.2403892732155225e-10,
+            "step": 1.0
+          },
+          {
+            "iteration": 7,
+            "residual": 2.0274356568141265e-14,
+            "l2": 5.2531679014889856e-14
+          }
+        ],
+        "seconds": 0.19228169997222722,
+        "nodes": 161,
+        "maximum_residual": 2.0274356568141265e-14
+      },
+      {
+        "voltage_V": 0.5,
+        "positive_carriers": true,
+        "temperature_range_K": [
+          300.0,
+          300.0000000003204
+        ],
+        "current_mean_A_m2": -0.29466497892411414,
+        "current_spread_A_m2": 8.20612996388359e-07,
+        "current_relative_spread": 2.784897525607009e-06,
+        "heat_integrals_W_m2": {
+          "joule": -0.12931596120485583,
+          "recombination": 0.15175836434771706,
+          "external": 0.0,
+          "total": 0.022442403142861216
+        },
+        "heat_outflow_W_m2": [
+          0.011118857627559701,
+          0.011737314130145114
+        ],
+        "lattice_balance_W_m2": 0.0004137686148436015,
+        "lattice_balance_relative": 0.018103146022435717,
+        "lattice_balance_enforced": true,
+        "gauss_balance_C_m2": 1.6813350032700414e-19,
+        "carrier_balance_A_m2": [
+          4.413427779209611e-07,
+          2.3920282421485695e-11
+        ],
+        "electrical_work_W_m2": -0.12931596120485586,
+        "closure": "steady reduced JE + (Eg + 3 kB T) R_SRH + Q_external; no avalanche, optical or carrier-energy model",
+        "converged": true,
+        "iterations": 7,
+        "tolerance": 1e-11,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.004384410565671494,
+            "l2": 0.026830391090302514,
+            "step": 0.15139796222124635
+          },
+          {
+            "iteration": 1,
+            "residual": 0.002456842992953822,
+            "l2": 0.01287525508626401,
+            "step": 0.25
+          },
+          {
+            "iteration": 2,
+            "residual": 0.001081025367668272,
+            "l2": 0.005214465544569512,
+            "step": 0.5
+          },
+          {
+            "iteration": 3,
+            "residual": 0.0002501181307442018,
+            "l2": 0.0012730364838340548,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 0.00017620018703306002,
+            "l2": 0.0007529108576155189,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 2.281694621406706e-06,
+            "l2": 1.3981539635135794e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 4.893434310692051e-10,
+            "l2": 2.988539036345642e-09,
+            "step": 1.0
+          },
+          {
+            "iteration": 7,
+            "residual": 3.1997874244128204e-14,
+            "l2": 8.957255805180562e-14
+          }
+        ],
+        "seconds": 0.23312100011389703,
+        "nodes": 161,
+        "maximum_residual": 3.1997874244128204e-14
+      },
+      {
+        "voltage_V": 0.6000000000000001,
+        "positive_carriers": true,
+        "temperature_range_K": [
+          299.9999999913607,
+          300.0
+        ],
+        "current_mean_A_m2": -8.79131260079875,
+        "current_spread_A_m2": 9.193344272517834e-07,
+        "current_relative_spread": 1.0457305160247821e-07,
+        "heat_integrals_W_m2": {
+          "joule": -2.9790029765004657,
+          "recombination": 1.2899690208098706,
+          "external": 0.0,
+          "total": -1.6890339556905956
+        },
+        "heat_outflow_W_m2": [
+          -0.84442939131473,
+          -0.8444293702566644
+        ],
+        "lattice_balance_W_m2": 0.00017519411920097205,
+        "lattice_balance_relative": 0.00010372445066051997,
+        "lattice_balance_enforced": true,
+        "gauss_balance_C_m2": 5.1291810899544165e-19,
+        "carrier_balance_A_m2": [
+          2.468207560557545e-07,
+          3.3538249955000765e-10
+        ],
+        "electrical_work_W_m2": -2.979002976500466,
+        "closure": "steady reduced JE + (Eg + 3 kB T) R_SRH + Q_external; no avalanche, optical or carrier-energy model",
+        "converged": true,
+        "iterations": 7,
+        "tolerance": 1e-11,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.003858030104959031,
+            "l2": 0.02474815640433835,
+            "step": 0.08369335588922941
+          },
+          {
+            "iteration": 1,
+            "residual": 0.003283783873376303,
+            "l2": 0.020397514298073884,
+            "step": 0.18555493128250056
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0019145282053966853,
+            "l2": 0.008357916180917637,
+            "step": 0.5
+          },
+          {
+            "iteration": 3,
+            "residual": 0.0009754171172995656,
+            "l2": 0.005934632257676406,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 0.0007877834173869928,
+            "l2": 0.00467848069357377,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 8.909865770687986e-06,
+            "l2": 5.337108643810163e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 8.025378986234907e-10,
+            "l2": 2.7594497932888272e-09,
+            "step": 1.0
+          },
+          {
+            "iteration": 7,
+            "residual": 8.92487952363748e-14,
+            "l2": 3.226538824026322e-13
+          }
+        ],
+        "seconds": 0.2600461000110954,
+        "nodes": 161,
+        "maximum_residual": 8.92487952363748e-14
+      },
+      {
+        "voltage_V": 0.7000000000000001,
+        "positive_carriers": true,
+        "temperature_range_K": [
+          299.99999960334253,
+          300.0
+        ],
+        "current_mean_A_m2": -336.55590572856534,
+        "current_spread_A_m2": 9.395817528456973e-07,
+        "current_relative_spread": 2.7917553533798803e-09,
+        "heat_integrals_W_m2": {
+          "joule": -80.38893162900857,
+          "recombination": 12.49592512590985,
+          "external": 0.0,
+          "total": -67.89300650309873
+        },
+        "heat_outflow_W_m2": [
+          -33.94881861236279,
+          -33.9444817967733
+        ],
+        "lattice_balance_W_m2": -0.0002939060373563507,
+        "lattice_balance_relative": 4.328940198594339e-06,
+        "lattice_balance_enforced": true,
+        "gauss_balance_C_m2": 8.422590811441037e-20,
+        "carrier_balance_A_m2": [
+          2.812362467352614e-07,
+          3.3092462103923026e-10
+        ],
+        "electrical_work_W_m2": -80.38893162900857,
+        "closure": "steady reduced JE + (Eg + 3 kB T) R_SRH + Q_external; no avalanche, optical or carrier-energy model",
+        "converged": true,
+        "iterations": 8,
+        "tolerance": 1e-11,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.012100919954191172,
+            "l2": 0.029194337168638285,
+            "step": 0.046834752723281275
+          },
+          {
+            "iteration": 1,
+            "residual": 0.005290154162909342,
+            "l2": 0.0205237304262662,
+            "step": 0.09807479174754813
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0025740291291003786,
+            "l2": 0.014330044733531902,
+            "step": 0.20302253689991806
+          },
+          {
+            "iteration": 3,
+            "residual": 0.0015621072198628162,
+            "l2": 0.006987623012293914,
+            "step": 0.5
+          },
+          {
+            "iteration": 4,
+            "residual": 0.0005155920419558442,
+            "l2": 0.0034188418700261763,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 0.00042950070789498344,
+            "l2": 0.002794456186409716,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 5.553400237490151e-06,
+            "l2": 3.462713435876888e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 7,
+            "residual": 5.148114822503338e-10,
+            "l2": 2.5828759809839933e-09,
+            "step": 1.0
+          },
+          {
+            "iteration": 8,
+            "residual": 1.0947857402868391e-13,
+            "l2": 3.8902591003849116e-13
+          }
+        ],
+        "seconds": 0.2549242000095546,
+        "nodes": 161,
+        "maximum_residual": 1.0947857402868391e-13
+      },
+      {
+        "voltage_V": 0.8,
+        "positive_carriers": true,
+        "temperature_range_K": [
+          299.99998967732205,
+          300.0
+        ],
+        "current_mean_A_m2": -13279.065594938944,
+        "current_spread_A_m2": 9.508039511274546e-07,
+        "current_relative_spread": 7.160172109230619e-11,
+        "heat_integrals_W_m2": {
+          "joule": -1843.8990099282303,
+          "recombination": 154.94536748572568,
+          "external": 0.0,
+          "total": -1688.9536424425048
+        },
+        "heat_outflow_W_m2": [
+          -844.6950500103516,
+          -844.258503175539
+        ],
+        "lattice_balance_W_m2": 8.925661427383602e-05,
+        "lattice_balance_relative": 5.284728486967604e-08,
+        "lattice_balance_enforced": true,
+        "gauss_balance_C_m2": -1.024372198779544e-19,
+        "carrier_balance_A_m2": [
+          4.242817936983556e-07,
+          1.0787459814309841e-10
+        ],
+        "electrical_work_W_m2": -1843.8990099282303,
+        "closure": "steady reduced JE + (Eg + 3 kB T) R_SRH + Q_external; no avalanche, optical or carrier-energy model",
+        "converged": true,
+        "iterations": 8,
+        "tolerance": 1e-11,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.012094982849244781,
+            "l2": 0.026266293401862578,
+            "step": 0.0534807203000184
+          },
+          {
+            "iteration": 1,
+            "residual": 0.005117319199492215,
+            "l2": 0.016635676289711892,
+            "step": 0.11081236308982949
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0019770769907513247,
+            "l2": 0.010679656270672822,
+            "step": 0.22464953859141829
+          },
+          {
+            "iteration": 3,
+            "residual": 0.0011669061570409405,
+            "l2": 0.004946719002146943,
+            "step": 0.5
+          },
+          {
+            "iteration": 4,
+            "residual": 0.00028150422642804615,
+            "l2": 0.001971552717478954,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 0.00025828947255662706,
+            "l2": 0.001654305696177807,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 3.5265317301299227e-06,
+            "l2": 2.3813748468213613e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 7,
+            "residual": 2.879816249293242e-10,
+            "l2": 1.641811506183948e-09,
+            "step": 1.0
+          },
+          {
+            "iteration": 8,
+            "residual": 1.06411113021452e-13,
+            "l2": 4.11247532089943e-13
+          }
+        ],
+        "seconds": 0.2127942000515759,
+        "nodes": 161,
+        "maximum_residual": 1.06411113021452e-13
+      }
+    ],
+    "junction_refinement": [
+      {
+        "nodes": 41,
+        "current_A_m2": -13291.474822911894,
+        "peak_field_V_m": 286369.1834919472
+      },
+      {
+        "nodes": 81,
+        "current_A_m2": -13281.551134879928,
+        "peak_field_V_m": 288638.07883609016
+      },
+      {
+        "nodes": 161,
+        "current_A_m2": -13279.065594938944,
+        "peak_field_V_m": 289200.13761537755
+      },
+      {
+        "nodes": 321,
+        "current_A_m2": -13278.443923724426,
+        "peak_field_V_m": 289340.1919543354
+      }
+    ],
+    "junction_carrier_mesh_log10_RMS": [
+      4.560667675496933e-05,
+      4.567385985851064e-05
+    ],
+    "feedback": {
+      "voltage_V": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75,
+        2.0,
+        2.25,
+        2.5
+      ],
+      "coupled_current_A_m2": [
+        0.0,
+        -4003804.4185474776,
+        -7997814.663054486,
+        -11972379.556007635,
+        -15918128.733358819,
+        -19826100.449046783,
+        -23687855.192985877,
+        -27495571.83438743,
+        -31242124.08525505,
+        -34921136.13959976,
+        -38527017.45243143
+      ],
+      "isothermal_current_A_m2": [
+        0.0,
+        -4005441.5849999962,
+        -8010883.1699999925,
+        -12016324.754999992,
+        -16021766.339999992,
+        -20027207.924999986,
+        -24032649.50999998,
+        -28038091.094999976,
+        -32043532.67999997,
+        -36048974.26499997,
+        -40054415.84999998
+      ],
+      "peak_temperature_K": [
+        300.0,
+        300.18401716498255,
+        300.73539306988494,
+        301.6521132865834,
+        302.93086105056074,
+        304.56707639500655,
+        306.5550354315637,
+        308.88794699021923,
+        311.55806222981084,
+        314.55679419673453,
+        317.87484281305
+      ],
+      "current_reduction_fraction": 0.03813308383496361
+    },
+    "refinement": [
+      {
+        "nodes": 41,
+        "current_A_m2": -38527871.840421036,
+        "peak_K": 317.87484258368517
+      },
+      {
+        "nodes": 81,
+        "current_A_m2": -38527188.32639297,
+        "peak_K": 317.8748427658033
+      },
+      {
+        "nodes": 161,
+        "current_A_m2": -38527017.452431455,
+        "peak_K": 317.87484281305007
+      },
+      {
+        "nodes": 321,
+        "current_A_m2": -38526974.734651834,
+        "peak_K": 317.87484282350187
+      }
+    ],
+    "environment": {
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.2",
+      "scipy": "1.18.0",
+      "platform": "Windows-11-10.0.26300-SP0"
+    }
+  }
+}

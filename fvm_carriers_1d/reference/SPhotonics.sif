@@ -1,0 +1,228 @@
+ 
+Header 
+  Check Keywords ignore
+  Echo off
+  Numbering off
+  Mesh DB "." "mesh"
+End 
+ 
+$C0    = 2.99792e8
+$eps0  = 8.8541878176204e-12
+$mue0  = pi*4.0e-7
+$kb    = 1.3806488e-23
+$q0    = 1.60213377e-19
+$tm    = 300
+$Vt    = kb*tm/q0
+$x0  = 1
+$y0  = 2
+$wx  = 5
+$wy  = 5
+$n0  = 1e+20
+$UL  = 1e-06
+$UT  = 1e-15
+$UF  = 1e+12
+$mesh_cl  = 0.003292
+ 
+Simulation 
+  Max Output Level = Integer 6
+  BDF Order = Integer 2
+  Coordinate Mapping(3) = Integer 1 2 3
+  Coordinate System = String "Cartesian 2D"
+  Output Intervals = Integer 1
+  Post File = File "case"
+  Simulation Type = String "Steady"
+  Steady State Max Iterations = Integer 1
+  Steady State Min Iterations = Integer 1
+  Steady State Convergence Tolerance = Real 1e-02
+  Steady State Relaxation Factor = Real 1.0
+  Timestep Intervals = Integer 1
+  Timestep sizes = Real 1.0
+  Timestepping Method = String "BDF"
+  Use Mesh Names = Logical False
+  Coordinate Scaling = Real 1.0
+  Post File = File "case.vtu" 
+End 
+ 
+Constants 
+  Working temperature = Real $tm
+  Electrons and holes norm = Real $n0 
+End 
+ 
+Body Force 1
+End 
+ 
+Body 1
+  Target Bodies(1) = Integer 1
+  Equation = Integer 1
+  Material = Integer 1
+  Initial Condition = Integer 1
+  Body Force = Integer 1
+End 
+ 
+Initial Condition 1
+  Number of Dopings = Integer 4
+  Hole Doping 1 General Function = Integer 1
+  Hole Doping 1 Integer Count = Integer 5
+  Hole Doping 1 Integers(5) = Integer 0 1 2 1 4
+  Hole Doping 1 Float Count = Integer 13
+  Hole Doping 1 Floats(13) = Real 10000 0.625 -0.5 0 0.625 -0.11335 0 1.4034 0.2267 6 9.2e+17 2e+16 0.0767
+  Electron Doping 2 General Function = Integer 1
+  Electron Doping 2 Integer Count = Integer 5
+  Electron Doping 2 Integers(5) = Integer 0 1 2 1 4
+  Electron Doping 2 Float Count = Integer 13
+  Electron Doping 2 Floats(13) = Real 10000 0.625 -0.5 0 0.225 -0.03225 0 0.579 0.0645 6 2.009e+20 9e+17 0.0645
+  Electron Doping 3 General Function = Integer 1
+  Electron Doping 3 Integer Count = Integer 5
+  Electron Doping 3 Integers(5) = Integer 0 1 2 1 1
+  Electron Doping 3 Float Count = Integer 13
+  Electron Doping 3 Floats(13) = Real 10000 0.625 -0.5 0 0.625 -0.9323 0 1.5208 0.1354 6 8e+19 2e+16 0.1354
+  Electron Doping 4 General Function = Integer 1
+  Electron Doping 4 Integer Count = Integer 5
+  Electron Doping 4 Integers(5) = Integer 0 1 2 0 0
+  Electron Doping 4 Float Count = Integer 13
+  Electron Doping 4 Floats(13) = Real 10000 0.625 -0.5 0 0.625 -0.5 0 1.25 1 6 2e+16 2e+16 0
+End 
+ 
+Material 1
+  Dielectric permittivity = Real MATC "12*eps0"
+  Mobility of electrons = Real 1471
+  Mobility of holes = Real 470.5
+  Background doping concentration = Real 1.05494e+10
+  Number of Recombinations = Integer 1
+  Recombination 1 function = Variable Coordinate, Carriers
+  Real MATC " n=tx[4];p=tx[5];ni2=1.1129e+20;tp=2.0000e-08;tn=2.0000e-08;pn0=4.2198e+02;dm=tp*n+tn*p+pn0;(n*p-ni2)/dm; "
+  Recomb N-derivative 1 function = Variable Coordinate, Carriers
+  Real MATC " n=tx[4];p=tx[5];ni2=1.1129e+20;tp=2.0000e-08;tn=2.0000e-08;pn0=4.2198e+02;dm=tp*n+tn*p+pn0;(tn*p^2+pn0*p+tp*ni2)/(dm*dm); "
+  Recomb P-derivative 1 function = Variable Coordinate, Carriers
+  Real MATC " n=tx[4];p=tx[5];ni2=1.1129e+20;tp=2.0000e-08;tn=2.0000e-08;pn0=4.2198e+02;dm=tp*n+tn*p+pn0;(tp*n^2+pn0*n+tn*ni2)/(dm*dm); "
+End 
+ 
+Material 2
+  Dielectric permittivity = Real MATC "1*eps0"
+  Mobility of electrons = Real 1470
+  Mobility of holes = Real 470.1
+  Background doping concentration = Real 1.05494e+10
+End 
+ 
+Material 3
+  Dielectric permittivity = Real MATC "4*eps0"
+  Mobility of electrons = Real 1470
+  Mobility of holes = Real 470.1
+  Background doping concentration = Real 1.05494e+10
+End 
+ 
+Equation 1
+  Active Solvers(1) = Integer 1
+End 
+ 
+Solver 1
+  BiCGStabl polynomial degree = Integer 2
+  Bubbles = Logical False
+  Equation = String "Carriers"
+  Exec Solver = String "always"
+  Linear System Abort Not Converged = Logical False
+  Linear System Convergence Tolerance = Real 1e-08
+  Linear System Iterative Method = String "BiCGStabl"
+  Linear System Direct Method = String "umfpack"
+  Linear System Max Iterations = Integer 100
+  Linear System Precondition Recompute = Integer 1
+  Linear System Preconditioning = String "ILU2"
+  Linear System Residual Output = Integer 1
+  Linear System Solver = String "Direct"
+  Nonlinear System Convergence Tolerance = Real 1e-05
+  Nonlinear System Max Iterations = Integer 121
+  Nonlinear System Newton After Iterations = Integer 3
+  Nonlinear System Newton After Tolerance = Real 1e-05
+  Nonlinear System Relaxation Factor = Real 0.6
+  Optimize Bandwidth = Logical True
+  Procedure = File "../build_supplied_smooth_scaled/CarriersFVMSolve" "CarriersFVMSolver"
+  Stabilize = Logical True
+  Steady State Convergence Tolerance = Real 1e-06
+  Steady State Relaxation Factor = Real 1.0
+  Variable = String Carriers
+  Variable DOFs = Integer 3
+End 
+ 
+Boundary Condition 1
+  Name = String "Boundary1"
+  Dirichlet = Logical True
+  Voltage = Real 0.5
+  Ni = Real 1.05494e+10
+  Target Boundaries(1) = Integer 1
+End 
+ 
+Boundary Condition 2
+  Name = String "Boundary2"
+  Dirichlet = Logical True
+  Voltage = Real 0.5
+  Ni = Real 1.05494e+10
+  Target Boundaries(1) = Integer 2
+End 
+ 
+Boundary Condition 3
+  Name = String "Boundary3"
+  Neumann Normal = Logical True
+  Target Boundaries(1) = Integer 3
+End 
+ 
+Boundary Condition 4
+  Name = String "Boundary4"
+  Neumann Normal = Logical True
+  Target Boundaries(1) = Integer 4
+End 
+ 
+Boundary Condition 5
+  Name = String "Boundary5"
+  Dirichlet = Logical True
+  Voltage = Real 0.5
+  Ni = Real 1.05494e+10
+  Target Boundaries(1) = Integer 5
+End 
+ 
+Boundary Condition 6
+  Name = String "Boundary6"
+  Dirichlet = Logical True
+  Voltage = Real 0.5
+  Ni = Real 1.05494e+10
+  Target Boundaries(1) = Integer 6
+End 
+ 
+Boundary Condition 7
+  Name = String "Boundary7"
+  Neumann Normal = Logical True
+  Target Boundaries(1) = Integer 7
+End 
+ 
+Boundary Condition 8
+  Name = String "Boundary8"
+  Neumann Normal = Logical True
+  Target Boundaries(1) = Integer 8
+End 
+ 
+Boundary Condition 9
+  Name = String "Boundary9"
+  Dirichlet = Logical True
+  Voltage = Real 0
+  Ni = Real 1.05494e+10
+  Target Boundaries(1) = Integer 9
+End 
+ 
+Boundary Condition 10
+  Name = String "Boundary10"
+  Dirichlet = Logical True
+  Voltage = Real 0
+  Ni = Real 1.05494e+10
+  Target Boundaries(1) = Integer 10
+End 
+ 
+Boundary Condition 11
+  Name = String "Boundary11"
+  Neumann Normal = Logical True
+  Target Boundaries(1) = Integer 11
+End 
+ 
+Boundary Condition 12
+  Name = String "Boundary12"
+  Neumann Normal = Logical True
+  Target Boundaries(1) = Integer 12
+End 

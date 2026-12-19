@@ -1,0 +1,195 @@
+{
+  "framework": "PDetector",
+  "engine": "trained_PINN_calibration",
+  "status": "identified",
+  "non_unique": false,
+  "candidate_only": false,
+  "parameters": {
+    "ionization_scale": {
+      "value": 1.0342902618334653,
+      "bounds": [
+        0.9,
+        1.1
+      ],
+      "local_1sigma": 0.007606922994373357
+    }
+  },
+  "locked_inputs": {
+    "p_contact_um": 0.2,
+    "p_layer_um": 0.6,
+    "transition_um": 0.08,
+    "n_layer_um": 1.23,
+    "substrate_um": 100.0,
+    "p_contact_cm3": 2e+17,
+    "p_layer_cm3": 1e+16,
+    "n_layer_cm3": 1000000000000000.0,
+    "substrate_cm3": 1e+17,
+    "interface_smoothing_um": 0.015,
+    "diameter_um": 30.0,
+    "wavelength_nm": 800.0,
+    "absorption_m_inv": 1000000.0,
+    "reflectance": 0.3,
+    "optical_power_W": 1e-05,
+    "ambient_K": 300.0,
+    "mesh_factor": 1,
+    "avalanche": true,
+    "ionization_law": "quay_temperature_table",
+    "saturation": true,
+    "electron_vsat_m_s": 68000.0,
+    "hole_vsat_m_s": 70000.0,
+    "thermal_option": "substrate_sink",
+    "heat_transfer_W_m2K": 200000.0,
+    "isothermal": false,
+    "material": {},
+    "voltages_V": [
+      0.0,
+      20.0,
+      40.0,
+      60.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0
+    ]
+  },
+  "selected_unknowns": [
+    "ionization_scale"
+  ],
+  "conditions": {
+    "ambient_K": 300.0,
+    "wavelength_nm": 800.0
+  },
+  "voltage_V": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0
+  ],
+  "measured_current_A": [
+    -3.670759735718176e-06,
+    -3.806172935224667e-06,
+    -3.897733925379487e-06,
+    -4.195576447906432e-06,
+    -4.9051031564950855e-06,
+    -5.804091717887803e-06,
+    -7.874835859094409e-06,
+    -1.526170927553387e-05
+  ],
+  "sigma_A": [
+    1.8353798678590882e-08,
+    1.9030864676123334e-08,
+    1.9488669626897436e-08,
+    2.097788223953216e-08,
+    2.452551578247543e-08,
+    2.9020458589439013e-08,
+    3.9374179295472045e-08,
+    7.630854637766935e-08
+  ],
+  "effective_sigma_A": [
+    6.269712141722655e-08,
+    6.500999897451852e-08,
+    6.657387428375204e-08,
+    7.16610688000206e-08,
+    8.377989035194232e-08,
+    9.913474848604723e-08,
+    1.345033659365272e-07,
+    2.606722608869825e-07
+  ],
+  "fitted_current_A": [
+    -3.6704144082127516e-06,
+    -3.8058190993666717e-06,
+    -3.898010829932064e-06,
+    -4.194315963517098e-06,
+    -4.897722994686178e-06,
+    -5.787791508848641e-06,
+    -7.844813709929715e-06,
+    -1.529846234800336e-05
+  ],
+  "physics_current_A": [
+    -3.670759735718176e-06,
+    -3.80617293244574e-06,
+    -3.897697178516252e-06,
+    -4.19326743725077e-06,
+    -4.8939295625831374e-06,
+    -5.777611690372817e-06,
+    -7.797316544988762e-06,
+    -1.4844212890680447e-05
+  ],
+  "residual_A": [
+    3.453275054245753e-10,
+    3.5383585799520935e-10,
+    -2.769045525770762e-10,
+    1.2604843893341495e-09,
+    7.380161808907629e-09,
+    1.6300209039162116e-08,
+    3.002214916469403e-08,
+    -3.675307246949028e-08
+  ],
+  "weighted_residual": [
+    0.005507868585011204,
+    0.005442791317900185,
+    -0.004159357639257255,
+    0.01758952818372962,
+    0.08808989577218432,
+    0.16442477827495872,
+    0.22320741905345054,
+    -0.1409934158104571
+  ],
+  "chi_squared": 0.10488268502170418,
+  "degrees_of_freedom": 7,
+  "scaled_jacobian_rank": 1,
+  "singular_values": [
+    26.291839702851583
+  ],
+  "condition_number": 1.0,
+  "alternatives": [
+    {
+      "values": {
+        "ionization_scale": 1.0342902516788823
+      },
+      "chi_squared": 0.10488268502428498
+    },
+    {
+      "values": {
+        "ionization_scale": 1.0342902516811785
+      },
+      "chi_squared": 0.10488268502431645
+    },
+    {
+      "values": {
+        "ionization_scale": 1.0342902517502937
+      },
+      "chi_squared": 0.10488268502424548
+    },
+    {
+      "values": {
+        "ionization_scale": 1.0342902618334653
+      },
+      "chi_squared": 0.10488268502170418
+    },
+    {
+      "values": {
+        "ionization_scale": 1.0342902527223645
+      },
+      "chi_squared": 0.10488268502386539
+    }
+  ],
+  "physics_rechecked": true,
+  "model_vs_physics": {
+    "rms_relative": 0.011052861857498642,
+    "maximum_relative": 0.03060111443215028
+  },
+  "physics_vs_measurement": {
+    "rms_relative": 0.010437610943507447,
+    "maximum_relative": 0.027355807748396382
+  },
+  "model_version": 1,
+  "solver_fingerprint": "b11e88d8fd8024a57ef9735c63284ee7642232b11bac57e8c1238302ef2bc551",
+  "second_measurement": null,
+  "uncertainty_scope": "Local weighted sensitivity; includes supplied sigma and held-out emulator RMS. No global uniqueness or experimental validation claim.",
+  "seconds": 7.812073900015093
+}
