@@ -25,6 +25,21 @@ function Find-PDetectorPython {
     throw 'Python 3.12 or newer was not found. Install Python from https://www.python.org/downloads/windows/, reopen PowerShell, then run .\run_PDetector.ps1 again.'
 }
 
+function Get-PDetectorRequirementSignatures([string]$File, [hashtable]$Seen) {
+    $resolved = [IO.Path]::GetFullPath($File)
+    if ($Seen.ContainsKey($resolved)) { return }
+    $Seen[$resolved] = $true
+    $hasher = [System.Security.Cryptography.SHA256]::Create()
+    try { [BitConverter]::ToString($hasher.ComputeHash([IO.File]::ReadAllBytes($resolved))).Replace('-', '') }
+    finally { $hasher.Dispose() }
+    foreach ($line in [IO.File]::ReadAllLines($resolved)) {
+        if ($line -match '^\s*(?:-r\s*|--requirement(?:\s+|=)|-c\s*|--constraint(?:\s+|=))(.+?)\s*$') {
+            $included = ($Matches[1] -replace '\s+#.*$', '').Trim().Trim('"').Trim("'")
+            Get-PDetectorRequirementSignatures (Join-Path ([IO.Path]::GetDirectoryName($resolved)) $included) $Seen
+        }
+    }
+}
+
 try {
     # Keep one launcher/server per installation; updates must not touch a running app.
     try {
@@ -74,7 +89,8 @@ try {
     $pdetectorRequirements = Join-Path $PSScriptRoot 'pdetector\requirements.txt'
     $pdetectorHasher = [System.Security.Cryptography.SHA256]::Create()
     try {
-        $pdetectorRequirementsHash = [BitConverter]::ToString($pdetectorHasher.ComputeHash([IO.File]::ReadAllBytes($pdetectorRequirements))).Replace('-', '')
+        $pdetectorSignatures = @(Get-PDetectorRequirementSignatures $pdetectorRequirements @{}) -join "`n"
+        $pdetectorRequirementsHash = [BitConverter]::ToString($pdetectorHasher.ComputeHash([Text.Encoding]::UTF8.GetBytes($pdetectorSignatures))).Replace('-', '')
     } finally { $pdetectorHasher.Dispose() }
     $pdetectorRequirementsStamp = Join-Path $PSScriptRoot '.venv\pdetector-requirements.sha256'
     $pdetectorRequirementsChanged = -not (Test-Path -LiteralPath $pdetectorRequirementsStamp)

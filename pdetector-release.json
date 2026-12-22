@@ -2216,8 +2216,8 @@
       "text_sha256": "4906fcd69c2345036e3ec14152d7b2828536c82a67802d41b07353cc3e27f641"
     },
     "pdetector/test_launcher.py": {
-      "sha256": "76af229978cbb85d9e38e440096d369c2f49bb33858910351ce91493ac9bd903",
-      "text_sha256": "76af229978cbb85d9e38e440096d369c2f49bb33858910351ce91493ac9bd903"
+      "sha256": "4be61b0e418210ee53e0b0c2c8e9bda9f89b9ac3e46ad83f80661bde8d5b9399",
+      "text_sha256": "4be61b0e418210ee53e0b0c2c8e9bda9f89b9ac3e46ad83f80661bde8d5b9399"
     },
     "pdetector/test_localization.py": {
       "sha256": "fcf747c38fd5dc96e86a00c8db66d29fe3b4e0924ff2a24ac4eb5de6d6205ee2",
@@ -2327,8 +2327,8 @@
       "text_sha256": "8451039414513d47ef83d2bc59663c6c3c80bc86ea3af6f4cf6d6bc1fb22f4cb"
     },
     "run_PDetector.ps1": {
-      "sha256": "d598ff353410e10cbffc347c2a77678312b937cfcea4852a23278672072cd77e",
-      "text_sha256": "d598ff353410e10cbffc347c2a77678312b937cfcea4852a23278672072cd77e"
+      "sha256": "e09b0d3307fd2f91edfc9fab719ee7c7ca74148dc2dd6831f6c54dc35364cfcf",
+      "text_sha256": "e09b0d3307fd2f91edfc9fab719ee7c7ca74148dc2dd6831f6c54dc35364cfcf"
     },
     "simulator/README.md": {
       "sha256": "d056b4542ec3c099cd3f447518a0ac93e42cc5eac88d1e0917f95328e0ee6355",

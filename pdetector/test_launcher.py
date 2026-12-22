@@ -113,12 +113,23 @@ class LauncherTests(unittest.TestCase):
         self.assertFalse((self.root/'app-call.json').exists())
 
     def test_changed_requirements_are_installed_before_launch(self):
+        (self.root/'apd1dsolver').mkdir()
+        included=self.root/'apd1dsolver/requirements.txt'
+        included.write_text('# Included requirements\n')
+        (self.root/'pdetector/requirements.txt').write_text('-r ../apd1dsolver/requirements.txt\n')
         result=self.run_launcher(['--help'])
         self.assertEqual(result.returncode,0,result.stdout+result.stderr)
         (self.root/'pdetector/requirements.txt').write_text('# Changed dependency requirements\n')
         result=self.run_launcher(['--help'])
         self.assertEqual(result.returncode,0,result.stdout+result.stderr)
         self.assertEqual(len((self.root/'pip-calls.jsonl').read_text().splitlines()),2)
+        (self.root/'pdetector/requirements.txt').write_text('--requirement=../apd1dsolver/requirements.txt\n')
+        result=self.run_launcher(['--help'])
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        included.write_text('# Changed included requirements\n')
+        result=self.run_launcher(['--help'])
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        self.assertEqual(len((self.root/'pip-calls.jsonl').read_text().splitlines()),4)
 
     def test_running_installation_cannot_be_updated_or_started_twice(self):
         command="$f=[IO.File]::Open($args[0], 'OpenOrCreate', 'ReadWrite', 'None'); Write-Output 'locked'; [Console]::ReadLine() | Out-Null; $f.Dispose()"
