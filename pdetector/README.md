@@ -194,14 +194,14 @@ two temperatures alone resolve the ambiguity.
 
 ## Interface language / 界面语言
 
-Use **Language** in the sidebar to select **English** or **简体中文**. The choice is
+Use **Language** in the sidebar to select **English** or **中文**. The choice is
 saved in this browser. Navigation, titles, captions, form labels, parameter names,
 table headers, chart axes/legends, workflow statuses and accessible names switch
 together, including results already on screen. Changing language keeps edited
 inputs, selected model/dataset and current plot options. The implementation PDF
 link selects the matching English or Chinese report.
 
-在侧栏的“语言”中选择 English 或简体中文。浏览器会保存此选择。
+在侧栏的“语言”中选择 English 或中文。浏览器会保存此选择。
 导航、标题、说明、表格、图表与无障碍标签随所选语言统一切换，切换时保留
 已编辑输入与图表选项。实现说明链接会打开相应语言的 PDF。
 
@@ -210,3 +210,9 @@ original meaning and values. Original technical diagnostics are identified as
 such when no reviewed translation exists. Translations are local, with no external
 translation service or added browser dependency. Node is optional for the runtime
 translation unit test; all normal app workflows run with Python and a browser.
+
+
+When upgrading an existing test copy, stop its running server before restarting
+from the updated checkout, then refresh the page. A server launched from an older
+copy keeps serving that copy. The sidebar must show both **English** and **中文**
+buttons; exactly one is active and the interface follows that selection.

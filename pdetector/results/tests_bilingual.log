@@ -54,7 +54,7 @@ test_csv_signed_current_and_sigma_preserved (pdetector.test_round1.RoundOneTests
 test_csv_strict_empty_nan_missing_and_nonpositive (pdetector.test_round1.RoundOneTests.test_csv_strict_empty_nan_missing_and_nonpositive) ... ok
 test_direct_array_fit_cannot_bypass_reserved_features (pdetector.test_round1.RoundOneTests.test_direct_array_fit_cannot_bypass_reserved_features) ... ok
 test_final_evaluation_rejects_unbound_models (pdetector.test_round1.RoundOneTests.test_final_evaluation_rejects_unbound_models) ... ok
-Final evaluation 1/1: C:\Users\aw4wz\OneDrive\Documents\ChatGPT\APD\pdetector\results\pinn\model.zip
+Final evaluation 1/1: C:\Users\aw4wz\OneDrive\Documents\ChatGPT\APD\publication\pdetector-release\pdetector\results\pinn\model.zip
 test_final_report_completes_sha_ledger_and_keeps_val_separate (pdetector.test_round1.RoundOneTests.test_final_report_completes_sha_ledger_and_keeps_val_separate) ... ok
 test_final_test_ledger_created_before_any_label_access (pdetector.test_round1.RoundOneTests.test_final_test_ledger_created_before_any_label_access) ... ok
 test_frozen_curve_hash_tamper_rejected (pdetector.test_round1.RoundOneTests.test_frozen_curve_hash_tamper_rejected) ... ok
@@ -79,12 +79,14 @@ test_warm_update_freezes_trend_and_pure_data_never_calls_native (pdetector.test_
 test_dynamic_captions_and_parameter_names_have_catalog_entries (pdetector.test_localization.LocalizationTests.test_dynamic_captions_and_parameter_names_have_catalog_entries) ... ok
 test_html_loads_both_locales_and_does_not_depend_on_external_translation (pdetector.test_localization.LocalizationTests.test_html_loads_both_locales_and_does_not_depend_on_external_translation) ... ok
 test_runtime_switching_interpolation_and_progress_use_the_same_locale (pdetector.test_localization.LocalizationTests.test_runtime_switching_interpolation_and_progress_use_the_same_locale) ... ok
+test_sidebar_buttons_select_one_global_language_and_persist_it (pdetector.test_localization.LocalizationTests.test_sidebar_buttons_select_one_global_language_and_persist_it) ... ok
 test_static_labels_and_accessible_names_have_reviewed_translations (pdetector.test_localization.LocalizationTests.test_static_labels_and_accessible_names_have_reviewed_translations) ... ok
 test_translations_preserve_interpolation_fields_and_scientific_units (pdetector.test_localization.LocalizationTests.test_translations_preserve_interpolation_fields_and_scientific_units) ... ok
 test_browser_assets_are_available_and_match_local_files (pdetector.test_localization.LocalizedHTTPTests.test_browser_assets_are_available_and_match_local_files) ... ok
 test_report_link_selects_matching_english_or_chinese_pdf (pdetector.test_localization.LocalizedHTTPTests.test_report_link_selects_matching_english_or_chinese_pdf) ... ok
+test_served_sidebar_has_exact_english_chinese_options (pdetector.test_localization.LocalizedHTTPTests.test_served_sidebar_has_exact_english_chinese_options) ... ok
 
 ----------------------------------------------------------------------
-Ran 80 tests in 11.383s
+Ran 82 tests in 11.059s
 
 OK

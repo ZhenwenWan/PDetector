@@ -26,9 +26,12 @@ function translateDOM(){
  document.querySelectorAll('[data-i18n]').forEach(node=>node.textContent=t(node.dataset.i18n,paramsFor(node)));
  document.querySelectorAll('[data-i18n-aria-label]').forEach(node=>node.setAttribute('aria-label',t(node.dataset.i18nAriaLabel,paramsFor(node))));
 }
+function updateLanguageButtons(locale){
+ document.querySelectorAll('[data-locale]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.locale===locale)));
+}
 function setLanguage(locale,persist=true){
  intl.setLocale(locale);document.documentElement.lang=locale;document.title=t('PDetector | Photodetector design');
- $('#language-select').value=locale;
+ updateLanguageButtons(locale);
  if(persist){try{localStorage.setItem('pdetector.language',locale)}catch{/* Storage may be disabled. */}}
  translateDOM();navigate(currentView,false);updateModelSummary();renderStatus();
  $('#implementation-report').href='/report?lang='+encodeURIComponent(locale);
@@ -187,7 +190,7 @@ $('#measurement-last').onclick=()=>{try{needModel();if(!lastPhysics)throw Error(
 $('#target-last').onclick=()=>{try{if(!lastPhysics)throw Error(t('Run or reopen a simulator experiment first'));$('#target').value=JSON.stringify({voltages_V:lastPhysics.config.voltages_V,current_A:lastPhysics.points.map(p=>p.current_A),rms_tolerance:.02},null,2)}catch(e){fail(e)}};$('#target-example').onclick=async()=>{try{$('#target').value=JSON.stringify(await api('/api/target'),null,2)}catch(e){fail(e)}};$('#target-file').onchange=async e=>{try{const spec=JSON.parse(await e.target.files[0].text());$('#target').value=JSON.stringify(spec.target||spec,null,2)}catch(e){fail(e)}};$('#create-campaign').onclick=()=>{try{run({action:'campaign_create',model_id:needModel(),spec:{config:readCase(),target:JSON.parse($('#target').value),options:JSON.parse($('#inverse-domain').value)}})}catch(e){fail(e)}};function campaignId(){const id=$('#campaign-select').value;if(!id)throw Error(t('Create or choose an inverse campaign first'));return id}$('#run-iteration').onclick=()=>{try{const value=$('#proposed-design').value.trim();run({action:'campaign_step',campaign_id:campaignId(),steps:Number($('#iterations').value),...(value?{design:JSON.parse(value)}:{})})}catch(e){fail(e)}};$('#open-campaign').onclick=async()=>{try{renderCampaign(await api('/api/campaigns/'+campaignId()));$('#output').scrollIntoView({behavior:'smooth'})}catch(e){fail(e)}};$('#ingest-experiment').onclick=()=>{try{const id=$('#experiment-select').value;if(!id)throw Error(t('Choose a simulator experiment'));run({action:'campaign_ingest',campaign_id:campaignId(),experiment_job_id:id})}catch(e){fail(e)}};$('#experiment-file').onchange=async e=>{try{run({action:'campaign_ingest',campaign_id:campaignId(),experiment:JSON.parse(await e.target.files[0].text())})}catch(e){fail(e)}};$('#refresh-history').onclick=()=>refresh().catch(fail);
 
 document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>navigate(b.dataset.view));
-$('#language-select').onchange=event=>setLanguage(event.target.value);
+document.querySelectorAll('[data-locale]').forEach(button=>button.onclick=()=>setLanguage(button.dataset.locale));
 let savedLanguage='en';try{savedLanguage=localStorage.getItem('pdetector.language')||'en'}catch{/* Locale still works without storage. */}
 setLanguage(intl.supported.includes(savedLanguage)?savedLanguage:'en',false);
 api('/api/schema').then(async s=>{schema=s;cfg=structuredClone(s.config);domain=structuredClone(s.domain);renderCase();renderDomain();await refresh()}).catch(fail);

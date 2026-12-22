@@ -80,10 +80,37 @@ console.log('locale runtime contracts passed');
     def test_html_loads_both_locales_and_does_not_depend_on_external_translation(self):
         source=(ROOT/'web.html').read_text(encoding='utf-8')
         self.assertIn('id="language-select"',source)
-        self.assertIn('value="zh-CN"',source)
-        self.assertIn('value="en"',source)
+        self.assertIn('data-locale="zh-CN"',source)
+        self.assertIn('data-locale="en"',source)
         self.assertIn('<script src="/i18n.js"></script><script src="/app.js"></script>',source)
         self.assertNotIn('<script src="https://',source)
+
+    @unittest.skipUnless(shutil.which('node'),'Node is optional for browser-runtime unit checks')
+    def test_sidebar_buttons_select_one_global_language_and_persist_it(self):
+        script=r"""
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const intl=require('./pdetector/i18n.js');
+const source=fs.readFileSync('./pdetector/app.js','utf8');
+const buttonSource=source.slice(source.indexOf('function updateLanguageButtons('),source.indexOf('function progressText('));
+const buttons=['en','zh-CN'].map(locale=>({dataset:{locale},setAttribute(key,value){this[key]=value}}));
+const report={},storage={};
+const context={intl,document:{documentElement:{},querySelectorAll:()=>buttons},
+ t:(...args)=>intl.t(...args),$:()=>report,localStorage:{setItem:(key,value)=>storage[key]=value},
+ translateDOM(){},navigate(){},updateModelSummary(){},renderStatus(){},currentView:'simulator',catalog:{},lastRendered:null};
+vm.createContext(context);vm.runInContext(buttonSource,context);
+for(const language of ['zh-CN','en','zh-CN']){
+ context.setLanguage(language);
+ assert.equal(intl.getLocale(),language);
+ assert.equal(context.document.documentElement.lang,language);
+ assert.equal(storage['pdetector.language'],language);
+ assert.equal(report.href,'/report?lang='+encodeURIComponent(language));
+ assert.equal(buttons.filter(button=>button['aria-pressed']==='true').length,1);
+ assert.equal(buttons.find(button=>button['aria-pressed']==='true').dataset.locale,language);
+}
+assert.equal(context.document.title,'PDetector | 光电探测器设计');
+"""
+        result=subprocess.run(['node','-e',script],cwd=ROOT.parent,capture_output=True,text=True,encoding='utf-8')
+        self.assertEqual(result.returncode,0,result.stderr)
 
 
 class LocalizedHTTPTests(unittest.TestCase):
@@ -105,6 +132,20 @@ class LocalizedHTTPTests(unittest.TestCase):
             with urlopen(self.url+'/'+name,timeout=10) as response:
                 self.assertEqual(response.read(),(ROOT/name).read_bytes())
                 self.assertIn('javascript',response.headers['Content-Type'])
+
+    def test_served_sidebar_has_exact_english_chinese_options(self):
+        with urlopen(self.url+'/',timeout=10) as response:source=response.read().decode('utf-8')
+        buttons=[]
+        class LanguageButtons(HTMLParser):
+            def handle_starttag(self,tag,attrs):
+                attrs=dict(attrs)
+                if tag=='button' and 'data-locale' in attrs:buttons.append(attrs)
+        LanguageButtons().feed(source)
+        self.assertEqual([b['data-locale'] for b in buttons],['en','zh-CN'])
+        self.assertEqual([b['aria-pressed'] for b in buttons],['true','false'])
+        self.assertIn('>English</button>',source)
+        self.assertIn('>中文</button>',source)
+        self.assertNotIn('>简体中文</option>',source)
 
     def test_report_link_selects_matching_english_or_chinese_pdf(self):
         for language,suffix in (('en',''),('zh-CN','_CN')):

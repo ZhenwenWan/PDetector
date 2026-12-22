@@ -10,7 +10,7 @@ PDetector connects a **simulator**, **physics-informed neural surrogate**, **cal
 
 ## Bilingual Round 1 test build
 
-Use **Language** in the sidebar for **English / 简体中文**. Navigation, titles,
+Use **Language** in the sidebar for **English / 中文**. Navigation, titles,
 captions, parameter tables, chart axes/legends and accessibility labels switch
 together. The preference persists; edited inputs and plot selections are retained.
 The report link selects the matching language PDF. Scientific units and JSON/CSV
@@ -30,7 +30,7 @@ cd PDetector
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt
 .\run_PDetector.ps1
-# Full numerical, workflow and language regression suite (80 tests):
+# Full numerical, workflow and language regression suite (82 tests):
 .\run_PDetector.ps1 test
 ```
 
@@ -65,7 +65,7 @@ On Linux/macOS, create and activate a Python 3.12 virtual environment, install t
 - Fresh 8-device benchmark: **289.9x** aggregate speedup including model loading, excluding data generation, training and exports.
 - Model-based calibration recovers hidden ionization scale 1.045 as 1.03429 with the n-layer thickness known; physics recheck differs from the synthetic measurement by 1.044% RMS.
 - Three independent inverse-design simulator experiments; best verified target match **0.101% RMS**; retained candidates 266 initially, then 220, 211 and 209. One model update accepted and two rejected.
-- **80 regression tests pass** (48 original + Round 1 and bilingual checks). See [acceptance audit](pdetector/results/ACCEPTANCE.md), [machine-readable evidence](pdetector/results/validation/acceptance.json), and [training/model bundle](pdetector/results/pinn/).
+- **82 regression tests pass** (48 original + Round 1 and bilingual checks). See [acceptance audit](pdetector/results/ACCEPTANCE.md), [machine-readable evidence](pdetector/results/validation/acceptance.json), and [training/model bundle](pdetector/results/pinn/).
 
 The delivered PINN varies n-layer thickness 1.1–1.3 um and ionization scale 0.9–1.1, at 0,20,40,60,70,75,80,85 V. Other inputs remain fixed. Predictions outside that scope fall back to physics. Calibration and inverse design require a compatible accepted model.
 
@@ -87,4 +87,4 @@ This is a numerical prototype, with simulator-generated experiments rather than 
 
 PDetector 是面向光电探测器的闭环建模、设计与优化浏览器框架，包含仿真器、物理信息神经网络代理、校准器和逆向设计器。当前仅针对一维五层全 InP 原型。代理模型预测候选设计，原生仿真器独立产生实验 I-V 曲线；新增证据用于更新代理，只有通过留出验证的版本才能启用。详见[中文项目页](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html)和[中文用户指南](docs/User_Guide_CN.md)。
 
-侧栏“语言”可切换 English / 简体中文，并保留编辑中的输入和图表选项。当前分支提供 80 项回归测试和 Round 1 的完整数值证据。新的 24 个试验模型均未通过既定验证门限，因此未替换已接受模型。
+侧栏“语言”可切换 English / 中文，并保留编辑中的输入和图表选项。当前分支提供 82 项回归测试和 Round 1 的完整数值证据。新的 24 个试验模型均未通过既定验证门限，因此未替换已接受模型。
