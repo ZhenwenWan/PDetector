@@ -49,7 +49,9 @@ class LauncherTests(unittest.TestCase):
         call=json.loads((self.root/'app-call.json').read_text())
         self.assertEqual(call,{'args':args,'blas':'1','omp':'1'})
         install=json.loads((self.root/'pip-calls.jsonl').read_text().splitlines()[0])
-        self.assertEqual(install[-2:],['-r',str(self.root/'pdetector/requirements.txt')])
+        self.assertEqual(install[-2],'-r')
+        # Windows may expand an 8.3 TEMP alias (RUNNER~1) to its long name.
+        self.assertTrue(Path(install[-1]).samefile(self.root/'pdetector/requirements.txt'))
         result=self.run_launcher(['--help'])
         self.assertEqual(result.returncode,0,result.stdout+result.stderr)
         self.assertEqual(len((self.root/'pip-calls.jsonl').read_text().splitlines()),1)
