@@ -1,5 +1,12 @@
 # PDetector
 
+Round 1 engineering results and exact reproduction commands are in
+[results/ROUND1.md](results/ROUND1.md). The 25/8 model and campaign below are archived
+legacy evidence. New experiments use the independent 25/10/14 whole-device dataset
+and a one-time SHA-recorded final evaluation.
+All 24 new ablation trials failed the unchanged validation gate; none is promoted.
+Physics regularization showed no consistent practical advantage over pure-data controls.
+
 Local browser framework for model-based photodetector design and optimization.
 It has four workspaces: **Simulator**, **PINN surrogate**, **Calibrator**, and
 **Inverse designer**. All devices have five fixed layer roles in a 1D all-InP
@@ -22,6 +29,8 @@ The project `.venv` includes CPU PyTorch. For a fresh environment:
 
 ```powershell
 py -3.12 -m venv .venv
+# If the Windows py launcher or Python 3.12 selector is unavailable:
+# python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt
 ```
 
@@ -33,7 +42,7 @@ py -3.12 -m venv .venv
    Inspect convergence and download JSON, CSV, SVG/PNG and self-contained HTML.
    Predict with the active PINN or verify it against a fresh simulator run.
 2. **PINN surrogate:** select 1-4 continuous features and bounds, generate whole-device
-   training/held-out splits, choose training settings, and train. The delivered
+   train/validation/test splits, choose training settings (zero physics steps is pure data), and train. The archived
    model uses 25 training devices and 8 held-out devices. Inspect validation curves,
    error and training-loss plots; export/import the numeric `model.zip` bundle.
    Only a model satisfying both acceptance thresholds can drive predictions,
@@ -82,7 +91,9 @@ History reopens prior completed results. The header links the detailed PDF repor
 The PINN is a **discrete physics-informed reduced-order field decoder**. It does
 not use continuous-coordinate PDE automatic differentiation. Approximate neural
 fields are not Newton-converged simulator fields. Physics fine tuning is active
-and gradient-tested, but an ablation benefit has not been demonstrated.
+and gradient-tested. Round 1 compares it with both equal-step and wall-budget
+pure-data controls; see results/ablation/COMPARISON.md for the measured verdict.
+No general accuracy, field-consistency or low-data benefit is claimed.
 
 ## Commands
 
@@ -102,8 +113,8 @@ and gradient-tested, but an ablation benefit has not been demonstrated.
 
 The import command is an alternative to generating a new experiment; use a curve
 not already recorded in that campaign. `validate` audits delivered artifacts and
-caches a fresh eight-device benchmark. Delete only the benchmark artifact if a
-new timing run is desired. It also exercises existing-experiment ingestion.
+caches an eight-device benchmark. Use `validate --fresh` to rerun live physics,
+all regression tests and experiment ingestion without trusting the committed test log. It also exercises existing-experiment ingestion.
 `report` regenerates `output/pdf/PDetector_Framework_Implementation_Report.pdf`.
 
 Run the complete regression suite:
@@ -121,12 +132,14 @@ Simulator currents are signed amperes, voltages are reverse-bias magnitudes;
 the anode is 0 V and cathode is positive. UI thickness/doping units are um/cm^-3,
 whereas exported carrier profiles use m^-3. Input schema lives in `config.py`.
 
-The calibrated sigma combines supplied measurement sigma and held-out emulator
-RMS. Local rank and uncertainty do not establish global parameter uniqueness.
+Calibration reports measurement-only chi2_raw separately from chi2_effective, which
+uses supplied sigma, per-bias validation error and ensemble spread. Robust loss,
+shared-condition parameters and independent geometry priors are supported. Local
+rank and uncertainty do not establish global parameter uniqueness.
 Search envelopes combine model error, ensemble spread and distance heuristics;
-they can widen and cannot prove infeasibility or global optimality. The same
-eight holdouts gate feedback-model selection, so post-selection performance
-needs a further independent test set. Only two options are varied in the
+they can widen and cannot prove infeasibility or global optimality. The archived
+eight holdouts gate its feedback-model selection; new dataset_v2 uses validation
+for selection and freezes test labels until explicit final evaluation. Only two options are varied in the
 delivered model, although generation supports up to four trained features.
 
 There is no heterojunction, tunneling, Geiger/transient, circuit, 2D/3D or measured
@@ -143,3 +156,57 @@ and JSON only; there is no pickle or executable code loading.
 catalog; `server.py` local API/jobs; `web.html` browser interface; `exports.py`
 reports; `validation.py` evidence audit; `report.py` detailed PDF builder;
 `test_framework.py` regression tests.
+
+
+## Round 1 workflows
+
+```powershell
+.\run_PDetector.ps1 dataset --output pdetector/results/new_dataset --val-count 10 --test-count 14
+.\run_PDetector.ps1 train --dataset pdetector/results/new_dataset --physics-steps 0 --physics-weight 0 --output pdetector/results/new_A0
+.\run_PDetector.ps1 ablate --dataset pdetector/results/new_dataset --output pdetector/results/new_ablation
+.\run_PDetector.ps1 ablate --dataset pdetector/results/new_dataset --output pdetector/results/new_ablation --wall-baseline
+# Freeze all arms and complete validation-only selection before opening test labels:
+.\run_PDetector.ps1 ablate --dataset pdetector/results/new_dataset --output pdetector/results/new_ablation --final
+# Alternative: a single final batch of pre-frozen models (one access per dataset):
+.\run_PDetector.ps1 evaluate --dataset pdetector/results/new_dataset --models pdetector/results/new_A0/model.zip --split test --output pdetector/results/new_final
+.\run_PDetector.ps1 calibration-stress --output pdetector/results/new_stress
+.\run_PDetector.ps1 calibrate --csv lab.csv --metadata lab.json --loss soft_l1 --profile
+.\run_PDetector.ps1 verify-case --heldout-sample 0 --dataset pdetector/results/dataset_v2
+.\run_PDetector.ps1 test-all
+.\run_PDetector.ps1 validate --fresh
+```
+
+Choose one final-evaluation route per dataset. A second test evaluation is rejected;
+reuse the recorded report. Complete v2 datasets cannot be overwritten by generation.
+Verification labels its case in-sample or out-of-sample; --heldout-sample selects
+validation, never frozen test. Training exits with code 2 when a trial fails the
+unchanged 2% RMS / 5% point gate, including a successfully trained pure-data model.
+
+[Lab template and checklist](examples/LAB_READINESS.md) describe CSV and JSON metadata,
+strict numerical parsing, known operating conditions and independent priors.
+For joint calibration, supply a JSON object with measurements (each with config,
+conditions, voltage/current/sigma arrays and an optional compatible model_path),
+a shared unknowns list, and optional priors. Different temperatures or illumination
+require condition-compatible models; the archived 300 K model does not extrapolate.
+The stress benchmark demonstrates the prior-constrained route, not a claim that
+two temperatures alone resolve the ambiguity.
+
+
+## Interface language / 界面语言
+
+Use **Language** in the sidebar to select **English** or **简体中文**. The choice is
+saved in this browser. Navigation, titles, captions, form labels, parameter names,
+table headers, chart axes/legends, workflow statuses and accessible names switch
+together, including results already on screen. Changing language keeps edited
+inputs, selected model/dataset and current plot options. The implementation PDF
+link selects the matching English or Chinese report.
+
+在侧栏的“语言”中选择 English 或简体中文。浏览器会保存此选择。
+导航、标题、说明、表格、图表与无障碍标签随所选语言统一切换，切换时保留
+已编辑输入与图表选项。实现说明链接会打开相应语言的 PDF。
+
+Physical units, user-entered names, filenames and JSON/CSV schema keys retain their
+original meaning and values. Original technical diagnostics are identified as
+such when no reviewed translation exists. Translations are local, with no external
+translation service or added browser dependency. Node is optional for the runtime
+translation unit test; all normal app workflows run with Python and a browser.

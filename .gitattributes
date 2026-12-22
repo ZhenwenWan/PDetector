@@ -8,3 +8,16 @@ apd1dsolver/solver.py -text
 reference/model.py -text
 pdetector/config.py -text
 pdetector/physics.py -text
+
+# Preserve frozen evidence bytes: dataset and final-report SHA256 records depend on them.
+pdetector/results/dataset_v2/** -text whitespace=cr-at-eol
+pdetector/results/ablation/** -text whitespace=cr-at-eol
+pdetector/results/calibration_stress/** -text whitespace=cr-at-eol
+pdetector/results/cli_data_baseline/** -text whitespace=cr-at-eol
+
+# Large frozen numerical JSON/CSV are reviewed through their human-readable reports.
+pdetector/results/dataset_v2/**/*.json -diff
+pdetector/results/calibration_stress/**/*.json -diff
+pdetector/results/calibration_stress/**/*.csv -diff
+pdetector/results/ablation/**/*.json -diff
+pdetector/results/cli_data_baseline/**/*.json -diff

@@ -6,7 +6,7 @@ from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 import json
 import mimetypes
 from pathlib import Path
-from urllib.parse import urlparse,unquote
+from urllib.parse import urlparse,unquote,parse_qs
 import uuid
 from simulator.export import write_json
 from .config import DEFAULT,DOMAIN,RANGES,LAYERS,validate
@@ -70,7 +70,8 @@ def make_server(port=8766,store=None):
                 result_job(jobid,result,out/'result.json')
             elif action=='dataset':
                 from .dataset import generate
-                result=generate(out,payload['config'],payload['domain'],payload.get('grid_size',5),payload.get('holdouts',8),progress)
+                result=generate(out,payload['config'],payload['domain'],payload.get('grid_size',5),payload.get('holdouts',8),progress,
+                                val_count=payload.get('val_count',10),test_count=payload.get('test_count',14))
                 key=store.add('datasets',{'name':payload.get('name','Five-layer physics dataset'),'path':str(out/'dataset.json')})
                 result['dataset_id']=key;result_job(jobid,result,out/'result.json')
             elif action=='train':
@@ -100,7 +101,7 @@ def make_server(port=8766,store=None):
                 result['campaign_id']=key;write_json(out/'campaign.json',result)
                 report('campaign',result,out);result_job(jobid,result,out/'campaign.json')
             elif action in ('campaign_step','campaign_ingest'):
-                from .inverse import step,ingest
+                from .inverse import step,ingest,resolve_model
                 from .exports import report
                 entry=store.get('campaigns',payload['campaign_id']);path=Path(entry['path'])
                 if action=='campaign_ingest':
@@ -114,13 +115,13 @@ def make_server(port=8766,store=None):
                     if type(steps) is not int or not 1<=steps<=10:raise ValueError('Run 1..10 iterations at a time')
                     for _ in range(steps):result=step(path,progress,payload.get('design'))
                 result['campaign_id']=payload['campaign_id'];write_json(path,result)
-                modelid=register_model(result['model_path'],f'Campaign PINN v{result["history"][-1]["model_version"]}')
+                modelid=register_model(resolve_model(result['model_path']),f'Campaign PINN v{result["history"][-1]["model_version"]}')
                 result['model_id']=modelid
                 store.update('campaigns',payload['campaign_id'],status=result['status'],iterations=len(result['history']))
                 report('campaign',result,path.parent);write_json(out/'result.json',result)
                 result_job(jobid,result,out/'result.json')
                 job=store.get('jobs',jobid)
-                for file in [path,path.parent/'history.csv',Path(result['model_path'])]:
+                for file in [path,path.parent/'history.csv',resolve_model(result['model_path'])]:
                     job['files'].append({'name':file.name,'url':public_file(file)})
                 store.update('jobs',jobid,files=job['files'])
             else:raise ValueError('Unknown action')
@@ -143,6 +144,7 @@ def make_server(port=8766,store=None):
             try:
                 path=unquote(urlparse(self.path).path)
                 if path=='/':return self.file(ROOT/'web.html')
+                if path in ('/i18n.js','/app.js'):return self.file(ROOT/path[1:])
                 if path=='/api/schema':return self.reply({'framework':'PDetector','config':DEFAULT,'domain':DOMAIN,'ranges':RANGES,'layers':LAYERS})
                 if path=='/api/catalog':bootstrap();return self.reply(store.catalog())
                 if path.startswith('/api/jobs/'):
@@ -162,7 +164,11 @@ def make_server(port=8766,store=None):
                     return self.file(file)
                 if path=='/api/target':
                     return self.reply(json.loads((ROOT/'examples/target.json').read_text())['target'])
-                if path=='/report':return self.file(ROOT.parent/'output/pdf/PDetector_Framework_Implementation_Report.pdf')
+                if path=='/report':
+                    language=parse_qs(urlparse(self.path).query).get('lang',['en'])[0]
+                    if language not in ('en','zh-CN'):raise ValueError('Unsupported report language')
+                    suffix='_CN' if language=='zh-CN' else ''
+                    return self.file(ROOT.parent/f'output/pdf/PDetector_Framework_Implementation_Report{suffix}.pdf')
                 if path.startswith('/files/'):
                     file=(ROOT/path[len('/files/'):]).resolve()
                     if not file.is_relative_to(ROOT.resolve()) or file.parts[len(ROOT.parts)] not in ('results','workspace'):

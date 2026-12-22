@@ -18,12 +18,12 @@ ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'results/validation'
 
 
-def run():
+def run(fresh=False):
     OUT.mkdir(parents=True,exist_ok=True)
     manifest,training,held=read(ROOT/'results/dataset')
     model=load(ROOT/'results/pinn/model.zip')
     benchmark_file=OUT/'benchmark.json'
-    if benchmark_file.exists():
+    if benchmark_file.exists() and not fresh:
         benchmark=json.loads(benchmark_file.read_text())
         if benchmark['solver_fingerprint']!=fingerprint():raise ValueError('Benchmark is stale')
     else:
@@ -44,15 +44,22 @@ def run():
     checks['dataset_complete_without_exclusions']=manifest['complete'] and not manifest['excluded']
     checks['source_fingerprint_current']=model.meta['solver_fingerprint']==fingerprint()
     baseline=json.loads((ROOT.parent/'simulator/results/baseline/reproduction.json').read_text())
-    checks['original_three_solver_sources_preserved']=all(hashlib.sha256((ROOT.parent/Path(name)).read_bytes()).hexdigest()==baseline['source_sha256'][name]
-        for name in ['fvm_carriers_1d\\solver.py','apd1dsolver\\solver.py','reference\\model.py'])
+    checks['original_three_solver_sources_preserved']=all(hashlib.sha256((ROOT.parent/Path(name)).read_bytes()).hexdigest()==baseline['source_sha256'][name.replace('/',chr(92))]
+        for name in ['fvm_carriers_1d/solver.py','apd1dsolver/solver.py','reference/model.py'])
     checks['whole_configuration_disjoint_split']=all(not np.any(np.max(abs(model.arrays['train_x']-u),axis=1)<1e-8) for u in model.arrays['heldout_x'])
     curve_errors=[errors(currents(c),p) for (_,c),p in zip(held,predicted)]
     checks['heldout_rms_at_most_2_percent']=max(e['rms_relative'] for e in curve_errors)<=.02
     checks['heldout_max_at_most_5_percent']=max(e['maximum_relative'] for e in curve_errors)<=.05
     checks['all_reported_reference_currents_above_floor']=bool(all(np.all(abs(currents(c))>1e-10) for _,c in held))
     checks['fresh_verification_used_PINN']=all(r['engine']=='PINN' for r in benchmark['rows'])
-    checks['all_48_regression_tests_passed']='Ran 48 tests' in (ROOT/'results/tests.log').read_text() and (ROOT/'results/tests.log').read_text().rstrip().endswith('OK')
+    if fresh:
+        import unittest
+        from .testing import suite
+        with (ROOT/'results/tests_round1.log').open('w',encoding='utf-8') as log:
+            live=unittest.TextTestRunner(stream=log,verbosity=2).run(suite())
+        checks['all_48_regression_tests_passed']=live.wasSuccessful() and live.testsRun>=48
+    else:
+        checks['all_48_regression_tests_passed']='Ran 48 tests' in (ROOT/'results/tests.log').read_text() and (ROOT/'results/tests.log').read_text().rstrip().endswith('OK')
     fit=json.loads((OUT/'calibration/fit.json').read_text())
     checks['calibration_used_trained_model_and_physics_recheck']=fit['engine']=='trained_PINN_calibration' and fit['physics_rechecked'] and fit['status']=='identified'
     campaign_file=OUT/'campaign/campaign.json';campaign=json.loads(campaign_file.read_text())
@@ -69,7 +76,9 @@ def run():
     checks['accepted_feedback_model_validated']=accepted.meta['validated'] and not campaign['pending_update']
     checks['rejected_trial_models_preserve_prior_accepted_model']=campaign['history'][0]['updated_model_accepted'] and all(not h['updated_model_accepted'] for h in campaign['history'][1:]) and accepted.meta['version']==2
     checks['heldout_configurations_not_assimilated']=all(not np.any(np.max(abs(accepted.arrays['train_x']-u),axis=1)<1e-8) for u in accepted.arrays['heldout_x'])
-    imported=OUT/'ingested/campaign.json'
+    imported=OUT/('ingested_fresh/campaign.json' if fresh else 'ingested/campaign.json')
+    if fresh and imported.exists():
+        imported=OUT/f'ingested_fresh_{time.time_ns()}/campaign.json'
     if not imported.exists():
         from .inverse import create,ingest
         spec=json.loads((ROOT/'examples/target.json').read_text())
@@ -84,7 +93,7 @@ def run():
         'limitations':['Five-layer 1D all-InP prototype only; no experimental-device validation.',
             'Discrete finite-volume physics-informed field decoder, not a continuous-coordinate PINN.',
             'Delivered model covers two trained options and eight discrete voltages only.',
-            'Eight holdouts also gate iterative model selection; no independent post-selection test set.',
+            'This audit covers the archived eight-holdout model; Round 1 dataset_v2 has separate validation and frozen final test splits.',
             'Candidate envelopes and ensemble spread are heuristic; no global uniqueness or optimum proof.',
             'Physics fine tuning has no demonstrated ablation benefit.']}
     write_json(OUT/'acceptance.json',result)

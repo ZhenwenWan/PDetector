@@ -19,7 +19,7 @@ Overall audit: PASS
 - PASS: heldout_configurations_not_assimilated
 - PASS: existing_simulator_experiment_imported
 
-Fresh benchmark: 289.9x, 133.207s physics / 0.460s model load plus inference.
+Fresh benchmark: 295.9x, 127.544s physics / 0.431s model load plus inference.
 
 - Five-layer 1D all-InP prototype only; no experimental-device validation.
 - Discrete finite-volume physics-informed field decoder, not a continuous-coordinate PINN.

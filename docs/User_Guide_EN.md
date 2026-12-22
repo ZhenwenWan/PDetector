@@ -1,5 +1,16 @@
 # PDetector
 
+## Language and current test build
+
+Select **Language → English / 简体中文** in the sidebar. Titles, captions,
+parameter tables, chart axes and legends, statuses and accessible names update
+together. The browser remembers the choice, and changing language preserves edits
+and plot settings. The implementation PDF link follows the selected language.
+JSON/CSV keys, units, filenames and user-entered names keep their original values.
+Run `python -m pdetector test` for the complete 80-test regression suite.
+See [Round 1](../pdetector/results/ROUND1.md) for updated scientific limitations.
+
+
 Local browser framework for model-based photodetector design and optimization.
 It has four workspaces: **Simulator**, **PINN surrogate**, **Calibrator**, and
 **Inverse designer**. All devices have five fixed layer roles in a 1D all-InP

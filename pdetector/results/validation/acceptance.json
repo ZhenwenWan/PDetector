@@ -1,6 +1,6 @@
 {
   "framework": "PDetector",
-  "created_utc": "2026-12-19T19:39:53.936897+00:00",
+  "created_utc": "2026-12-22T13:15:37.466652+00:00",
   "passed": true,
   "checks": {
     "dataset_complete_without_exclusions": true,
@@ -62,80 +62,80 @@
     "rows": [
       {
         "heldout_device": 0,
-        "physics_seconds": 16.009529700037092,
-        "prediction_seconds": 0.06091779994312674,
-        "speedup": 262.80544791479167,
+        "physics_seconds": 16.962343299994245,
+        "prediction_seconds": 0.05153519999294076,
+        "speedup": 329.1409231421966,
         "engine": "PINN",
         "rms_relative": 0.0022716670748286582,
         "maximum_relative": 0.006420961969652976
       },
       {
         "heldout_device": 1,
-        "physics_seconds": 15.97304549999535,
-        "prediction_seconds": 0.04804429993964732,
-        "speedup": 332.46494422981505,
+        "physics_seconds": 15.619832000011229,
+        "prediction_seconds": 0.05957759999728296,
+        "speedup": 262.17625417478337,
         "engine": "PINN",
         "rms_relative": 0.006308860053511344,
         "maximum_relative": 0.017499991386768405
       },
       {
         "heldout_device": 2,
-        "physics_seconds": 24.16464580001775,
-        "prediction_seconds": 0.055969899985939264,
-        "speedup": 431.74359443358634,
+        "physics_seconds": 16.588156199999503,
+        "prediction_seconds": 0.05142590000468772,
+        "speedup": 322.5642370573468,
         "engine": "PINN",
         "rms_relative": 0.006324395638370743,
         "maximum_relative": 0.016216563370704647
       },
       {
         "heldout_device": 3,
-        "physics_seconds": 15.846431200043298,
-        "prediction_seconds": 0.04856989998370409,
-        "speedup": 326.26032183224606,
+        "physics_seconds": 19.486119699999108,
+        "prediction_seconds": 0.05349209999258164,
+        "speedup": 364.28032742594644,
         "engine": "PINN",
         "rms_relative": 0.010850304214772517,
         "maximum_relative": 0.028755961257671374
       },
       {
         "heldout_device": 4,
-        "physics_seconds": 13.507739100023173,
-        "prediction_seconds": 0.0463840999873355,
-        "speedup": 291.2148581887169,
+        "physics_seconds": 16.149633200009703,
+        "prediction_seconds": 0.055388399996445514,
+        "speedup": 291.5706754671752,
         "engine": "PINN",
         "rms_relative": 0.013638548989485156,
         "maximum_relative": 0.03757042794897616
       },
       {
         "heldout_device": 5,
-        "physics_seconds": 19.18857689993456,
-        "prediction_seconds": 0.07416900002863258,
-        "speedup": 258.7142457431933,
+        "physics_seconds": 15.383492599998135,
+        "prediction_seconds": 0.058000600009108894,
+        "speedup": 265.2298872353421,
         "engine": "PINN",
         "rms_relative": 0.007362876818374845,
         "maximum_relative": 0.02077387370049509
       },
       {
         "heldout_device": 6,
-        "physics_seconds": 13.871347500011325,
-        "prediction_seconds": 0.07638540002517402,
-        "speedup": 181.59684305429835,
+        "physics_seconds": 13.107502500002738,
+        "prediction_seconds": 0.0529231999971671,
+        "speedup": 247.6702561580623,
         "engine": "PINN",
         "rms_relative": 0.016331915778598955,
         "maximum_relative": 0.04616091852979465
       },
       {
         "heldout_device": 7,
-        "physics_seconds": 14.646138399955817,
-        "prediction_seconds": 0.04910210007801652,
-        "speedup": 298.2792666033654,
+        "physics_seconds": 14.247106400012854,
+        "prediction_seconds": 0.04871319999801926,
+        "speedup": 292.4691131067587,
         "engine": "PINN",
         "rms_relative": 0.011296613129498041,
         "maximum_relative": 0.03189877333966006
       }
     ],
-    "physics_seconds": 133.20745410001837,
-    "prediction_seconds": 0.45954249997157604,
-    "speedup": 289.869716311892,
+    "physics_seconds": 127.54418590002751,
+    "prediction_seconds": 0.43105619998823386,
+    "speedup": 295.8876032951364,
     "scope": "Same eight held-out configurations and eight biases each; fresh continuation solves versus model load plus prediction. Excludes exports, training and dataset generation."
   },
   "environment": {

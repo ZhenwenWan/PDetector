@@ -1,0 +1,86 @@
+{
+  "config": {
+    "p_contact_um": 0.2,
+    "p_layer_um": 0.6,
+    "transition_um": 0.08,
+    "n_layer_um": 1.23,
+    "substrate_um": 100.0,
+    "p_contact_cm3": 2e+17,
+    "p_layer_cm3": 1e+16,
+    "n_layer_cm3": 1000000000000000.0,
+    "substrate_cm3": 1e+17,
+    "interface_smoothing_um": 0.015,
+    "diameter_um": 30.0,
+    "wavelength_nm": 800.0,
+    "absorption_m_inv": 1000000.0,
+    "reflectance": 0.3,
+    "optical_power_W": 1e-05,
+    "ambient_K": 300.0,
+    "mesh_factor": 1,
+    "avalanche": true,
+    "ionization_law": "quay_temperature_table",
+    "ionization_scale": 1.0,
+    "saturation": true,
+    "electron_vsat_m_s": 68000.0,
+    "hole_vsat_m_s": 70000.0,
+    "thermal_option": "substrate_sink",
+    "heat_transfer_W_m2K": 200000.0,
+    "isothermal": false,
+    "material": {},
+    "voltages_V": [
+      0.0,
+      20.0,
+      40.0,
+      60.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0
+    ]
+  },
+  "conditions": {
+    "ambient_K": 300.0,
+    "wavelength_nm": 800.0
+  },
+  "voltages_V": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0
+  ],
+  "current_A": [
+    -3.672654384168759e-06,
+    -3.7813172245190096e-06,
+    -3.9231173546546995e-06,
+    -4.253187679052115e-06,
+    -4.905245570981617e-06,
+    -5.854620177467797e-06,
+    -7.840749736298216e-06,
+    -1.5227622220764357e-05
+  ],
+  "sigma_A": [
+    3.670773356851356e-08,
+    3.80618607175697e-08,
+    3.8977467533248214e-08,
+    4.195588365203044e-08,
+    4.905113349950035e-08,
+    5.8041003324937265e-08,
+    7.87484220843054e-08,
+    1.5261712551706528e-07
+  ],
+  "unknowns": [
+    {
+      "name": "ionization_scale",
+      "bounds": [
+        0.9,
+        1.1
+      ],
+      "initial": 1.0
+    }
+  ],
+  "provenance": "Simulator-generated experiment; truth options are not supplied to the optimizer"
+}

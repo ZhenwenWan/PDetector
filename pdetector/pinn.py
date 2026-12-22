@@ -73,6 +73,13 @@ class Model:
     def unit(self,c):
         return [(c[k]-a)/(b-a) for k,(a,b) in self.meta['domain'].items()]
 
+    def reject_reserved(self,c):
+        u=np.asarray(self.unit(c))
+        for key in ('val_x','heldout_x','test_x'):
+            reserved=self.arrays.get(key,np.empty((0,len(u))))
+            if len(reserved) and np.any(np.max(abs(reserved-u),axis=1)<=1e-8):
+                raise ValueError('Cannot assimilate a held-out validation or frozen test device into training')
+
     def guard(self,raw,require_valid=True):
         c=validate(raw);base=deepcopy(self.meta['base_config']);candidate=deepcopy(c)
         if self.meta.get('format')!=1 or self.meta.get('kind')!='discrete_PINN':
@@ -142,6 +149,9 @@ def prepare(manifest,training,heldout,modes=16):
         'train_coeff':coeff/coeff_std,
         'heldout_x':np.array([row['features'] for row,_ in heldout]),
         'heldout_current':np.array([currents(curve) for _,curve in heldout])}
+    arrays['val_x']=arrays['heldout_x'].copy()
+    arrays['train_fields']=fields.reshape(len(training),len(base['voltages_V']),-1,4)
+    arrays['test_x']=np.array([r['features'] for r in manifest.get('test',[])]).reshape(-1,len(manifest['domain']))
     meta={'format':1,'kind':'discrete_PINN','framework':'PDetector','version':1,
         'created_utc':datetime.now(timezone.utc).isoformat(),'solver_fingerprint':manifest['solver_fingerprint'],
         'base_config':base,'domain':manifest['domain'],'phi_scale':phi_scale,
@@ -152,29 +162,47 @@ def prepare(manifest,training,heldout,modes=16):
         'learning':'Neural reduced field decoder + I-V head; APD1DSolver finite-volume residual, boundary and terminal-current losses',
         'pde_derivatives':'Autograd chain rule through native sparse residual Jacobians; discrete collocation',
         'field_status':'Approximate neural fields; not Newton-converged physics solutions'}
+    meta.update(gating_split='val' if 'val' in manifest else 'legacy_heldout',
+                dataset_manifest_sha256=manifest.get('_sha256'),test_labels_used_for_training=False)
     return meta,arrays
 
 
 def fit_arrays(meta,arrays,output,settings=None,progress=print,warm=None):
-    settings=dict({'adam_epochs':1600,'lbfgs_steps':350,'physics_steps':80,'physics_weight':.03,'ensemble':3,'width':48},**(settings or {}))
+    for key in ('val_x','heldout_x','test_x'):
+        for u in arrays.get(key,[]):
+            if np.any(np.max(abs(arrays['train_x']-u),axis=1)<=1e-8):
+                raise ValueError('Training arrays overlap reserved validation/test devices')
+    settings=dict({'adam_epochs':1600,'lbfgs_steps':350,'physics_steps':80,'physics_weight':.03,'ensemble':3,'width':48,
+                   'seed':814,'balanced':False,'broad_collocation':False},**(settings or {}))
+    data_steps=settings.get('data_steps',0)
+    if type(data_steps) is not int or not 0<=data_steps<=1000:raise ValueError('data_steps must be 0..1000')
+    data_budget=settings.get('data_budget_seconds',0.)
+    if not isinstance(data_budget,(int,float)) or not np.isfinite(data_budget) or not 0<=data_budget<=600:
+        raise ValueError('data_budget_seconds must be finite and in 0..600')
+    if data_budget and (settings['physics_steps'] or settings['physics_weight']):
+        raise ValueError('Extra data budget is reserved for the pure-data wall-budget control')
     for k in ('adam_epochs','lbfgs_steps','physics_steps','ensemble','width'):
         if type(settings[k]) is not int:raise ValueError(k+' must be an integer')
-    if not 50<=settings['adam_epochs']<=10000 or not 10<=settings['lbfgs_steps']<=2000 or not 1<=settings['physics_steps']<=1000 or not 1<=settings['ensemble']<=5 or not 8<=settings['width']<=128 or not 0<settings['physics_weight']<=1:
-        raise ValueError('Training settings outside supported bounds; physics steps and weight must be positive')
-    started=time.perf_counter();torch.manual_seed(814)
+    if not 50<=settings['adam_epochs']<=10000 or not 10<=settings['lbfgs_steps']<=2000 or not 0<=settings['physics_steps']<=1000 or not 1<=settings['ensemble']<=5 or not 8<=settings['width']<=128 or not 0<=settings['physics_weight']<=1:
+        raise ValueError('Training settings outside supported bounds; physics steps and weight must be nonnegative')
+    if type(settings['seed']) is not int:raise ValueError('seed must be an integer')
+    started=time.perf_counter();torch.manual_seed(settings['seed'])
     meta=deepcopy(meta);meta.update(ensemble=settings['ensemble'],width=settings['width'],training_settings=settings)
     nv=len(meta['base_config']['voltages_V']);k=arrays['basis'].shape[0]
     target=np.column_stack(((np.arcsinh(arrays['train_current']/FLOOR)-arrays['current_mean'])/arrays['current_std'],arrays['train_coeff']))
     X=torch.tensor(arrays['train_x']*2-1,dtype=DTYPE);Y=torch.tensor(target,dtype=DTYPE)
     P=polynomial(X)
-    trend=np.linalg.lstsq(P.numpy(),target,rcond=1e-10)[0]
+    # Residual networks retain the coordinate system of their warm-start trend.
+    trend=warm.arrays['trend'].copy() if warm is not None else np.linalg.lstsq(P.numpy(),target,rcond=1e-10)[0]
     arrays['trend']=trend;T=torch.tensor(trend,dtype=DTYPE)
     base=P@T;field_mean=torch.tensor(arrays['field_mean'],dtype=DTYPE)
     basis=torch.tensor(arrays['basis'],dtype=DTYPE)
     coeff_std=torch.tensor(arrays['coeff_std'],dtype=DTYPE)
     cm=torch.tensor(arrays['current_mean'],dtype=DTYPE);cs=torch.tensor(arrays['current_std'],dtype=DTYPE)
-    n=field_mean.numel()//(nv*4);rng=np.random.default_rng(814)
+    n=field_mean.numel()//(nv*4)
     sampled=[(i,j) for i in sorted(set([0,len(X)//2,len(X)-1])) for j in [nv//2,nv-1]]
+    if settings['broad_collocation']:
+        sampled=[(i,j) for i in range(len(X)) for j in sorted(set([0,nv//2,max(0,nv-2),nv-1]))]
     devices={}
 
     def native(net,i,j):
@@ -184,6 +212,7 @@ def fit_arrays(meta,arrays,output,settings=None,progress=print,warm=None):
         key=(i,j)
         if key not in devices:
             target_field=(field_mean[sl]+(Y[i,nv:]*coeff_std)@basis[:,sl]).reshape(n,4).numpy()
+            if 'train_fields' in arrays:target_field=arrays['train_fields'][i,j]
             c=case_at(meta['base_config'],meta['domain'],arrays['train_x'][i])
             devices[key]=device_for(c,meta['base_config']['voltages_V'][j],target_field,meta['phi_scale'])
         y=normalized_to_unknowns(normalized,meta['phi_scale'],meta['base_config']['ambient_K'])
@@ -191,7 +220,7 @@ def fit_arrays(meta,arrays,output,settings=None,progress=print,warm=None):
 
     histories=[]
     for member in range(meta['ensemble']):
-        torch.manual_seed(814+member);net=network(X.shape[1],nv+k,meta['width'])
+        torch.manual_seed(settings['seed']+member);net=network(X.shape[1],nv+k,meta['width'])
         if warm is not None and member<len(warm.nets) and warm.meta['width']==meta['width']:
             net.load_state_dict(warm.nets[member].state_dict())
         opt=torch.optim.Adam(net.parameters(),lr=.004)
@@ -201,27 +230,51 @@ def fit_arrays(meta,arrays,output,settings=None,progress=print,warm=None):
         def closure():
             optimizer.zero_grad();loss=((base+net(X)-Y)**2).mean();loss.backward();return loss
         optimizer.step(closure)
-        before=float(np.mean([float(native(net,i,j)[0].detach()) for i,j in sampled]))
+        active=settings['physics_steps']>0 and settings['physics_weight']>0
+        before=float(np.mean([float(native(net,i,j)[0].detach()) for i,j in sampled])) if active else None
         trace=[];opt=torch.optim.Adam(net.parameters(),lr=1e-5)
-        for step in range(settings['physics_steps']):
+        for _ in range(data_steps):
+            opt.zero_grad();loss=((base+net(X)-Y)**2).mean();loss.backward();opt.step()
+        polish_closures=0
+        if data_budget:
+            deadline=started+(member+1)*data_budget/meta['ensemble']
+            while time.perf_counter()<deadline:
+                optimizer=torch.optim.LBFGS(net.parameters(),max_iter=20,tolerance_grad=1e-12,
+                    tolerance_change=1e-15,line_search_fn='strong_wolfe')
+                def polish():
+                    nonlocal polish_closures
+                    polish_closures+=1
+                    optimizer.zero_grad();loss=((base+net(X)-Y)**2).mean();loss.backward();return loss
+                optimizer.step(polish)
+        balance=None
+        for step in range(settings['physics_steps'] if active else 0):
             opt.zero_grad();data_loss=((base+net(X)-Y)**2).mean()
             i,j=sampled[step%len(sampled)]
             pde,parts=native(net,i,j)
-            loss=30*data_loss+settings['physics_weight']*pde
+            if settings['balanced'] and balance is None:
+                gd=torch.autograd.grad(data_loss,tuple(net.parameters()),retain_graph=True)
+                gp=torch.autograd.grad(pde,tuple(net.parameters()),retain_graph=True)
+                dn=torch.sqrt(sum(g.square().sum() for g in gd))
+                pn=torch.sqrt(sum(g.square().sum() for g in gp))
+                balance=float(torch.clamp(30*dn/(pn+1e-30),min=1e-12,max=1e6))
+            weight=balance if settings['balanced'] else settings['physics_weight']
+            loss=30*data_loss+weight*pde
             if not torch.isfinite(loss):raise RuntimeError('Nonfinite PINN objective; model not exported')
             loss.backward();norm=torch.nn.utils.clip_grad_norm_(net.parameters(),1.)
             opt.step()
             if step%10==0 or step==settings['physics_steps']-1:
                 trace.append({'step':step,'data_loss':float(data_loss.detach()),'physics_loss':float(pde.detach()),'gradient_norm':float(norm),**parts})
-        after=float(np.mean([float(native(net,i,j)[0].detach()) for i,j in sampled]))
-        histories.append({'member':member,'physics_loss_before':before,'physics_loss_after':after,'history':trace})
+        after=float(np.mean([float(native(net,i,j)[0].detach()) for i,j in sampled])) if active else None
+        histories.append({'member':member,'physics_loss_before':before,'physics_loss_after':after,
+                          'balanced_weight':balance,'collocation_pairs':sampled,'history':trace,
+                          'budget_polish_closures':polish_closures})
         for key,value in net.state_dict().items():arrays[f'net_{member}_{key}']=value.detach().numpy().copy()
-        progress(f'PINN member {member+1}/{meta["ensemble"]}: physics loss {before:.4g} -> {after:.4g}')
+        progress(f'PINN member {member+1}/{meta["ensemble"]}: physics loss {before} -> {after}')
     model=Model(meta,arrays)
     predicted,std=model.predict_units(arrays['heldout_x'])
     per_device=[{'device_id':i,**errors(ref,p)} for i,(ref,p) in enumerate(zip(arrays['heldout_current'],predicted))]
     worst_rms=max(r['rms_relative'] for r in per_device);worst_max=max(r['maximum_relative'] for r in per_device)
-    meta.update(validated=bool(worst_rms<=.02 and worst_max<=.05),heldout=per_device,
+    meta.update(validated=bool(worst_rms<=.02 and worst_max<=.05),heldout=per_device,val=per_device,
         worst_curve_rms_relative=worst_rms,maximum_relative=worst_max,train_devices=len(X),heldout_devices=len(predicted),
         physics_training=histories,training_seconds=time.perf_counter()-started,
         source_fingerprint_matches=meta['solver_fingerprint']==fingerprint())
@@ -235,11 +288,14 @@ def fit_arrays(meta,arrays,output,settings=None,progress=print,warm=None):
 def train(dataset,output,settings=None,progress=print):
     from .dataset import read
     m,training,held=read(dataset)
+    import hashlib
+    path=Path(dataset);path=path/'dataset.json' if path.is_dir() else path
+    m['_sha256']=hashlib.sha256(path.read_bytes()).hexdigest()
     metadata,arrays=prepare(m,training,held)
     return fit_arrays(metadata,arrays,output,settings,progress)
 
 
-def update(model,experiments,output,settings=None,progress=print):
+def update(model,experiments,output,settings=None,progress=print,trial_id=None):
     """Assimilate only new simulator experiments; never train on the holdouts."""
     arrays={k:v.copy() for k,v in model.arrays.items()}
     meta=deepcopy(model.meta);nv=model.nv
@@ -250,15 +306,22 @@ def update(model,experiments,output,settings=None,progress=print):
         reason=model.guard(curve['config'])
         if reason:raise ValueError(reason)
         u=np.array(model.unit(curve['config']))
-        if np.any(np.max(abs(arrays['heldout_x']-u),axis=1)<1e-8):
-            raise ValueError('Cannot assimilate a held-out device into training')
+        model.reject_reserved(curve['config'])
         if np.any(np.max(abs(arrays['train_x']-u),axis=1)<1e-8):continue
         f=fields_to_normalized(curve['profiles'],meta['phi_scale'],meta['base_config']['ambient_K']).ravel()
+        if 'train_fields' in arrays:
+            arrays['train_fields']=np.concatenate((arrays['train_fields'],f.reshape(1,nv,-1,4)),axis=0)
         coefficients=(f-arrays['field_mean'])@arrays['basis'].T/arrays['coeff_std']
         arrays['train_x']=np.vstack((arrays['train_x'],u))
         arrays['train_current']=np.vstack((arrays['train_current'],currents(curve)))
         arrays['train_coeff']=np.vstack((arrays['train_coeff'],coefficients));added.append(u.tolist())
-    meta['version']=model.meta.get('version',1)+1;meta['assimilated_features']=added
+    # Allocate from sibling trials as well as the accepted parent version.
+    versions=[model.meta.get('trial_id',model.meta.get('version',1))]
+    for path in Path(output).parent.glob('*/metadata.json'):
+        other=json.loads(path.read_text());versions.append(other.get('trial_id',other.get('version',1)))
+    next_id=max(versions)+1 if trial_id is None else trial_id
+    if type(next_id) is not int or next_id<=max(versions):raise ValueError('trial_id must increase monotonically')
+    meta.update(version=next_id,trial_id=next_id,parent_version=model.meta.get('version',1),assimilated_features=added)
     short=dict({'adam_epochs':300,'lbfgs_steps':120,'physics_steps':30},**(settings or {}))
     return fit_arrays(meta,arrays,output,short,progress,warm=model)
 
@@ -285,5 +348,10 @@ def verify_case(raw,model_path,output=None):
         'curve_error':errors(currents(reference),[p['current_A'] for p in prediction['points']]),
         'physics_seconds':physics_seconds,'prediction_seconds':prediction_seconds,
         'speedup':physics_seconds/prediction_seconds,'prediction_engine':prediction['engine']}
+    if prediction['engine']=='PINN':
+        model=load(model_path)
+        u=np.asarray(model.unit(c))
+        result['sample_scope']='in-sample' if np.any(np.max(abs(model.arrays['train_x']-u),axis=1)<=1e-8) else 'out-of-sample'
+    else:result['sample_scope']='physics-fallback'
     if output:write_json(Path(output)/'verification.json',result)
     return result

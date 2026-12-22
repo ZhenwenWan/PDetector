@@ -15,4 +15,4 @@ jobs:
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
-        run: python -m unittest fvm_carriers_1d.test_solver apd1dsolver.test_solver reference.test_reference simulator.test_workflows pdetector.test_framework -v
+        run: python -m pdetector test

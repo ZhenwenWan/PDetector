@@ -1,0 +1,688 @@
+{
+  "seed": 20261222,
+  "repeats": 3,
+  "rows": [
+    {
+      "scenario": "gaussian_0.005_1e-10",
+      "repeat": 0,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0349431014302857,
+      "bias": -0.010056898569714257,
+      "ci95": [
+        1.0207609277145946,
+        1.0491252751459768
+      ],
+      "covered95": true,
+      "chi2_raw": 8.367340490142976,
+      "chi2_effective": 6.903743453253779,
+      "reduced_chi2_raw": 1.1953343557347107,
+      "reduced_chi2_effective": 0.9862490647505399,
+      "status": "identified",
+      "physics_recheck_rms": 0.01025269068194261
+    },
+    {
+      "scenario": "gaussian_0.005_1e-10",
+      "repeat": 1,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.038783754156755,
+      "bias": -0.006216245843244872,
+      "ci95": [
+        1.0238294747743384,
+        1.0537380335391717
+      ],
+      "covered95": true,
+      "chi2_raw": 19.454705493797878,
+      "chi2_effective": 17.457413926335548,
+      "reduced_chi2_raw": 2.7792436419711253,
+      "reduced_chi2_effective": 2.4939162751907924,
+      "status": "identified",
+      "physics_recheck_rms": 0.010356550868152847
+    },
+    {
+      "scenario": "gaussian_0.005_1e-10",
+      "repeat": 2,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0392804900952508,
+      "bias": -0.0057195099047491205,
+      "ci95": [
+        1.0242390301409918,
+        1.0543219500495098
+      ],
+      "covered95": true,
+      "chi2_raw": 8.439575433141366,
+      "chi2_effective": 4.978213754426294,
+      "reduced_chi2_raw": 1.2056536333059094,
+      "reduced_chi2_effective": 0.7111733934894706,
+      "status": "identified",
+      "physics_recheck_rms": 0.007720852208963496
+    },
+    {
+      "scenario": "gaussian_0.005_1e-08",
+      "repeat": 0,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0352667905480513,
+      "bias": -0.009733209451948666,
+      "ci95": [
+        1.0206515351590713,
+        1.0498820459370313
+      ],
+      "covered95": true,
+      "chi2_raw": 13.72887867681223,
+      "chi2_effective": 4.905807119351805,
+      "reduced_chi2_raw": 1.961268382401747,
+      "reduced_chi2_effective": 0.7008295884788293,
+      "status": "identified",
+      "physics_recheck_rms": 0.007737459358408143
+    },
+    {
+      "scenario": "gaussian_0.005_1e-08",
+      "repeat": 1,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0374475665045528,
+      "bias": -0.007552433495447097,
+      "ci95": [
+        1.0223608805100761,
+        1.0525342524990295
+      ],
+      "covered95": true,
+      "chi2_raw": 4.1537117324377855,
+      "chi2_effective": 3.6325450946565128,
+      "reduced_chi2_raw": 0.593387390348255,
+      "reduced_chi2_effective": 0.5189350135223589,
+      "status": "identified",
+      "physics_recheck_rms": 0.009682044085730432
+    },
+    {
+      "scenario": "gaussian_0.005_1e-08",
+      "repeat": 2,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0484047437090618,
+      "bias": 0.0034047437090618526,
+      "ci95": [
+        1.0321483792388604,
+        1.0646611081792632
+      ],
+      "covered95": true,
+      "chi2_raw": 39.923275846109036,
+      "chi2_effective": 4.637968251381612,
+      "reduced_chi2_raw": 5.703325120872719,
+      "reduced_chi2_effective": 0.662566893054516,
+      "status": "identified",
+      "physics_recheck_rms": 0.005542080720106082
+    },
+    {
+      "scenario": "gaussian_0.01_1e-10",
+      "repeat": 0,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0407166169864928,
+      "bias": -0.004283383013507169,
+      "ci95": [
+        1.0191403911549777,
+        1.0622928428180078
+      ],
+      "covered95": true,
+      "chi2_raw": 15.50213737455206,
+      "chi2_effective": 10.35747470737773,
+      "reduced_chi2_raw": 2.214591053507437,
+      "reduced_chi2_effective": 1.4796392439111041,
+      "status": "identified",
+      "physics_recheck_rms": 0.011659068525807044
+    },
+    {
+      "scenario": "gaussian_0.01_1e-10",
+      "repeat": 1,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0481178773500979,
+      "bias": 0.0031178773500979418,
+      "ci95": [
+        1.0253053658210163,
+        1.0709303888791795
+      ],
+      "covered95": true,
+      "chi2_raw": 9.821291819757946,
+      "chi2_effective": 8.565526937458404,
+      "reduced_chi2_raw": 1.4030416885368493,
+      "reduced_chi2_effective": 1.2236467053512006,
+      "status": "identified",
+      "physics_recheck_rms": 0.010709941111629342
+    },
+    {
+      "scenario": "gaussian_0.01_1e-10",
+      "repeat": 2,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0392313069829062,
+      "bias": -0.005768693017093707,
+      "ci95": [
+        1.0179965732599927,
+        1.0604660407058197
+      ],
+      "covered95": true,
+      "chi2_raw": 5.907127549498501,
+      "chi2_effective": 3.9003164043303955,
+      "reduced_chi2_raw": 0.8438753642140716,
+      "reduced_chi2_effective": 0.5571880577614851,
+      "status": "identified",
+      "physics_recheck_rms": 0.008393108502820146
+    },
+    {
+      "scenario": "gaussian_0.01_1e-08",
+      "repeat": 0,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.033010102356153,
+      "bias": -0.011989897643846836,
+      "ci95": [
+        1.0134960189129516,
+        1.0525241857993546
+      ],
+      "covered95": true,
+      "chi2_raw": 3.7772092079329234,
+      "chi2_effective": 3.7200667753773424,
+      "reduced_chi2_raw": 0.539601315418989,
+      "reduced_chi2_effective": 0.5314381107681918,
+      "status": "identified",
+      "physics_recheck_rms": 0.013718895864731512
+    },
+    {
+      "scenario": "gaussian_0.01_1e-08",
+      "repeat": 1,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0325773142390737,
+      "bias": -0.0124226857609262,
+      "ci95": [
+        1.0132216912457577,
+        1.0519329372323898
+      ],
+      "covered95": true,
+      "chi2_raw": 5.384676779157623,
+      "chi2_effective": 5.229558082264425,
+      "reduced_chi2_raw": 0.7692395398796604,
+      "reduced_chi2_effective": 0.7470797260377751,
+      "status": "identified",
+      "physics_recheck_rms": 0.01402104881875952
+    },
+    {
+      "scenario": "gaussian_0.01_1e-08",
+      "repeat": 2,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0425743022177296,
+      "bias": -0.0024256977822703085,
+      "ci95": [
+        1.0204142840075492,
+        1.06473432042791
+      ],
+      "covered95": true,
+      "chi2_raw": 7.7076084157866145,
+      "chi2_effective": 5.837551512506019,
+      "reduced_chi2_raw": 1.101086916540945,
+      "reduced_chi2_effective": 0.8339359303580027,
+      "status": "identified",
+      "physics_recheck_rms": 0.010227273684561155
+    },
+    {
+      "scenario": "gaussian_0.02_1e-10",
+      "repeat": 0,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0400858552278458,
+      "bias": -0.004914144772154128,
+      "ci95": [
+        1.0089311182022487,
+        1.071240592253443
+      ],
+      "covered95": true,
+      "chi2_raw": 4.893004878082736,
+      "chi2_effective": 4.600155588914559,
+      "reduced_chi2_raw": 0.6990006968689623,
+      "reduced_chi2_effective": 0.6571650841306512,
+      "status": "identified",
+      "physics_recheck_rms": 0.016836187710214483
+    },
+    {
+      "scenario": "gaussian_0.02_1e-10",
+      "repeat": 1,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0294983549895045,
+      "bias": -0.015501645010495446,
+      "ci95": [
+        1.0029939260314318,
+        1.0560027839475772
+      ],
+      "covered95": true,
+      "chi2_raw": 7.901564013057765,
+      "chi2_effective": 7.8101471316653415,
+      "reduced_chi2_raw": 1.1287948590082522,
+      "reduced_chi2_effective": 1.1157353045236202,
+      "status": "identified",
+      "physics_recheck_rms": 0.023505870548926614
+    },
+    {
+      "scenario": "gaussian_0.02_1e-10",
+      "repeat": 2,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0201011581609194,
+      "bias": -0.024898841839080532,
+      "ci95": [
+        0.9970808351730659,
+        1.0431214811487728
+      ],
+      "covered95": false,
+      "chi2_raw": 4.608945813682494,
+      "chi2_effective": 4.331491948918045,
+      "reduced_chi2_raw": 0.6584208305260706,
+      "reduced_chi2_effective": 0.6187845641311494,
+      "status": "identified",
+      "physics_recheck_rms": 0.017063965735297736
+    },
+    {
+      "scenario": "gaussian_0.02_1e-08",
+      "repeat": 0,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0336713047669661,
+      "bias": -0.011328695233033814,
+      "ci95": [
+        1.0052359626738614,
+        1.0621066468600708
+      ],
+      "covered95": true,
+      "chi2_raw": 4.088945270083664,
+      "chi2_effective": 3.795803993217051,
+      "reduced_chi2_raw": 0.5841350385833806,
+      "reduced_chi2_effective": 0.5422577133167216,
+      "status": "identified",
+      "physics_recheck_rms": 0.015925553456966286
+    },
+    {
+      "scenario": "gaussian_0.02_1e-08",
+      "repeat": 1,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0458150013823926,
+      "bias": 0.000815001382392655,
+      "ci95": [
+        1.012616597161201,
+        1.0790134056035843
+      ],
+      "covered95": true,
+      "chi2_raw": 2.0686538977984297,
+      "chi2_effective": 1.8841497599482777,
+      "reduced_chi2_raw": 0.29552198539977564,
+      "reduced_chi2_effective": 0.26916425142118255,
+      "status": "identified",
+      "physics_recheck_rms": 0.01129827925193641
+    },
+    {
+      "scenario": "gaussian_0.02_1e-08",
+      "repeat": 2,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0244344827803957,
+      "bias": -0.0205655172196042,
+      "ci95": [
+        0.9998138047208313,
+        1.0490551608399603
+      ],
+      "covered95": true,
+      "chi2_raw": 11.713500265094428,
+      "chi2_effective": 7.112409543890876,
+      "reduced_chi2_raw": 1.6733571807277754,
+      "reduced_chi2_effective": 1.016058506270125,
+      "status": "identified",
+      "physics_recheck_rms": 0.03202292336818275
+    },
+    {
+      "scenario": "heteroscedastic",
+      "repeat": 0,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0326227301895108,
+      "bias": -0.012377269810489144,
+      "ci95": [
+        0.9954404872201998,
+        1.0698049731588217
+      ],
+      "covered95": true,
+      "chi2_raw": 13.427349002009436,
+      "chi2_effective": 12.558468820483204,
+      "reduced_chi2_raw": 1.9181927145727766,
+      "reduced_chi2_effective": 1.7940669743547435,
+      "status": "identified",
+      "physics_recheck_rms": 0.02239825548128774
+    },
+    {
+      "scenario": "heteroscedastic",
+      "repeat": 1,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0230030295680015,
+      "bias": -0.02199697043199844,
+      "ci95": [
+        0.9910302681835874,
+        1.0549757909524156
+      ],
+      "covered95": true,
+      "chi2_raw": 3.917420567069993,
+      "chi2_effective": 3.8369328939515275,
+      "reduced_chi2_raw": 0.5596315095814276,
+      "reduced_chi2_effective": 0.5481332705645039,
+      "status": "identified",
+      "physics_recheck_rms": 0.017839987873809665
+    },
+    {
+      "scenario": "heteroscedastic",
+      "repeat": 2,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 1.0673836614939414,
+      "bias": 0.022383661493941442,
+      "ci95": [
+        1.024454231051237,
+        1.1103130919366457
+      ],
+      "covered95": true,
+      "chi2_raw": 5.409099600864418,
+      "chi2_effective": 5.346558517400801,
+      "reduced_chi2_raw": 0.7727285144092025,
+      "reduced_chi2_effective": 0.7637940739144001,
+      "status": "identified",
+      "physics_recheck_rms": 0.015773256791657534
+    },
+    {
+      "scenario": "outlier",
+      "repeat": 0,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 0.9791936758129342,
+      "bias": -0.06580632418706578,
+      "ci95": [
+        0.955948445048182,
+        1.0024389065776862
+      ],
+      "covered95": false,
+      "chi2_raw": 161.30848673369627,
+      "chi2_effective": 34.81257559067879,
+      "reduced_chi2_raw": 23.04406953338518,
+      "reduced_chi2_effective": 4.973225084382684,
+      "status": "identified",
+      "physics_recheck_rms": 0.05497962126652463
+    },
+    {
+      "scenario": "outlier",
+      "repeat": 0,
+      "loss": "soft_l1",
+      "truth": 1.045,
+      "estimate": 1.0166611656091613,
+      "bias": -0.02833883439083862,
+      "ci95": [
+        1.0005906727866627,
+        1.03273165843166
+      ],
+      "covered95": false,
+      "chi2_raw": 81.45930112453834,
+      "chi2_effective": 46.94420308976391,
+      "reduced_chi2_raw": 11.637043017791191,
+      "reduced_chi2_effective": 6.70631472710913,
+      "status": "identified",
+      "physics_recheck_rms": 0.038650383009217776
+    },
+    {
+      "scenario": "outlier",
+      "repeat": 1,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 0.9756903236208334,
+      "bias": -0.06930967637916652,
+      "ci95": [
+        0.9521645586925773,
+        0.9992160885490895
+      ],
+      "covered95": false,
+      "chi2_raw": 185.4178745521566,
+      "chi2_effective": 36.92663754457172,
+      "reduced_chi2_raw": 26.488267793165228,
+      "reduced_chi2_effective": 5.275233934938817,
+      "status": "identified",
+      "physics_recheck_rms": 0.05869125476921191
+    },
+    {
+      "scenario": "outlier",
+      "repeat": 1,
+      "loss": "soft_l1",
+      "truth": 1.045,
+      "estimate": 1.0122737442340575,
+      "bias": -0.03272625576594246,
+      "ci95": [
+        0.9959599807943529,
+        1.028587507673762
+      ],
+      "covered95": false,
+      "chi2_raw": 93.75961586210798,
+      "chi2_effective": 47.868521871843996,
+      "reduced_chi2_raw": 13.394230837443997,
+      "reduced_chi2_effective": 6.838360267406285,
+      "status": "identified",
+      "physics_recheck_rms": 0.041761286610397935
+    },
+    {
+      "scenario": "outlier",
+      "repeat": 2,
+      "loss": "linear",
+      "truth": 1.045,
+      "estimate": 0.9706792562026719,
+      "bias": -0.074320743797328,
+      "ci95": [
+        0.9471267654252582,
+        0.9942317469800857
+      ],
+      "covered95": false,
+      "chi2_raw": 193.3237021469069,
+      "chi2_effective": 26.86095367709345,
+      "reduced_chi2_raw": 27.617671735272413,
+      "reduced_chi2_effective": 3.8372790967276353,
+      "status": "identified",
+      "physics_recheck_rms": 0.06063309037299646
+    },
+    {
+      "scenario": "outlier",
+      "repeat": 2,
+      "loss": "soft_l1",
+      "truth": 1.045,
+      "estimate": 0.9799676941211617,
+      "bias": -0.06503230587883824,
+      "ci95": [
+        0.9567946901910943,
+        1.003140698051229
+      ],
+      "covered95": false,
+      "chi2_raw": 166.2998936108123,
+      "chi2_effective": 27.68850046195069,
+      "reduced_chi2_raw": 23.75712765868747,
+      "reduced_chi2_effective": 3.9555000659929553,
+      "status": "identified",
+      "physics_recheck_rms": 0.05547389487993833
+    }
+  ],
+  "identifiability": {
+    "single": {
+      "parameters": {
+        "n_layer_um": {
+          "value": 1.2138947774110989,
+          "bounds": [
+            1.1,
+            1.3
+          ],
+          "local_1sigma": 0.06311817003647759,
+          "ci95": [
+            1.0901831641396027,
+            1.337606390682595
+          ]
+        },
+        "ionization_scale": {
+          "value": 0.9929015156595704,
+          "bounds": [
+            0.9,
+            1.1
+          ],
+          "local_1sigma": 0.18277586708941276,
+          "ci95": [
+            0.6346608161643215,
+            1.3511422151548194
+          ]
+        }
+      },
+      "singular_values": [
+        70.26641389855659,
+        1.0344129973141392
+      ],
+      "condition_number": 67.92878094243194,
+      "parameter_correlation": [
+        [
+          0.9999999999999999,
+          0.9988615676078448
+        ],
+        [
+          0.9988615676078446,
+          0.9999999999999999
+        ]
+      ],
+      "confidence_region_area95": 0.010357797719222782,
+      "status": "non_unique"
+    },
+    "geometry_prior": {
+      "parameters": {
+        "n_layer_um": {
+          "value": 1.2300379896834464,
+          "bounds": [
+            1.1,
+            1.3
+          ],
+          "local_1sigma": 0.001995949315301815,
+          "ci95": [
+            1.2261259290254547,
+            1.233950050341438
+          ]
+        },
+        "ionization_scale": {
+          "value": 1.0372716929854648,
+          "bounds": [
+            0.9,
+            1.1
+          ],
+          "local_1sigma": 0.012089765038547393,
+          "ci95": [
+            1.013575753509912,
+            1.0609676324610178
+          ]
+        }
+      },
+      "singular_values": [
+        130.22073246724275,
+        16.45172011360936
+      ],
+      "condition_number": 7.915326273969385,
+      "parameter_correlation": [
+        [
+          0.9999999999999999,
+          0.6334899533399727
+        ],
+        [
+          0.6334899533399729,
+          0.9999999999999999
+        ]
+      ],
+      "confidence_region_area95": 0.0003514129302592894,
+      "status": "identified"
+    }
+  },
+  "prior_area_ratio": 0.033927379138435076,
+  "coverage_scope": "Empirical fraction over the listed noise draws; small-repeat demonstration, not calibrated frequentist coverage.",
+  "identifiability_scope": "Prior is independent synthetic SEM/C-V-like geometry information (sigma=0.002 um). No claim that two I-V conditions alone resolve ambiguity.",
+  "scenario_summary": [
+    {
+      "scenario": "gaussian_0.005_1e-10",
+      "loss": "linear",
+      "n": 3,
+      "mean_bias": -0.007330884772569417,
+      "bias_std": 0.0023738260392910716,
+      "coverage95": 1.0
+    },
+    {
+      "scenario": "gaussian_0.005_1e-08",
+      "loss": "linear",
+      "n": 3,
+      "mean_bias": -0.00462696641277797,
+      "bias_std": 0.007040612299655622,
+      "coverage95": 1.0
+    },
+    {
+      "scenario": "gaussian_0.01_1e-10",
+      "loss": "linear",
+      "n": 3,
+      "mean_bias": -0.002311399560167645,
+      "bias_std": 0.004760180908111145,
+      "coverage95": 1.0
+    },
+    {
+      "scenario": "gaussian_0.01_1e-08",
+      "loss": "linear",
+      "n": 3,
+      "mean_bias": -0.008946093729014448,
+      "bias_std": 0.005650973267085001,
+      "coverage95": 1.0
+    },
+    {
+      "scenario": "gaussian_0.02_1e-10",
+      "loss": "linear",
+      "n": 3,
+      "mean_bias": -0.01510487720724337,
+      "bias_std": 0.009998254734276244,
+      "coverage95": 0.6666666666666666
+    },
+    {
+      "scenario": "gaussian_0.02_1e-08",
+      "loss": "linear",
+      "n": 3,
+      "mean_bias": -0.01035973702341512,
+      "bias_std": 0.010723143379232322,
+      "coverage95": 1.0
+    },
+    {
+      "scenario": "heteroscedastic",
+      "loss": "linear",
+      "n": 3,
+      "mean_bias": -0.003996859582848715,
+      "bias_std": 0.023347025061538223,
+      "coverage95": 1.0
+    },
+    {
+      "scenario": "outlier",
+      "loss": "linear",
+      "n": 3,
+      "mean_bias": -0.06981224812118676,
+      "bias_std": 0.004279400552859295,
+      "coverage95": 0.0
+    },
+    {
+      "scenario": "outlier",
+      "loss": "soft_l1",
+      "n": 3,
+      "mean_bias": -0.04203246534520644,
+      "bias_std": 0.020038883826452226,
+      "coverage95": 0.0
+    }
+  ]
+}

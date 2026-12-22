@@ -12,6 +12,18 @@ from .config import validate,case_at
 from .physics import solve_curve,currents,fingerprint
 from .pinn import load,update,errors
 
+REPO=Path(__file__).resolve().parents[1]
+
+
+def portable(path):
+    path=Path(path).resolve()
+    return path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else str(path)
+
+
+def resolve_model(path):
+    value=Path(path)
+    return value if value.is_absolute() else REPO/value
+
 
 def objective(target,prediction):
     return float(np.sqrt(np.mean(((np.asarray(prediction)-target)/np.maximum(abs(np.asarray(target)),1e-10))**2)))
@@ -41,7 +53,7 @@ def create(spec,model_path,output,pool_size=768):
         candidates.append(model.unit(design))
     state={'format':1,'framework':'PDetector','created_utc':datetime.now(timezone.utc).isoformat(),
         'base_config':c,'target':{'voltages_V':c['voltages_V'],'current_A':y.tolist(),'rms_tolerance':tolerance},
-        'options':options,'model_path':str(Path(model_path).resolve()),'initial_model_path':str(Path(model_path).resolve()),
+        'options':options,'model_path':portable(model_path),'initial_model_path':portable(model_path),
         'solver_fingerprint':fingerprint(),'pool':candidates,'experiments':[],'history':[],
         'status':'ready','uncertainty_scope':'Heuristic search envelope, not confidence or infeasibility proof',
         'observation_definition':'Experimental curves are independent simulator solves driven by a design-option set'}
@@ -72,7 +84,7 @@ def analyze(state,model):
 
 def step(campaign_path,progress=print,proposed_design=None):
     path=Path(campaign_path);out=path.parent
-    state=json.loads(path.read_text());model=load(state['model_path'])
+    state=json.loads(path.read_text());model=load(resolve_model(state['model_path']))
     if state['solver_fingerprint']!=fingerprint():raise ValueError('Campaign physics is stale; start from a regenerated model')
     if state.get('pending_update'):
         return finish_update(state,model,path,progress)
@@ -110,6 +122,7 @@ def step(campaign_path,progress=print,proposed_design=None):
     for name in model.meta['domain']:
         if name not in state['options']:c[name]=state['base_config'][name]
     c['voltages_V']=state['target']['voltages_V']
+    model.reject_reserved(c)
     if any(np.linalg.norm(np.array(model.unit(c))-model.unit(e['config']))<1e-8 for e in state['experiments']):
         raise ValueError('This option set was already tested')
     progress(f'Inverse iteration {iteration}: independent simulator experiment')
@@ -130,11 +143,12 @@ def finish_update(state,model,path,progress):
     experiment_curves=[json.loads((out/e['curve_file']).read_text()) for e in state['experiments']]
     updated=update(model,experiment_curves,out/f'model_v{iteration+1}',progress=progress)
     accepted=updated.meta['validated']
-    if accepted:state['model_path']=str((out/f'model_v{iteration+1}/model.zip').resolve());model=updated
+    if accepted:state['model_path']=portable(out/f'model_v{iteration+1}/model.zip');model=updated
     summary,*_=analyze(state,model)
     best_observed=min(e['objective_rms'] for e in state['experiments'])
     state['history'].append({'iteration':iteration,**summary,'best_observed_rms':best_observed,
         'tested_rms':entry['objective_rms'],'updated_model_accepted':accepted,'model_version':model.meta['version'],
+        'trial_id':updated.meta['trial_id'],
         'new_model_rms_error':updated.meta['worst_curve_rms_relative'],'new_model_max_error':updated.meta['maximum_relative']})
     state['status']='target_met' if best_observed<=state['target']['rms_tolerance'] else 'searching'
     state['latest_summary']=summary
@@ -148,12 +162,13 @@ def finish_update(state,model,path,progress):
 
 def ingest(campaign_path,curve,progress=print):
     """Use an existing simulator-generated I-V experiment without solving again."""
-    path=Path(campaign_path);state=json.loads(path.read_text());model=load(state['model_path'])
+    path=Path(campaign_path);state=json.loads(path.read_text());model=load(resolve_model(state['model_path']))
     if state.get('pending_update'):raise ValueError('Finish the pending model update first')
     if curve.get('engine')!='physics' or curve.get('solver_fingerprint')!=fingerprint():
         raise ValueError('Import a current PDetector simulator result, including its profiles')
     c=validate(curve['config']);reason=model.guard(c)
     if reason:raise ValueError(reason)
+    model.reject_reserved(c)
     if c['voltages_V']!=state['target']['voltages_V']:raise ValueError('Experiment voltage grid differs from campaign')
     expected=deepcopy(state['base_config'])
     for name in state['options']:

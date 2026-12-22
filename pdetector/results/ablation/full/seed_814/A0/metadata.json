@@ -1,0 +1,303 @@
+{
+  "format": 1,
+  "kind": "discrete_PINN",
+  "framework": "PDetector",
+  "version": 1,
+  "created_utc": "2026-12-22T13:07:53.852918+00:00",
+  "solver_fingerprint": "b11e88d8fd8024a57ef9735c63284ee7642232b11bac57e8c1238302ef2bc551",
+  "base_config": {
+    "p_contact_um": 0.2,
+    "p_layer_um": 0.6,
+    "transition_um": 0.08,
+    "n_layer_um": 1.2,
+    "substrate_um": 100.0,
+    "p_contact_cm3": 2e+17,
+    "p_layer_cm3": 1e+16,
+    "n_layer_cm3": 1000000000000000.0,
+    "substrate_cm3": 1e+17,
+    "interface_smoothing_um": 0.015,
+    "diameter_um": 30.0,
+    "wavelength_nm": 800.0,
+    "absorption_m_inv": 1000000.0,
+    "reflectance": 0.3,
+    "optical_power_W": 1e-05,
+    "ambient_K": 300.0,
+    "mesh_factor": 1,
+    "avalanche": true,
+    "ionization_law": "quay_temperature_table",
+    "ionization_scale": 1.0,
+    "saturation": true,
+    "electron_vsat_m_s": 68000.0,
+    "hole_vsat_m_s": 70000.0,
+    "thermal_option": "substrate_sink",
+    "heat_transfer_W_m2K": 200000.0,
+    "isothermal": false,
+    "material": {},
+    "voltages_V": [
+      0.0,
+      20.0,
+      40.0,
+      60.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0
+    ]
+  },
+  "domain": {
+    "n_layer_um": [
+      1.1,
+      1.3
+    ],
+    "ionization_scale": [
+      0.9,
+      1.1
+    ]
+  },
+  "phi_scale": 87.0,
+  "ensemble": 3,
+  "width": 48,
+  "acceptance": {
+    "rms_relative": 0.02,
+    "maximum_relative": 0.05,
+    "current_floor_A": 1e-10
+  },
+  "validated": false,
+  "basis_modes": 16,
+  "field_reconstruction_rms": 8.045849479517153e-08,
+  "basis_variance_retained": 0.9999999999991681,
+  "split": "Entire configurations; all voltage points stay within one split",
+  "heldout_used_for_training": false,
+  "learning": "Neural reduced field decoder + I-V head; APD1DSolver finite-volume residual, boundary and terminal-current losses",
+  "pde_derivatives": "Autograd chain rule through native sparse residual Jacobians; discrete collocation",
+  "field_status": "Approximate neural fields; not Newton-converged physics solutions",
+  "gating_split": "val",
+  "dataset_manifest_sha256": "7a4755ae4a9b8c1485dd353565c69d9190fcd19c0590fbb3466d87d78c77157a",
+  "test_labels_used_for_training": false,
+  "ablation_arm": "A0",
+  "ablation_regime": "full",
+  "ablation_seed": 814,
+  "training_settings": {
+    "adam_epochs": 1600,
+    "lbfgs_steps": 350,
+    "physics_steps": 0,
+    "physics_weight": 0.0,
+    "ensemble": 3,
+    "width": 48,
+    "seed": 814,
+    "balanced": false,
+    "broad_collocation": false,
+    "data_steps": 80
+  },
+  "heldout": [
+    {
+      "device_id": 0,
+      "rms_relative": 0.012981698574647777,
+      "maximum_relative": 0.0351899166987969
+    },
+    {
+      "device_id": 1,
+      "rms_relative": 0.006580031685786628,
+      "maximum_relative": 0.018093442061171555
+    },
+    {
+      "device_id": 2,
+      "rms_relative": 0.005967474316848446,
+      "maximum_relative": 0.016492649670040323
+    },
+    {
+      "device_id": 3,
+      "rms_relative": 0.014384995544180632,
+      "maximum_relative": 0.04067519717342568
+    },
+    {
+      "device_id": 4,
+      "rms_relative": 0.010667506654388943,
+      "maximum_relative": 0.029329495141377608
+    },
+    {
+      "device_id": 5,
+      "rms_relative": 0.024648202516094127,
+      "maximum_relative": 0.06821957194513606
+    },
+    {
+      "device_id": 6,
+      "rms_relative": 0.0020621998940715167,
+      "maximum_relative": 0.005017877854631909
+    },
+    {
+      "device_id": 7,
+      "rms_relative": 0.002461076549370181,
+      "maximum_relative": 0.006887914100827629
+    },
+    {
+      "device_id": 8,
+      "rms_relative": 0.009997922536082931,
+      "maximum_relative": 0.028054764088582797
+    },
+    {
+      "device_id": 9,
+      "rms_relative": 0.004759045843444534,
+      "maximum_relative": 0.013274369638365943
+    }
+  ],
+  "val": [
+    {
+      "device_id": 0,
+      "rms_relative": 0.012981698574647777,
+      "maximum_relative": 0.0351899166987969
+    },
+    {
+      "device_id": 1,
+      "rms_relative": 0.006580031685786628,
+      "maximum_relative": 0.018093442061171555
+    },
+    {
+      "device_id": 2,
+      "rms_relative": 0.005967474316848446,
+      "maximum_relative": 0.016492649670040323
+    },
+    {
+      "device_id": 3,
+      "rms_relative": 0.014384995544180632,
+      "maximum_relative": 0.04067519717342568
+    },
+    {
+      "device_id": 4,
+      "rms_relative": 0.010667506654388943,
+      "maximum_relative": 0.029329495141377608
+    },
+    {
+      "device_id": 5,
+      "rms_relative": 0.024648202516094127,
+      "maximum_relative": 0.06821957194513606
+    },
+    {
+      "device_id": 6,
+      "rms_relative": 0.0020621998940715167,
+      "maximum_relative": 0.005017877854631909
+    },
+    {
+      "device_id": 7,
+      "rms_relative": 0.002461076549370181,
+      "maximum_relative": 0.006887914100827629
+    },
+    {
+      "device_id": 8,
+      "rms_relative": 0.009997922536082931,
+      "maximum_relative": 0.028054764088582797
+    },
+    {
+      "device_id": 9,
+      "rms_relative": 0.004759045843444534,
+      "maximum_relative": 0.013274369638365943
+    }
+  ],
+  "worst_curve_rms_relative": 0.024648202516094127,
+  "maximum_relative": 0.06821957194513606,
+  "train_devices": 25,
+  "heldout_devices": 10,
+  "physics_training": [
+    {
+      "member": 0,
+      "physics_loss_before": null,
+      "physics_loss_after": null,
+      "balanced_weight": null,
+      "collocation_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          24,
+          7
+        ]
+      ],
+      "history": []
+    },
+    {
+      "member": 1,
+      "physics_loss_before": null,
+      "physics_loss_after": null,
+      "balanced_weight": null,
+      "collocation_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          24,
+          7
+        ]
+      ],
+      "history": []
+    },
+    {
+      "member": 2,
+      "physics_loss_before": null,
+      "physics_loss_after": null,
+      "balanced_weight": null,
+      "collocation_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          24,
+          7
+        ]
+      ],
+      "history": []
+    }
+  ],
+  "training_seconds": 20.13332910000463,
+  "source_fingerprint_matches": true
+}

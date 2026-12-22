@@ -1,0 +1,123 @@
+{
+  "test_accessed_once": true,
+  "status": "complete",
+  "utc": "2026-12-22T13:20:32.659201+00:00",
+  "dataset_sha256": "7a4755ae4a9b8c1485dd353565c69d9190fcd19c0590fbb3466d87d78c77157a",
+  "frozen_models": [
+    {
+      "path": "pdetector/results/ablation/full/seed_814/A0/model.zip",
+      "sha256": "58b88c832afd43e0d557a3f54e870d9d3642247746f39dca7880ee57d01de8de"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_814/A1/model.zip",
+      "sha256": "d14d536aeeec12657d640795537f321c7e5ec2068b5871bdf1d33cf8da1585be"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_814/A2/model.zip",
+      "sha256": "0297ccfd6a96a74ad0018d30fcb2b6ee0a5c3fe0a564b5661d04da6573aaeffd"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_815/A0/model.zip",
+      "sha256": "08996126cec22e818046772af1db98c5c0fcb5b7386c6603d11804e65b2a2259"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_815/A1/model.zip",
+      "sha256": "1232a05579ab512993453dc35460a7ed16921a33eafb4a2a77401391b41a0f0b"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_815/A2/model.zip",
+      "sha256": "fce8a48105da4218d18e79dbe12b8d9204191cb0843891d75e7da61e481fa953"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_816/A0/model.zip",
+      "sha256": "12e0ad150ed38c18b90498a7adc26d3561f1552b239eaa879e8b7f62d1bd8a6f"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_816/A1/model.zip",
+      "sha256": "928b2751c266f0bed057a6d701fc085ff2604e137e3d3f437f792d13b758380c"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_816/A2/model.zip",
+      "sha256": "7150c7ee488e2785307218e1eb12347b12fd7793e8bb27274b3df03d493d681c"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_814/A0/model.zip",
+      "sha256": "c72416449c3769751761099d8a5b4906ff9c8ec5306ed208144a4a6e54cc68c5"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_814/A1/model.zip",
+      "sha256": "3de61e51d23290d934ed5e66e54d39606fd56fb34573b53b3a93abd476f8882f"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_814/A2/model.zip",
+      "sha256": "816eb06e280e41b6144c4e66f21a78b57cb5265d669fa85b934b8c7c5d0f7256"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_815/A0/model.zip",
+      "sha256": "61588ff3a1f65951735b354c4fbf96c6f84debebfc825d61e3030c9d6a7655d9"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_815/A1/model.zip",
+      "sha256": "40bf51477b806d790067f48ed14773e9d6aa077da3b3b33668bd35334d73dd2c"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_815/A2/model.zip",
+      "sha256": "2a1136523a344c018ba20650b140be2c0d8b679285a6103c100c03b20f3162dc"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_816/A0/model.zip",
+      "sha256": "044b732859d0d3a20599559864c90c54a4c967f792ef925291d3730e56cfa386"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_816/A1/model.zip",
+      "sha256": "b306ce7658be74c06df4006f8a3e815233296c73f78e788e3fce3ff4afab961d"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_816/A2/model.zip",
+      "sha256": "9cbe3569a8827524a45e959ac5f9636b6849f332fd416bd8cde84f6e9f05afdd"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_814/A0_wall/model.zip",
+      "sha256": "658b39a461a52caeecb7f5c520f60bc16bb05922b87dfeb880215a0d3c51eb2e"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_815/A0_wall/model.zip",
+      "sha256": "fdbf7918d0b31cc9e47138b470094bb2197cb9078596d353004be3f1a16f685b"
+    },
+    {
+      "path": "pdetector/results/ablation/full/seed_816/A0_wall/model.zip",
+      "sha256": "331ce8bc754a0ffb2e860758f2b3f27337c532cec8cd5822280d9245d8006c43"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_814/A0_wall/model.zip",
+      "sha256": "4fd75371c183c5937ae910ee0d4d12dfe454186b18aea9c3a9f4b1e08486a50d"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_815/A0_wall/model.zip",
+      "sha256": "1c69f99ae87267851eaa3e4607a08790adac23a5d478c36e0b079418cac26031"
+    },
+    {
+      "path": "pdetector/results/ablation/low9/seed_816/A0_wall/model.zip",
+      "sha256": "4ef4ba5f9d7cda5ae6da061cbce788c5ec15208b10ee5139ec5397363af66e9c"
+    }
+  ],
+  "test_curve_sha256": [
+    "b9406b0c6b5cf8ab5d6b5a2fd38cf249b10e90afc101e7972df13785ee4aa61e",
+    "8325880cdbe3fa2ce1ffdfc0ccf82f31bc7988a19837d1fe4b0d0bdeb14f14ec",
+    "a57bb19b638bd41e76e725d9e4951339b10234fee2ece99f38599072b1c94590",
+    "b2614dbbda01570b16f6dba81f6bca509fe200a604d2833c1299d2384463ab1c",
+    "387ea1b37678ac4f0b0c2d522c9b61d48d16d46da28ef3d58df08b4a34332908",
+    "d8f0e3c9efbf37a3020d2289ecc23075256101b620afbad96a327a26e48e09c2",
+    "aaa78c835e3438b6cbae5d3ae8437307af17868b6603355aa37cc2f45b252a21",
+    "2791b04d2dc8ce7546df2d684d0af77d31e8ad223b4619fc8444f0818f1af1a5",
+    "ce4c780e1fbf9504fb66327b69d289877e164027b80f1af2068a38abc237d3e7",
+    "3f987117a65794f1f8eeaff1d3dd16a4c332fdc39536bc756a3120e5cff257d7",
+    "5715cc6c65eebb09018c2e83138e673c23ced31be4f762653b214911dae07d65",
+    "5145d2febb9a92160721e2b598275955eaa1b97c2f88c2207c9d1911807d60ee",
+    "a8cdfa96bc1c3e09b2a11945d6e8b345d66d17b411701e044dff60d499812f0e",
+    "540d8a0bca3b260cb682e836d0f44c9d67539be67189580c71de8d4524e18fe7"
+  ],
+  "output": "C:\\Users\\aw4wz\\OneDrive\\Documents\\ChatGPT\\APD\\pdetector\\results\\ablation\\final",
+  "policy": "Models frozen before opening test labels. No post-test selection.",
+  "report_sha256": "1f2ee9bbf9ae50fde3c18fbde57565857df08b6e78465f9b392807bf43542257"
+}

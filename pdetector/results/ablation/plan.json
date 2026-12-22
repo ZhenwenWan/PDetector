@@ -1,0 +1,271 @@
+{
+  "dataset_sha256": "7a4755ae4a9b8c1485dd353565c69d9190fcd19c0590fbb3466d87d78c77157a",
+  "seeds": [
+    814,
+    815,
+    816
+  ],
+  "runs": [
+    {
+      "regime": "full",
+      "seed": 814,
+      "arm": "A0",
+      "model": "pdetector/results/ablation/full/seed_814/A0/model.zip",
+      "sha256": "58b88c832afd43e0d557a3f54e870d9d3642247746f39dca7880ee57d01de8de",
+      "validated": false,
+      "training_seconds": 20.13332910000463
+    },
+    {
+      "regime": "full",
+      "seed": 814,
+      "arm": "A1",
+      "model": "pdetector/results/ablation/full/seed_814/A1/model.zip",
+      "sha256": "d14d536aeeec12657d640795537f321c7e5ec2068b5871bdf1d33cf8da1585be",
+      "validated": false,
+      "training_seconds": 29.00763769999321
+    },
+    {
+      "regime": "full",
+      "seed": 814,
+      "arm": "A2",
+      "model": "pdetector/results/ablation/full/seed_814/A2/model.zip",
+      "sha256": "0297ccfd6a96a74ad0018d30fcb2b6ee0a5c3fe0a564b5661d04da6573aaeffd",
+      "validated": false,
+      "training_seconds": 35.06104979998781
+    },
+    {
+      "regime": "full",
+      "seed": 815,
+      "arm": "A0",
+      "model": "pdetector/results/ablation/full/seed_815/A0/model.zip",
+      "sha256": "08996126cec22e818046772af1db98c5c0fcb5b7386c6603d11804e65b2a2259",
+      "validated": false,
+      "training_seconds": 13.509224399997038
+    },
+    {
+      "regime": "full",
+      "seed": 815,
+      "arm": "A1",
+      "model": "pdetector/results/ablation/full/seed_815/A1/model.zip",
+      "sha256": "1232a05579ab512993453dc35460a7ed16921a33eafb4a2a77401391b41a0f0b",
+      "validated": false,
+      "training_seconds": 30.105779400008032
+    },
+    {
+      "regime": "full",
+      "seed": 815,
+      "arm": "A2",
+      "model": "pdetector/results/ablation/full/seed_815/A2/model.zip",
+      "sha256": "fce8a48105da4218d18e79dbe12b8d9204191cb0843891d75e7da61e481fa953",
+      "validated": false,
+      "training_seconds": 29.656423199994606
+    },
+    {
+      "regime": "full",
+      "seed": 816,
+      "arm": "A0",
+      "model": "pdetector/results/ablation/full/seed_816/A0/model.zip",
+      "sha256": "12e0ad150ed38c18b90498a7adc26d3561f1552b239eaa879e8b7f62d1bd8a6f",
+      "validated": false,
+      "training_seconds": 15.45536130000255
+    },
+    {
+      "regime": "full",
+      "seed": 816,
+      "arm": "A1",
+      "model": "pdetector/results/ablation/full/seed_816/A1/model.zip",
+      "sha256": "928b2751c266f0bed057a6d701fc085ff2604e137e3d3f437f792d13b758380c",
+      "validated": false,
+      "training_seconds": 31.74971020000521
+    },
+    {
+      "regime": "full",
+      "seed": 816,
+      "arm": "A2",
+      "model": "pdetector/results/ablation/full/seed_816/A2/model.zip",
+      "sha256": "7150c7ee488e2785307218e1eb12347b12fd7793e8bb27274b3df03d493d681c",
+      "validated": false,
+      "training_seconds": 32.12950969999656
+    },
+    {
+      "regime": "low9",
+      "seed": 814,
+      "arm": "A0",
+      "model": "pdetector/results/ablation/low9/seed_814/A0/model.zip",
+      "sha256": "c72416449c3769751761099d8a5b4906ff9c8ec5306ed208144a4a6e54cc68c5",
+      "validated": false,
+      "training_seconds": 8.249418400009745
+    },
+    {
+      "regime": "low9",
+      "seed": 814,
+      "arm": "A1",
+      "model": "pdetector/results/ablation/low9/seed_814/A1/model.zip",
+      "sha256": "3de61e51d23290d934ed5e66e54d39606fd56fb34573b53b3a93abd476f8882f",
+      "validated": false,
+      "training_seconds": 26.758579999994254
+    },
+    {
+      "regime": "low9",
+      "seed": 814,
+      "arm": "A2",
+      "model": "pdetector/results/ablation/low9/seed_814/A2/model.zip",
+      "sha256": "816eb06e280e41b6144c4e66f21a78b57cb5265d669fa85b934b8c7c5d0f7256",
+      "validated": false,
+      "training_seconds": 40.18751780000457
+    },
+    {
+      "regime": "low9",
+      "seed": 815,
+      "arm": "A0",
+      "model": "pdetector/results/ablation/low9/seed_815/A0/model.zip",
+      "sha256": "61588ff3a1f65951735b354c4fbf96c6f84debebfc825d61e3030c9d6a7655d9",
+      "validated": false,
+      "training_seconds": 10.632339900010265
+    },
+    {
+      "regime": "low9",
+      "seed": 815,
+      "arm": "A1",
+      "model": "pdetector/results/ablation/low9/seed_815/A1/model.zip",
+      "sha256": "40bf51477b806d790067f48ed14773e9d6aa077da3b3b33668bd35334d73dd2c",
+      "validated": false,
+      "training_seconds": 27.064786100003403
+    },
+    {
+      "regime": "low9",
+      "seed": 815,
+      "arm": "A2",
+      "model": "pdetector/results/ablation/low9/seed_815/A2/model.zip",
+      "sha256": "2a1136523a344c018ba20650b140be2c0d8b679285a6103c100c03b20f3162dc",
+      "validated": false,
+      "training_seconds": 30.438156599993818
+    },
+    {
+      "regime": "low9",
+      "seed": 816,
+      "arm": "A0",
+      "model": "pdetector/results/ablation/low9/seed_816/A0/model.zip",
+      "sha256": "044b732859d0d3a20599559864c90c54a4c967f792ef925291d3730e56cfa386",
+      "validated": false,
+      "training_seconds": 9.328631399999722
+    },
+    {
+      "regime": "low9",
+      "seed": 816,
+      "arm": "A1",
+      "model": "pdetector/results/ablation/low9/seed_816/A1/model.zip",
+      "sha256": "b306ce7658be74c06df4006f8a3e815233296c73f78e788e3fce3ff4afab961d",
+      "validated": false,
+      "training_seconds": 25.634575400006725
+    },
+    {
+      "regime": "low9",
+      "seed": 816,
+      "arm": "A2",
+      "model": "pdetector/results/ablation/low9/seed_816/A2/model.zip",
+      "sha256": "9cbe3569a8827524a45e959ac5f9636b6849f332fd416bd8cde84f6e9f05afdd",
+      "validated": false,
+      "training_seconds": 33.89327259999118
+    },
+    {
+      "regime": "full",
+      "seed": 814,
+      "arm": "A0_wall",
+      "model": "pdetector/results/ablation/full/seed_814/A0_wall/model.zip",
+      "sha256": "658b39a461a52caeecb7f5c520f60bc16bb05922b87dfeb880215a0d3c51eb2e",
+      "validated": false,
+      "training_seconds": 35.10830900000292,
+      "wall_allowance_seconds": 35.06104979998781
+    },
+    {
+      "regime": "full",
+      "seed": 815,
+      "arm": "A0_wall",
+      "model": "pdetector/results/ablation/full/seed_815/A0_wall/model.zip",
+      "sha256": "fdbf7918d0b31cc9e47138b470094bb2197cb9078596d353004be3f1a16f685b",
+      "validated": false,
+      "training_seconds": 30.13171689999581,
+      "wall_allowance_seconds": 30.105779400008032
+    },
+    {
+      "regime": "full",
+      "seed": 816,
+      "arm": "A0_wall",
+      "model": "pdetector/results/ablation/full/seed_816/A0_wall/model.zip",
+      "sha256": "331ce8bc754a0ffb2e860758f2b3f27337c532cec8cd5822280d9245d8006c43",
+      "validated": false,
+      "training_seconds": 32.15156260000367,
+      "wall_allowance_seconds": 32.12950969999656
+    },
+    {
+      "regime": "low9",
+      "seed": 814,
+      "arm": "A0_wall",
+      "model": "pdetector/results/ablation/low9/seed_814/A0_wall/model.zip",
+      "sha256": "4fd75371c183c5937ae910ee0d4d12dfe454186b18aea9c3a9f4b1e08486a50d",
+      "validated": false,
+      "training_seconds": 40.19442980000167,
+      "wall_allowance_seconds": 40.18751780000457
+    },
+    {
+      "regime": "low9",
+      "seed": 815,
+      "arm": "A0_wall",
+      "model": "pdetector/results/ablation/low9/seed_815/A0_wall/model.zip",
+      "sha256": "1c69f99ae87267851eaa3e4607a08790adac23a5d478c36e0b079418cac26031",
+      "validated": false,
+      "training_seconds": 30.4454482000001,
+      "wall_allowance_seconds": 30.438156599993818
+    },
+    {
+      "regime": "low9",
+      "seed": 816,
+      "arm": "A0_wall",
+      "model": "pdetector/results/ablation/low9/seed_816/A0_wall/model.zip",
+      "sha256": "4ef4ba5f9d7cda5ae6da061cbce788c5ec15208b10ee5139ec5397363af66e9c",
+      "validated": false,
+      "training_seconds": 33.902296600004775,
+      "wall_allowance_seconds": 33.89327259999118
+    }
+  ],
+  "arms": {
+    "A0": {
+      "physics_steps": 0,
+      "physics_weight": 0.0,
+      "data_steps": 80
+    },
+    "A1": {
+      "physics_steps": 80,
+      "physics_weight": 0.03
+    },
+    "A2": {
+      "physics_steps": 80,
+      "physics_weight": 0.03,
+      "balanced": true,
+      "broad_collocation": true
+    }
+  },
+  "budget": "Same Adam 1600 + L-BFGS 350 per member, three members, plus 80 Adam continuation steps per arm. A0 continuation is data-only. Residual gradients cost more wall time; measured wall times are reported, not asserted equal. A0_wall additionally receives the larger measured A1/A2 wall allowance for its paired regime/seed, spending the remainder on data-only L-BFGS. Scheduling and final-closure overshoot are recorded. No test labels used to allocate budgets.",
+  "selection": "All arms and seeds predeclared; no test-based tuning. Acceptance uses validation only.",
+  "diagnostics": "Final residual evaluation uses the same full 25+10+14 device/bias set, including all 25 train devices even in low9.",
+  "reproduction_sources_sha256": {
+    "pdetector/dataset.py": "76e889da48d869e1ec5467455d4f1a558ffbfe016c796432c9f859bc5c9540d3",
+    "pdetector/pinn.py": "54f864f6300e5037b03fb5dc4fda2c144ad48a2d0960a8d408e3685f5324b54f",
+    "pdetector/constraints.py": "eec05bb74e57bc5d2be547711f430da84d2f7d4d5c44a1c00c3eae8671ce3b45",
+    "pdetector/benchmarks.py": "e781e3181b37f0cf18a1305a320b72d6a437c7f25bfc317aa27712294d5103cf",
+    "pdetector/evaluation.py": "2de00753c1f69e6991b2629d1c8aa4843d5ed691879a464823ff7363f8f3a5f5",
+    "pdetector/calibrator.py": "f66f55a184362249c25bb8bc915d1d0cd11ae2fcbbd41786a84bcc746a2ff766"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "torch": "2.16.0+cpu",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch_threads": 4
+  },
+  "seed_scope": "Three distinct run seeds. Adjacent seeds partially overlap member initialization seeds (seed+member); sample standard deviations are descriptive, not independent-replicate inference.",
+  "timing_scope": "CPU wall time includes shared-host scheduling; core benchmark overlapped calibration/fresh QA. Wall control is given each paired physics-arm allowance, not a hardware-independent FLOP match.",
+  "selected_by_val": null
+}

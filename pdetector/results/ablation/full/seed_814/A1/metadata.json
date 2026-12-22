@@ -1,0 +1,629 @@
+{
+  "format": 1,
+  "kind": "discrete_PINN",
+  "framework": "PDetector",
+  "version": 1,
+  "created_utc": "2026-12-22T13:08:14.873195+00:00",
+  "solver_fingerprint": "b11e88d8fd8024a57ef9735c63284ee7642232b11bac57e8c1238302ef2bc551",
+  "base_config": {
+    "p_contact_um": 0.2,
+    "p_layer_um": 0.6,
+    "transition_um": 0.08,
+    "n_layer_um": 1.2,
+    "substrate_um": 100.0,
+    "p_contact_cm3": 2e+17,
+    "p_layer_cm3": 1e+16,
+    "n_layer_cm3": 1000000000000000.0,
+    "substrate_cm3": 1e+17,
+    "interface_smoothing_um": 0.015,
+    "diameter_um": 30.0,
+    "wavelength_nm": 800.0,
+    "absorption_m_inv": 1000000.0,
+    "reflectance": 0.3,
+    "optical_power_W": 1e-05,
+    "ambient_K": 300.0,
+    "mesh_factor": 1,
+    "avalanche": true,
+    "ionization_law": "quay_temperature_table",
+    "ionization_scale": 1.0,
+    "saturation": true,
+    "electron_vsat_m_s": 68000.0,
+    "hole_vsat_m_s": 70000.0,
+    "thermal_option": "substrate_sink",
+    "heat_transfer_W_m2K": 200000.0,
+    "isothermal": false,
+    "material": {},
+    "voltages_V": [
+      0.0,
+      20.0,
+      40.0,
+      60.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0
+    ]
+  },
+  "domain": {
+    "n_layer_um": [
+      1.1,
+      1.3
+    ],
+    "ionization_scale": [
+      0.9,
+      1.1
+    ]
+  },
+  "phi_scale": 87.0,
+  "ensemble": 3,
+  "width": 48,
+  "acceptance": {
+    "rms_relative": 0.02,
+    "maximum_relative": 0.05,
+    "current_floor_A": 1e-10
+  },
+  "validated": false,
+  "basis_modes": 16,
+  "field_reconstruction_rms": 8.045849479517153e-08,
+  "basis_variance_retained": 0.9999999999991681,
+  "split": "Entire configurations; all voltage points stay within one split",
+  "heldout_used_for_training": false,
+  "learning": "Neural reduced field decoder + I-V head; APD1DSolver finite-volume residual, boundary and terminal-current losses",
+  "pde_derivatives": "Autograd chain rule through native sparse residual Jacobians; discrete collocation",
+  "field_status": "Approximate neural fields; not Newton-converged physics solutions",
+  "gating_split": "val",
+  "dataset_manifest_sha256": "7a4755ae4a9b8c1485dd353565c69d9190fcd19c0590fbb3466d87d78c77157a",
+  "test_labels_used_for_training": false,
+  "ablation_arm": "A1",
+  "ablation_regime": "full",
+  "ablation_seed": 814,
+  "training_settings": {
+    "adam_epochs": 1600,
+    "lbfgs_steps": 350,
+    "physics_steps": 80,
+    "physics_weight": 0.03,
+    "ensemble": 3,
+    "width": 48,
+    "seed": 814,
+    "balanced": false,
+    "broad_collocation": false
+  },
+  "heldout": [
+    {
+      "device_id": 0,
+      "rms_relative": 0.01298166972232385,
+      "maximum_relative": 0.03518966483322238
+    },
+    {
+      "device_id": 1,
+      "rms_relative": 0.006580377179819687,
+      "maximum_relative": 0.018094231792602656
+    },
+    {
+      "device_id": 2,
+      "rms_relative": 0.005967611626211198,
+      "maximum_relative": 0.016492824959958016
+    },
+    {
+      "device_id": 3,
+      "rms_relative": 0.014384353624615025,
+      "maximum_relative": 0.04067340565999565
+    },
+    {
+      "device_id": 4,
+      "rms_relative": 0.010667734441540384,
+      "maximum_relative": 0.02932987610949516
+    },
+    {
+      "device_id": 5,
+      "rms_relative": 0.02464790955060874,
+      "maximum_relative": 0.06821869335140955
+    },
+    {
+      "device_id": 6,
+      "rms_relative": 0.0020617066091059965,
+      "maximum_relative": 0.005016733387187881
+    },
+    {
+      "device_id": 7,
+      "rms_relative": 0.00246178796447597,
+      "maximum_relative": 0.006889755921656882
+    },
+    {
+      "device_id": 8,
+      "rms_relative": 0.009998121174011464,
+      "maximum_relative": 0.028055315836219424
+    },
+    {
+      "device_id": 9,
+      "rms_relative": 0.0047597688615156975,
+      "maximum_relative": 0.013276360855857188
+    }
+  ],
+  "val": [
+    {
+      "device_id": 0,
+      "rms_relative": 0.01298166972232385,
+      "maximum_relative": 0.03518966483322238
+    },
+    {
+      "device_id": 1,
+      "rms_relative": 0.006580377179819687,
+      "maximum_relative": 0.018094231792602656
+    },
+    {
+      "device_id": 2,
+      "rms_relative": 0.005967611626211198,
+      "maximum_relative": 0.016492824959958016
+    },
+    {
+      "device_id": 3,
+      "rms_relative": 0.014384353624615025,
+      "maximum_relative": 0.04067340565999565
+    },
+    {
+      "device_id": 4,
+      "rms_relative": 0.010667734441540384,
+      "maximum_relative": 0.02932987610949516
+    },
+    {
+      "device_id": 5,
+      "rms_relative": 0.02464790955060874,
+      "maximum_relative": 0.06821869335140955
+    },
+    {
+      "device_id": 6,
+      "rms_relative": 0.0020617066091059965,
+      "maximum_relative": 0.005016733387187881
+    },
+    {
+      "device_id": 7,
+      "rms_relative": 0.00246178796447597,
+      "maximum_relative": 0.006889755921656882
+    },
+    {
+      "device_id": 8,
+      "rms_relative": 0.009998121174011464,
+      "maximum_relative": 0.028055315836219424
+    },
+    {
+      "device_id": 9,
+      "rms_relative": 0.0047597688615156975,
+      "maximum_relative": 0.013276360855857188
+    }
+  ],
+  "worst_curve_rms_relative": 0.02464790955060874,
+  "maximum_relative": 0.06821869335140955,
+  "train_devices": 25,
+  "heldout_devices": 10,
+  "physics_training": [
+    {
+      "member": 0,
+      "physics_loss_before": 3.5581156286282476e-11,
+      "physics_loss_after": 5.473656974502054e-11,
+      "balanced_weight": null,
+      "collocation_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          24,
+          7
+        ]
+      ],
+      "history": [
+        {
+          "step": 0,
+          "data_loss": 3.144464224416848e-09,
+          "physics_loss": 3.467884569274414e-15,
+          "gradient_norm": 5.125077846312097e-05,
+          "poisson": 1.6797605125730647e-16,
+          "electron": 1.0948779562762103e-20,
+          "hole": 2.245128053659924e-16,
+          "heat": 4.955609252255208e-30,
+          "boundary": 3.3142907017214366e-26,
+          "current_consistency": 3.3697596179170685e-13
+        },
+        {
+          "step": 10,
+          "data_loss": 9.15027603816454e-09,
+          "physics_loss": 1.2837905111081906e-13,
+          "gradient_norm": 0.003790284511139272,
+          "poisson": 1.7072672017742045e-13,
+          "electron": 4.551617809162868e-17,
+          "hole": 4.382744406159035e-14,
+          "heat": 4.4391284676434743e-26,
+          "boundary": 3.314290635952471e-26,
+          "current_consistency": 7.47291310065257e-12
+        },
+        {
+          "step": 20,
+          "data_loss": 4.179857245718419e-09,
+          "physics_loss": 3.625876695631713e-14,
+          "gradient_norm": 0.0015479216230336317,
+          "poisson": 7.704393617477317e-15,
+          "electron": 6.356066920265226e-19,
+          "hole": 2.7710909597804885e-15,
+          "heat": 7.514655541525829e-29,
+          "boundary": 3.314290858350751e-26,
+          "current_consistency": 3.363973691032303e-12
+        },
+        {
+          "step": 30,
+          "data_loss": 3.202874666401843e-09,
+          "physics_loss": 3.260924274593783e-14,
+          "gradient_norm": 0.0009710152240300897,
+          "poisson": 1.655793357953038e-14,
+          "electron": 3.949917306084354e-20,
+          "hole": 8.91987597367176e-16,
+          "heat": 5.164700344176424e-30,
+          "boundary": 3.3142907777706e-26,
+          "current_consistency": 2.824675257691355e-12
+        },
+        {
+          "step": 40,
+          "data_loss": 2.8320196167507505e-09,
+          "physics_loss": 5.327388678724079e-14,
+          "gradient_norm": 0.0006292926201264086,
+          "poisson": 1.0169990821747771e-13,
+          "electron": 4.501408885061446e-18,
+          "hole": 2.872651707772959e-14,
+          "heat": 1.999955346367171e-26,
+          "boundary": 3.314290635941856e-26,
+          "current_consistency": 2.066615511120608e-12
+        },
+        {
+          "step": 50,
+          "data_loss": 2.623840058506502e-09,
+          "physics_loss": 3.502650442968331e-14,
+          "gradient_norm": 0.00041099336815046385,
+          "poisson": 8.774307114144062e-14,
+          "electron": 4.0960255633423834e-19,
+          "hole": 1.8671540134095417e-15,
+          "heat": 3.877286124285585e-29,
+          "boundary": 3.314290858293031e-26,
+          "current_consistency": 1.2623845740325042e-12
+        },
+        {
+          "step": 60,
+          "data_loss": 2.492990701476578e-09,
+          "physics_loss": 1.315596266062036e-15,
+          "gradient_norm": 0.00021972825449729158,
+          "poisson": 4.703468217562746e-15,
+          "electron": 5.3472320631331886e-21,
+          "hole": 1.162745203422205e-16,
+          "heat": 4.468435207362301e-30,
+          "boundary": 3.3142907017277916e-26,
+          "current_consistency": 1.1065924477114901e-14
+        },
+        {
+          "step": 70,
+          "data_loss": 2.409963260776039e-09,
+          "physics_loss": 5.57917925371676e-14,
+          "gradient_norm": 0.00013449620402798766,
+          "poisson": 1.7304801095127179e-13,
+          "electron": 3.935215049224525e-18,
+          "hole": 3.780567541112654e-14,
+          "heat": 1.6953259521217263e-26,
+          "boundary": 3.314290635937993e-26,
+          "current_consistency": 3.0773871427948504e-13
+        },
+        {
+          "step": 79,
+          "data_loss": 2.348559247907503e-09,
+          "physics_loss": 4.228547279159754e-13,
+          "gradient_norm": 8.938513581535245e-05,
+          "poisson": 3.2948371542156674e-15,
+          "electron": 8.015252863883742e-19,
+          "hole": 5.124721866062466e-15,
+          "heat": 1.4014595256605214e-23,
+          "boundary": 1.1069109797852314e-25,
+          "current_consistency": 4.207496377760585e-11
+        }
+      ]
+    },
+    {
+      "member": 1,
+      "physics_loss_before": 1.8259383442552905e-10,
+      "physics_loss_after": 2.1566919832654281e-10,
+      "balanced_weight": null,
+      "collocation_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          24,
+          7
+        ]
+      ],
+      "history": [
+        {
+          "step": 0,
+          "data_loss": 4.4636717695599694e-10,
+          "physics_loss": 1.0222303669001756e-15,
+          "gradient_norm": 3.322168799558002e-05,
+          "poisson": 4.454887506213399e-16,
+          "electron": 1.0877504070158017e-20,
+          "hole": 2.233362496024715e-16,
+          "heat": 4.875715743927992e-30,
+          "boundary": 3.3142915184919144e-26,
+          "current_consistency": 8.550213974615754e-14
+        },
+        {
+          "step": 10,
+          "data_loss": 7.95928672415026e-09,
+          "physics_loss": 6.073698638990181e-14,
+          "gradient_norm": 0.003865166860847548,
+          "poisson": 4.662283964189233e-14,
+          "electron": 1.4627332493825323e-17,
+          "hole": 1.7665455083192842e-14,
+          "heat": 2.1914349689754676e-26,
+          "boundary": 3.314290635956449e-26,
+          "current_consistency": 4.466125587549496e-12
+        },
+        {
+          "step": 20,
+          "data_loss": 3.3882701371691296e-09,
+          "physics_loss": 1.0123406373098817e-13,
+          "gradient_norm": 0.002370333393530732,
+          "poisson": 1.9773451907772152e-14,
+          "electron": 1.570986895789206e-18,
+          "hole": 4.567763001437106e-15,
+          "heat": 1.4795121855370542e-28,
+          "boundary": 3.3142908583665075e-26,
+          "current_consistency": 9.514836725695524e-12
+        },
+        {
+          "step": 30,
+          "data_loss": 1.494566614238595e-09,
+          "physics_loss": 8.291886840689511e-15,
+          "gradient_norm": 0.0014369854589515215,
+          "poisson": 2.3831721626437323e-14,
+          "electron": 4.820345783429705e-19,
+          "hole": 5.957834969312875e-15,
+          "heat": 7.712145094250575e-30,
+          "boundary": 3.3142907017291973e-26,
+          "current_consistency": 8.443771831007451e-14
+        },
+        {
+          "step": 40,
+          "data_loss": 6.655477690941301e-10,
+          "physics_loss": 2.5037938284958734e-14,
+          "gradient_norm": 0.0007752750883559966,
+          "poisson": 4.625419013600769e-14,
+          "electron": 1.6674046818297066e-17,
+          "hole": 2.0904466183010648e-14,
+          "heat": 3.003468021846298e-26,
+          "boundary": 3.314290942168584e-26,
+          "current_consistency": 8.244105693485434e-13
+        },
+        {
+          "step": 50,
+          "data_loss": 3.9783059801405603e-10,
+          "physics_loss": 3.2417906290461274e-14,
+          "gradient_norm": 0.0004442752070967631,
+          "poisson": 8.587454395725354e-15,
+          "electron": 6.101470689811577e-20,
+          "hole": 4.0124833618439824e-16,
+          "heat": 4.9246755751131953e-29,
+          "boundary": 3.3142919506534775e-26,
+          "current_consistency": 3.017071535380047e-12
+        },
+        {
+          "step": 60,
+          "data_loss": 2.970759300963234e-10,
+          "physics_loss": 3.629964976452538e-15,
+          "gradient_norm": 0.00025639226057324775,
+          "poisson": 5.298304871668698e-15,
+          "electron": 6.863485681810249e-21,
+          "hole": 9.221774829896153e-17,
+          "heat": 4.3179096597452526e-30,
+          "boundary": 3.314290701727362e-26,
+          "current_consistency": 2.282332605582573e-13
+        },
+        {
+          "step": 70,
+          "data_loss": 2.481114374701788e-10,
+          "physics_loss": 4.841604026319628e-14,
+          "gradient_norm": 0.00011674697768736418,
+          "poisson": 4.761888709037283e-14,
+          "electron": 2.082750927020085e-17,
+          "hole": 2.5203855116993818e-14,
+          "heat": 3.555148732370503e-26,
+          "boundary": 3.314290942172103e-26,
+          "current_consistency": 3.020514783402155e-12
+        },
+        {
+          "step": 79,
+          "data_loss": 2.3126018706119738e-10,
+          "physics_loss": 9.839528519097755e-13,
+          "gradient_norm": 8.259126071705519e-05,
+          "poisson": 9.784071505441616e-16,
+          "electron": 1.202098854001979e-18,
+          "hole": 1.0192151003067372e-14,
+          "heat": 1.7788738081583963e-23,
+          "boundary": 1.1069109795742528e-25,
+          "current_consistency": 9.811599118421898e-11
+        }
+      ]
+    },
+    {
+      "member": 2,
+      "physics_loss_before": 2.0378127139197102e-10,
+      "physics_loss_after": 2.113637704035856e-10,
+      "balanced_weight": null,
+      "collocation_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          24,
+          4
+        ],
+        [
+          24,
+          7
+        ]
+      ],
+      "history": [
+        {
+          "step": 0,
+          "data_loss": 6.372264821704726e-10,
+          "physics_loss": 1.9633544186382875e-16,
+          "gradient_norm": 3.881536635244497e-05,
+          "poisson": 4.57583816386336e-16,
+          "electron": 9.705974099298668e-21,
+          "hole": 2.0533017112022848e-16,
+          "heat": 4.6898859735902916e-30,
+          "boundary": 3.3142907017227946e-26,
+          "current_consistency": 3.060451848703304e-15
+        },
+        {
+          "step": 10,
+          "data_loss": 9.836040745014978e-09,
+          "physics_loss": 2.1948923419466575e-12,
+          "gradient_norm": 0.004642898973913139,
+          "poisson": 4.0090876435142554e-12,
+          "electron": 1.893985319936673e-16,
+          "hole": 6.01184311437902e-13,
+          "heat": 9.386252599697829e-27,
+          "boundary": 3.314290635911922e-26,
+          "current_consistency": 1.0422770035756105e-10
+        },
+        {
+          "step": 20,
+          "data_loss": 3.630334314339647e-09,
+          "physics_loss": 1.7079144439473786e-14,
+          "gradient_norm": 0.002589516886011137,
+          "poisson": 5.870049723955114e-14,
+          "electron": 8.456120816357229e-20,
+          "hole": 1.3147599987101096e-15,
+          "heat": 4.293895312696942e-29,
+          "boundary": 3.3142908583226916e-26,
+          "current_consistency": 2.0753089895997903e-13
+        },
+        {
+          "step": 30,
+          "data_loss": 1.515858977534185e-09,
+          "physics_loss": 1.0615648445048921e-13,
+          "gradient_norm": 0.0014308701115654783,
+          "poisson": 1.1121936185952648e-13,
+          "electron": 4.522446833454417e-19,
+          "hole": 4.302368990431931e-15,
+          "heat": 4.2337522923940016e-29,
+          "boundary": 3.3142907016895513e-26,
+          "current_consistency": 7.727593867682213e-12
+        },
+        {
+          "step": 40,
+          "data_loss": 8.403230968334011e-10,
+          "physics_loss": 2.0404454423499816e-14,
+          "gradient_norm": 0.0008163327763724659,
+          "poisson": 5.6537074276146775e-14,
+          "electron": 1.8383111196498446e-17,
+          "hole": 2.2189749133659577e-14,
+          "heat": 3.272695766132275e-26,
+          "boundary": 3.314290635952197e-26,
+          "current_consistency": 7.181527932342898e-14
+        },
+        {
+          "step": 50,
+          "data_loss": 5.967029245294268e-10,
+          "physics_loss": 7.496016317776975e-15,
+          "gradient_norm": 0.0005583682047573717,
+          "poisson": 1.745134091147957e-14,
+          "electron": 7.159274094216578e-20,
+          "hole": 5.7945823233870415e-16,
+          "heat": 6.332080531055937e-29,
+          "boundary": 3.314290858354465e-26,
+          "current_consistency": 2.988298633630526e-13
+        },
+        {
+          "step": 60,
+          "data_loss": 4.598433598430183e-10,
+          "physics_loss": 1.8564270668286606e-15,
+          "gradient_norm": 0.0002867930319102603,
+          "poisson": 5.577509140787506e-15,
+          "electron": 7.51805877850822e-20,
+          "hole": 1.323657510580584e-15,
+          "heat": 4.7443050569151265e-30,
+          "boundary": 3.314290701722954e-26,
+          "current_consistency": 1.3111660883306221e-14
+        },
+        {
+          "step": 70,
+          "data_loss": 4.184962963003318e-10,
+          "physics_loss": 1.6716539350625236e-14,
+          "gradient_norm": 0.00019693730891481406,
+          "poisson": 2.955176173256893e-14,
+          "electron": 1.26667873573184e-17,
+          "hole": 2.2778868535267826e-14,
+          "heat": 2.916930983436322e-26,
+          "boundary": 3.3142909421959486e-26,
+          "current_consistency": 3.630715086812796e-13
+        },
+        {
+          "step": 79,
+          "data_loss": 3.9193481918499706e-10,
+          "physics_loss": 2.0091701625344778e-15,
+          "gradient_norm": 0.00012093289868526256,
+          "poisson": 2.956694928956061e-15,
+          "electron": 8.192863792063002e-19,
+          "hole": 5.0272762888812e-15,
+          "heat": 1.0738664403975141e-23,
+          "boundary": 1.1069109800981463e-25,
+          "current_consistency": 1.2972533773556415e-15
+        }
+      ]
+    }
+  ],
+  "training_seconds": 29.00763769999321,
+  "source_fingerprint_matches": true
+}
