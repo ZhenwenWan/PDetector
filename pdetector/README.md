@@ -25,7 +25,11 @@ Close the terminal with Ctrl+C to stop the app. A restarted app marks unfinished
 jobs as interrupted; a campaign resumes from its saved experiment checkpoint.
 The server runs one background computation at a time.
 
-The project `.venv` includes CPU PyTorch. For a fresh environment:
+The ZIP contains no `.venv`. With Python 3.12+ installed, `.\run_PDetector.ps1`
+automatically creates the local environment and installs dependencies on first
+launch. Use `.\run_PDetector.ps1 setup` for installation or repair only. CPU
+PyTorch is included in the requirements; the first install may take a few minutes.
+Manual setup is also supported:
 
 ```powershell
 py -3.12 -m venv .venv

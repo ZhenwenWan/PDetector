@@ -7,7 +7,7 @@ parameter tables, chart axes and legends, statuses and accessible names update
 together. The browser remembers the choice, and changing language preserves edits
 and plot settings. The implementation PDF link follows the selected language.
 JSON/CSV keys, units, filenames and user-entered names keep their original values.
-Run `python -m pdetector test` for the complete 82-test regression suite.
+Run `python -m pdetector test` for the complete 86-test regression suite.
 See [Round 1](../pdetector/results/ROUND1.md) for updated scientific limitations.
 
 
@@ -29,7 +29,11 @@ Close the terminal with Ctrl+C to stop the app. A restarted app marks unfinished
 jobs as interrupted; a campaign resumes from its saved experiment checkpoint.
 The server runs one background computation at a time.
 
-The project `.venv` includes CPU PyTorch. For a fresh environment:
+The downloaded ZIP does not include `.venv`. Install Python 3.12 or newer, then
+run the launcher; it creates the environment and installs CPU PyTorch and the
+other dependencies automatically. First installation needs internet access and
+may take a few minutes. To install or repair without starting the server, use
+`.\run_PDetector.ps1 setup`. Manual setup is also available:
 
 ```powershell
 py -3.12 -m venv .venv

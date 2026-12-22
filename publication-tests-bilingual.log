@@ -85,8 +85,12 @@ test_translations_preserve_interpolation_fields_and_scientific_units (pdetector.
 test_browser_assets_are_available_and_match_local_files (pdetector.test_localization.LocalizedHTTPTests.test_browser_assets_are_available_and_match_local_files) ... ok
 test_report_link_selects_matching_english_or_chinese_pdf (pdetector.test_localization.LocalizedHTTPTests.test_report_link_selects_matching_english_or_chinese_pdf) ... ok
 test_served_sidebar_has_exact_english_chinese_options (pdetector.test_localization.LocalizedHTTPTests.test_served_sidebar_has_exact_english_chinese_options) ... ok
+test_failed_install_is_actionable_and_setup_can_retry (pdetector.test_launcher.LauncherTests.test_failed_install_is_actionable_and_setup_can_retry) ... ok
+test_first_run_creates_environment_and_preserves_arguments (pdetector.test_launcher.LauncherTests.test_first_run_creates_environment_and_preserves_arguments) ... ok
+test_missing_python_prints_installation_instructions (pdetector.test_launcher.LauncherTests.test_missing_python_prints_installation_instructions) ... ok
+test_setup_only_does_not_start_the_application (pdetector.test_launcher.LauncherTests.test_setup_only_does_not_start_the_application) ... ok
 
 ----------------------------------------------------------------------
-Ran 82 tests in 11.059s
+Ran 86 tests in 75.330s
 
 OK

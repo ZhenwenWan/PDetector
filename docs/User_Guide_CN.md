@@ -5,13 +5,17 @@
 在侧栏“语言”中选择 English 或中文。标题、说明、参数表格、图表坐标轴与图例、状态及无障碍标签统一切换。
 浏览器会保存语言偏好，切换时保留已编辑的输入与图表选项。实现说明链接会打开相应语言的 PDF。
 JSON/CSV 键名、科学单位、文件名及用户输入的名称保持原值。
-运行 `python -m pdetector test` 可执行全部 82 项回归测试。
+运行 `python -m pdetector test` 可执行全部 86 项回归测试。
 更新后的科学局限与复现命令见 [Round 1 报告](../pdetector/results/ROUND1.md)。
 
 
 PDetector 是面向一维五层全 InP 光电探测器的本地浏览器应用，包含仿真器、PINN 代理、校准器、逆向设计器四个工作区。公开项目页介绍方案，实际数值计算在本机 Python 服务中运行。
 
 ## 1. 安装与启动
+
+ZIP 不包含 `.venv`。请先安装 Python 3.12 或更新版本，再运行 `.\run_PDetector.ps1`。
+启动器会自动创建虚拟环境并安装依赖，包括 CPU PyTorch；首次安装需要网络，可能耗时几分钟。
+如只需安装或修复依赖而暂不启动服务，可运行 `.\run_PDetector.ps1 setup`。下面也提供手动安装步骤。
 
 ```powershell
 git clone https://github.com/ZhenwenWan/PDetector.git
