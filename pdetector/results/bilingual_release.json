@@ -1,0 +1,21 @@
+{
+  "published_utc": "2026-12-22T14:16:58.604072+00:00",
+  "repository": "https://github.com/ZhenwenWan/PDetector",
+  "branch": "codex/round1-bilingual-testing",
+  "download_zip": "https://github.com/ZhenwenWan/PDetector/archive/refs/heads/codex/round1-bilingual-testing.zip",
+  "languages": [
+    "en",
+    "zh-CN"
+  ],
+  "regression_tests_passed": 80,
+  "github_actions": "https://github.com/ZhenwenWan/PDetector/actions/runs/51079245652",
+  "ci_conclusion": "success",
+  "protected_solver_sha256": {
+    "fvm_carriers_1d/solver.py": "d93e5f33fb2fc2029eb5504d33f94d23d8936e3706abf355ece3dd40fafc21c9",
+    "apd1dsolver/solver.py": "c1fef10cf8e51d0d72433c9fc5cbfe0b19c5837edba6383135e5e78c36102d7e",
+    "reference/model.py": "4748c7e15a4f5b028db3bec7b71dbcf9e1cc53616d2b0c21510d8ff1e61a9c14"
+  },
+  "draft_pr_created": false,
+  "source_commit": "8307e5fa1192274623cef9e78a1f27b43227e317",
+  "ci_commit": "8307e5fa1192274623cef9e78a1f27b43227e317"
+}
