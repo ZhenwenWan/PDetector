@@ -70,7 +70,7 @@ which can take a few minutes. Run the command from the extracted project folder.
 ```powershell
 git clone https://github.com/ZhenwenWan/PDetector.git
 cd PDetector
-py -3.12 -m venv .venv
+python3.12 -m venv .venv
 # Fallback: .\run_PDetector.ps1
 # First run automatically creates .venv and installs dependencies.
 ```

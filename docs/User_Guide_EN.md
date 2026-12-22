@@ -51,7 +51,7 @@ may take a few minutes. To install or repair without starting the server, use
 `.\run_PDetector.ps1 setup`. Manual setup is also available:
 
 ```powershell
-py -3.12 -m venv .venv
+python3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt
 ```
 

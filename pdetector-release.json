@@ -13,8 +13,8 @@
       "text_sha256": "f550b8bf620b8e1375e35afe9cad29015515e00edd5071b3c59b3ddce008cc4a"
     },
     "README.md": {
-      "sha256": "ba3f35e59d9629f0dbd54d4f324668b25d6f2dc57e3d215cbfab5312d63baea4",
-      "text_sha256": "ba3f35e59d9629f0dbd54d4f324668b25d6f2dc57e3d215cbfab5312d63baea4"
+      "sha256": "c0d73fee71962d0d66b0466846d28a15d91b3d21042f8ee48decd9275fffb665",
+      "text_sha256": "c0d73fee71962d0d66b0466846d28a15d91b3d21042f8ee48decd9275fffb665"
     },
     "apd1dsolver/README.md": {
       "sha256": "f4e397265f5484193beeda0fd21163f16f4a3638772059bc5d1e8e810b6a3b2f",
@@ -57,12 +57,12 @@
       "text_sha256": "c8c867ec48ac89c0c15ba327014f78042c0788d1cd723670588431507f76011f"
     },
     "docs/User_Guide_CN.md": {
-      "sha256": "21454f0d16cd46a77598d69434c1a1fc6d4333fb371107f396cef5c052759236",
-      "text_sha256": "21454f0d16cd46a77598d69434c1a1fc6d4333fb371107f396cef5c052759236"
+      "sha256": "a572f1729cd39e246f5084be795c9b9e86fb5d7fc521e1046e7a602643231f8e",
+      "text_sha256": "a572f1729cd39e246f5084be795c9b9e86fb5d7fc521e1046e7a602643231f8e"
     },
     "docs/User_Guide_EN.md": {
-      "sha256": "b123d1cd01490fb687a787a18e1f856e2a873baddd2f94e12a8d440b9331bf41",
-      "text_sha256": "b123d1cd01490fb687a787a18e1f856e2a873baddd2f94e12a8d440b9331bf41"
+      "sha256": "207d9b1dfccdebcd467fbdf5ae659905c03b87cadfb390d2e21678fb1ec2dd3f",
+      "text_sha256": "207d9b1dfccdebcd467fbdf5ae659905c03b87cadfb390d2e21678fb1ec2dd3f"
     },
     "docs/assets/overview.svg": {
       "sha256": "aea0d49dc6f7d49019ad3a364e6f7699b289bdac5998ea402ad0ad318642e685",
@@ -134,8 +134,8 @@
       "sha256": "ff257fd81fd97205f1d056c380eeb8e332132e134ec62708f72521d42c8c823f"
     },
     "pdetector/README.md": {
-      "sha256": "f33536cc2dc57463d35001b6ab6b1aca1049dceff4fdcd0eb452d743e27b135d",
-      "text_sha256": "f33536cc2dc57463d35001b6ab6b1aca1049dceff4fdcd0eb452d743e27b135d"
+      "sha256": "628f1375fe53b726033351d99e977eaced53f86ac4ded65db7e26fce3104d5b0",
+      "text_sha256": "628f1375fe53b726033351d99e977eaced53f86ac4ded65db7e26fce3104d5b0"
     },
     "pdetector/__init__.py": {
       "sha256": "768f11c55cf51a07698c2270ccd461352e5b8a121029ead9c5d234eae43c087d",

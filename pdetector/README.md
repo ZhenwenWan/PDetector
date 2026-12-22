@@ -40,8 +40,8 @@ PyTorch is included in the requirements; the first install may take a few minute
 Manual setup is also supported:
 
 ```powershell
-py -3.12 -m venv .venv
-# If the Windows py launcher or Python 3.12 selector is unavailable:
+python3.12 -m venv .venv
+# If Python 3.12+ is installed as python instead of python3.12:
 # python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt
 ```

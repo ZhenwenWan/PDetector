@@ -25,7 +25,7 @@ ZIP 不包含 `.venv`。请先安装 Python 3.12 或更新版本，再运行 `.\
 ```powershell
 git clone https://github.com/ZhenwenWan/PDetector.git
 cd PDetector
-py -3.12 -m venv .venv
+python3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt
 .\run_PDetector.ps1
 ```
