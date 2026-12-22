@@ -25,4 +25,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Test first-run Windows launcher without downloading dependencies
-        run: python -m unittest pdetector.test_launcher -v
+        run: python -m unittest pdetector.test_launcher pdetector.test_update -v

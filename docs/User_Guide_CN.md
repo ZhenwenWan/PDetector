@@ -5,7 +5,7 @@
 在侧栏“语言”中选择 English 或中文。标题、说明、参数表格、图表坐标轴与图例、状态及无障碍标签统一切换。
 浏览器会保存语言偏好，切换时保留已编辑的输入与图表选项。实现说明链接会打开相应语言的 PDF。
 JSON/CSV 键名、科学单位、文件名及用户输入的名称保持原值。
-运行 `python -m pdetector test` 可执行全部 86 项回归测试。
+运行 `python -m pdetector test` 可执行全部 109 项回归测试。
 更新后的科学局限与复现命令见 [Round 1 报告](../pdetector/results/ROUND1.md)。
 
 
@@ -16,6 +16,10 @@ PDetector 是面向一维五层全 InP 光电探测器的本地浏览器应用�
 ZIP 不包含 `.venv`。请先安装 Python 3.12 或更新版本，再运行 `.\run_PDetector.ps1`。
 启动器会自动创建虚拟环境并安装依赖，包括 CPU PyTorch；首次安装需要网络，可能耗时几分钟。
 如只需安装或修复依赖而暂不启动服务，可运行 `.\run_PDetector.ps1 setup`。下面也提供手动安装步骤。
+
+安装新版启动器后，每次默认运行 `.\run_PDetector.ps1` 都会先检查官方 GitHub 仓库的 main 分支，安装新代码后再启动应用，ZIP 安装也支持。更新前请先按 Ctrl+C 停止旧服务，更新后在浏览器按 Ctrl+F5 刷新。`pdetector/workspace/` 中保存的工作和 `.venv` 虚拟环境会保留；断网时启动已安装的版本；如发现本地源码修改，则跳过更新以保留修改。ZIP 更新会将被替换文件备份到 `.pdetector-update/backups/`。Git 安装须位于干净的 main 分支，且没有本地提交。
+
+运行 `.\run_PDetector.ps1 --offline` 可跳过 GitHub 更新检查；运行 `.\run_PDetector.ps1 update` 可仅更新代码与依赖而不启动应用。`test`、`train`、`ablate` 等数值命令不会自动更新，以便复现实验。旧版启动器须先升级一次才能使用此功能。
 
 ```powershell
 git clone https://github.com/ZhenwenWan/PDetector.git

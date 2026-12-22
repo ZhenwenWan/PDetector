@@ -25,6 +25,12 @@ class LauncherTests(unittest.TestCase):
         for package in ('pip','pdetector'):
             (self.root/package).mkdir();(self.root/package/'__init__.py').write_text('')
         (self.root/'pdetector/requirements.txt').write_text('# No real package installs in tests\n')
+        (self.root/'pdetector_update.py').write_text(
+            "import json,sys\nfrom pathlib import Path\n"
+            "p=Path('update-calls.jsonl')\n"
+            "first=not p.exists()\n"
+            "with p.open('a') as f:f.write(json.dumps(sys.argv[1:])+'\\n')\n"
+            "sys.exit(20 if first and Path('fixture-new-release').exists() else 0)\n")
         (self.root/'pip/__main__.py').write_text(
             "import json,os,sys\nfrom pathlib import Path\n"
             "with Path('pip-calls.jsonl').open('a') as f:f.write(json.dumps(sys.argv[1:])+'\\n')\n"
@@ -79,6 +85,56 @@ class LauncherTests(unittest.TestCase):
         self.assertIn('Python 3.12 or newer was not found',result.stdout)
         self.assertIn('python.org/downloads/windows/',result.stdout)
         self.assertFalse((self.root/'.venv').exists())
+
+    def test_default_checks_updates_and_offline_skips_the_check(self):
+        result=self.run_launcher()
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        self.assertEqual(json.loads((self.root/'app-call.json').read_text())['args'],['serve'])
+        calls=(self.root/'update-calls.jsonl').read_text().splitlines()
+        self.assertEqual(len(calls),1)
+        self.assertNotIn('--strict',json.loads(calls[0]))
+        result=self.run_launcher(['--offline','serve','--port','8779'])
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        self.assertEqual(len((self.root/'update-calls.jsonl').read_text().splitlines()),1)
+        self.assertEqual(json.loads((self.root/'app-call.json').read_text())['args'],['serve','--port','8779'])
+
+    def test_updated_launcher_restarts_once_and_keeps_arguments(self):
+        (self.root/'fixture-new-release').touch()
+        result=self.run_launcher(['serve','--port','8779','--no-browser'])
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        self.assertEqual(len((self.root/'update-calls.jsonl').read_text().splitlines()),1)
+        self.assertEqual(json.loads((self.root/'app-call.json').read_text())['args'],['serve','--port','8779','--no-browser'])
+        self.assertEqual(len((self.root/'pip-calls.jsonl').read_text().splitlines()),1)
+
+    def test_update_only_is_strict_and_does_not_start_the_app(self):
+        result=self.run_launcher(['update'])
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        self.assertIn('--strict',json.loads((self.root/'update-calls.jsonl').read_text()))
+        self.assertFalse((self.root/'app-call.json').exists())
+
+    def test_changed_requirements_are_installed_before_launch(self):
+        result=self.run_launcher(['--help'])
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        (self.root/'pdetector/requirements.txt').write_text('# Changed dependency requirements\n')
+        result=self.run_launcher(['--help'])
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        self.assertEqual(len((self.root/'pip-calls.jsonl').read_text().splitlines()),2)
+
+    def test_running_installation_cannot_be_updated_or_started_twice(self):
+        command="$f=[IO.File]::Open($args[0], 'OpenOrCreate', 'ReadWrite', 'None'); Write-Output 'locked'; [Console]::ReadLine() | Out-Null; $f.Dispose()"
+        # A separate PowerShell holds the same exclusive file handle as the server launcher.
+        script=self.root/'hold-lock.ps1'
+        script.write_text(command)
+        holder=subprocess.Popen([POWERSHELL,'-NoProfile','-File',str(script),str(self.root/'.pdetector-launch.lock')],
+                                stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+        try:
+            self.assertEqual(holder.stdout.readline().strip(),'locked')
+            result=self.run_launcher(['update'])
+            self.assertNotEqual(result.returncode,0)
+            self.assertIn('already running',result.stdout)
+            self.assertFalse((self.root/'update-calls.jsonl').exists())
+        finally:
+            holder.communicate('\n',timeout=10)
 
 
 if __name__=='__main__':unittest.main()

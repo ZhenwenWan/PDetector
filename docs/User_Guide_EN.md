@@ -7,7 +7,7 @@ parameter tables, chart axes and legends, statuses and accessible names update
 together. The browser remembers the choice, and changing language preserves edits
 and plot settings. The implementation PDF link follows the selected language.
 JSON/CSV keys, units, filenames and user-entered names keep their original values.
-Run `python -m pdetector test` for the complete 86-test regression suite.
+Run `python -m pdetector test` for the complete 109-test regression suite.
 See [Round 1](../pdetector/results/ROUND1.md) for updated scientific limitations.
 
 
@@ -28,6 +28,17 @@ datasets, models and campaign references persist in `pdetector/workspace/`.
 Close the terminal with Ctrl+C to stop the app. A restarted app marks unfinished
 jobs as interrupted; a campaign resumes from its saved experiment checkpoint.
 The server runs one background computation at a time.
+
+Each default launch checks the official GitHub `main` branch and installs newer
+code before starting, including for ZIP installations. Stop the app with Ctrl+C
+before restarting; refresh the browser with Ctrl+F5 after updates. Saved workspace
+data and the virtual environment are retained. Offline launches use the installed
+version; local source changes cause the update to be skipped. ZIP updates save
+replaced files in `.pdetector-update/backups/`. Git clones must be on a clean
+`main` branch with no local commits. Use `.\run_PDetector.ps1 --offline` to skip
+the check, or `.\run_PDetector.ps1 update` to update without launching. Numerical
+CLI commands such as `test`, `train` and `ablate` do not automatically update.
+Older launchers require a one-time upgrade to enable this feature.
 
 The downloaded ZIP does not include `.venv`. Install Python 3.12 or newer, then
 run the launcher; it creates the environment and installs CPU PyTorch and the

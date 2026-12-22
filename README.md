@@ -29,15 +29,30 @@ git clone https://github.com/ZhenwenWan/PDetector.git
 cd PDetector
 .\run_PDetector.ps1
 # First run automatically creates .venv and installs dependencies.
-# Full numerical, workflow and language regression suite (86 tests):
+# Full numerical, workflow, language and updater regression suite:
 .\run_PDetector.ps1 test
 ```
 
 [Download the current app as ZIP](https://github.com/ZhenwenWan/PDetector/archive/refs/heads/main.zip).
 
-For an existing checkout, stop the running server, switch to `main`, run
-`git pull --ff-only origin main`, restart PDetector, and refresh the browser
-with Ctrl+F5. The sidebar displays both **English** and **中文** buttons.
+Once this launcher is installed, **`.\run_PDetector.ps1` checks GitHub `main`,
+installs newer code, then starts the app**, for both ZIP downloads and Git clones.
+Stop the server with Ctrl+C before launching again; refresh the browser with
+Ctrl+F5 after an update. Saved work in `pdetector/workspace/` and `.venv` is retained.
+If GitHub is unavailable, the installed app starts. Local source edits block updates.
+ZIP updates retain backups in `.pdetector-update/backups/`; Git updates require
+a clean `main` branch and only fast-forward. Other numerical CLI commands do not
+automatically update, so benchmarks remain reproducible.
+
+```powershell
+.\run_PDetector.ps1           # Check for updates, install them, then launch
+.\run_PDetector.ps1 --offline # Launch installed version without checking GitHub
+.\run_PDetector.ps1 update    # Update code/dependencies without launching
+```
+
+Older launchers need a one-time upgrade: Git users can run
+`git pull --ff-only origin main`; ZIP users can download this release once.
+See [update behavior and maintainer instructions](docs/Updating.md).
 
 ## Run locally
 
@@ -79,7 +94,7 @@ On Linux/macOS, create and activate a Python 3.12 virtual environment, install t
 - Fresh 8-device benchmark: **289.9x** aggregate speedup including model loading, excluding data generation, training and exports.
 - Model-based calibration recovers hidden ionization scale 1.045 as 1.03429 with the n-layer thickness known; physics recheck differs from the synthetic measurement by 1.044% RMS.
 - Three independent inverse-design simulator experiments; best verified target match **0.101% RMS**; retained candidates 266 initially, then 220, 211 and 209. One model update accepted and two rejected.
-- **86 regression tests pass** (48 original + Round 1 and bilingual checks). See [acceptance audit](pdetector/results/ACCEPTANCE.md), [machine-readable evidence](pdetector/results/validation/acceptance.json), and [training/model bundle](pdetector/results/pinn/).
+- **109 regression tests** cover the 48 original checks, Round 1, bilingual UI, first-run setup and automatic updates. See [acceptance audit](pdetector/results/ACCEPTANCE.md), [machine-readable evidence](pdetector/results/validation/acceptance.json), and [training/model bundle](pdetector/results/pinn/).
 
 The delivered PINN varies n-layer thickness 1.1–1.3 um and ionization scale 0.9–1.1, at 0,20,40,60,70,75,80,85 V. Other inputs remain fixed. Predictions outside that scope fall back to physics. Calibration and inverse design require a compatible accepted model.
 
@@ -101,6 +116,8 @@ This is a numerical prototype, with simulator-generated experiments rather than 
 
 PDetector 是面向光电探测器的闭环建模、设计与优化浏览器框架，包含仿真器、物理信息神经网络代理、校准器和逆向设计器。当前仅针对一维五层全 InP 原型。代理模型预测候选设计，原生仿真器独立产生实验 I-V 曲线；新增证据用于更新代理，只有通过留出验证的版本才能启用。详见[中文项目页](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html)和[中文用户指南](docs/User_Guide_CN.md)。
 
-侧栏“语言”可切换 English / 中文，并保留编辑中的输入和图表选项。main 分支提供 86 项回归测试和 Round 1 的完整数值证据。新的 24 个试验模型均未通过既定验证门限，因此未替换已接受模型。
+侧栏“语言”可切换 English / 中文，并保留编辑中的输入和图表选项。main 分支提供 109 项回归测试和 Round 1 的完整数值证据。新的 24 个试验模型均未通过既定验证门限，因此未替换已接受模型。
+
+安装新版启动器后，运行 `.\run_PDetector.ps1` 会先检查 GitHub 的 main 分支，安装更新后启动应用；ZIP 和 Git 安装均支持。保存的工作和虚拟环境会保留，本地源码修改会阻止自动更新。断网时启动已安装的版本；可用 `--offline` 跳过更新检查，用 `update` 仅更新而不启动。请先按 Ctrl+C 停止旧服务，再重新运行命令。
 
 Windows 首次运行 `.\run_PDetector.ps1` 时会自动创建 `.venv` 并安装依赖（包括 CPU PyTorch），请等待安装完成。ZIP 不含虚拟环境。可用 `.\run_PDetector.ps1 setup` 单独安装或修复依赖。

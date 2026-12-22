@@ -25,6 +25,14 @@ Close the terminal with Ctrl+C to stop the app. A restarted app marks unfinished
 jobs as interrupted; a campaign resumes from its saved experiment checkpoint.
 The server runs one background computation at a time.
 
+The Windows launcher checks GitHub `main` before each default launch and updates
+ZIP installations or clean Git checkouts automatically. Saved workspace data and
+`.venv` are retained; ZIP replacements have backups in `.pdetector-update/backups/`.
+Local edits block updates, and offline launches use the installed version. Stop
+the server with Ctrl+C before restarting. Use `--offline` to skip the update
+check or `update` to update without starting the app. Numerical CLI commands do
+not automatically update. See [updating](../docs/Updating.md).
+
 The ZIP contains no `.venv`. With Python 3.12+ installed, `.\run_PDetector.ps1`
 automatically creates the local environment and installs dependencies on first
 launch. Use `.\run_PDetector.ps1 setup` for installation or repair only. CPU
