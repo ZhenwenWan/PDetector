@@ -1,5 +1,6 @@
 """PDetector local browser app with durable jobs, cases, models and campaigns."""
 import base64
+import hashlib
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime,timezone
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
@@ -11,6 +12,12 @@ import uuid
 from simulator.export import write_json
 from .config import DEFAULT,DOMAIN,RANGES,LAYERS,validate
 from .store import ROOT,WORK,Store
+
+
+def ui_revision():
+    digest=hashlib.sha256()
+    for name in ('web.html','i18n.js','app.js'):digest.update((ROOT/name).read_bytes())
+    return digest.hexdigest()[:12]
 
 
 def make_server(port=8766,store=None):
@@ -132,12 +139,25 @@ def make_server(port=8766,store=None):
         def reply(self,value,status=200):
             data=json.dumps(value,allow_nan=False).encode();self.send_response(status)
             self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Content-Length',str(len(data)))
-            self.end_headers();self.wfile.write(data)
+            self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(data)
 
         def file(self,file):
             if not file.is_file():return self.reply({'error':'File not found'},404)
-            data=file.read_bytes();self.send_response(200)
-            self.send_header('Content-Type',mimetypes.guess_type(file.name)[0] or 'application/octet-stream')
+            data=file.read_bytes()
+            frontend=file.parent==ROOT and file.name in ('web.html','i18n.js','app.js')
+            if frontend and file.name=='web.html':
+                source=data.decode('utf-8')
+                for name in ('i18n.js','app.js'):
+                    version=hashlib.sha256((ROOT/name).read_bytes()).hexdigest()[:12]
+                    source=source.replace(f'src="/{name}"',f'src="/{name}?v={version}"')
+                data=source.encode('utf-8')
+            self.send_response(200)
+            content_type=mimetypes.guess_type(file.name)[0] or 'application/octet-stream'
+            self.send_header('Content-Type',content_type+('; charset=utf-8' if frontend else ''))
+            if frontend:
+                self.send_header('Cache-Control','no-store, max-age=0')
+                self.send_header('Pragma','no-cache')
+                self.send_header('Expires','0')
             self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
 
         def do_GET(self):
@@ -212,7 +232,7 @@ def make_server(port=8766,store=None):
 
 
 def serve(port=8766,open_browser=True):
-    server=make_server(port);url=f'http://127.0.0.1:{server.server_port}'
+    server=make_server(port);url=f'http://127.0.0.1:{server.server_port}/?ui={ui_revision()}'
     print('PDetector: '+url,flush=True)
     if open_browser:
         import webbrowser;webbrowser.open(url)

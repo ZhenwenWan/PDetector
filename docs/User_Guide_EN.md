@@ -7,7 +7,11 @@ parameter tables, chart axes and legends, statuses and accessible names update
 together. The browser remembers the choice, and changing language preserves edits
 and plot settings. The implementation PDF link follows the selected language.
 JSON/CSV keys, units, filenames and user-entered names keep their original values.
-Run `python -m pdetector test` for the complete 109-test regression suite.
+The language switch sits directly below the PDetector name, above navigation.
+Open the versioned localhost URL printed by the launcher after an update; an
+older open tab may still show its previous page until refreshed. Frontend files
+are served without caching, and the app disables automatic browser translation.
+Run `python -m pdetector test` for the complete 112-test regression suite.
 See [Round 1](../pdetector/results/ROUND1.md) for updated scientific limitations.
 
 

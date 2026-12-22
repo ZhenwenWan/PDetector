@@ -8,6 +8,7 @@ import subprocess
 import tempfile
 import threading
 import unittest
+from unittest.mock import patch
 from urllib.request import urlopen
 from urllib.error import HTTPError
 from .config import RANGES
@@ -85,6 +86,12 @@ console.log('locale runtime contracts passed');
         self.assertIn('<script src="/i18n.js"></script><script src="/app.js"></script>',source)
         self.assertNotIn('<script src="https://',source)
 
+    def test_language_switch_precedes_navigation_and_browser_translation_is_disabled(self):
+        source=(ROOT/'web.html').read_text(encoding='utf-8')
+        self.assertLess(source.index('id="language-select"'),source.index('data-view="simulator"'))
+        self.assertIn('<html lang="en" translate="no">',source)
+        self.assertIn('<meta name="google" content="notranslate">',source)
+
     @unittest.skipUnless(shutil.which('node'),'Node is optional for browser-runtime unit checks')
     def test_sidebar_buttons_select_one_global_language_and_persist_it(self):
         script=r"""
@@ -132,6 +139,29 @@ class LocalizedHTTPTests(unittest.TestCase):
             with urlopen(self.url+'/'+name,timeout=10) as response:
                 self.assertEqual(response.read(),(ROOT/name).read_bytes())
                 self.assertIn('javascript',response.headers['Content-Type'])
+
+    def test_frontend_and_live_api_cannot_reuse_stale_cached_responses(self):
+        for path in ('/','/app.js','/i18n.js','/api/schema'):
+            with self.subTest(path=path),urlopen(self.url+path,timeout=10) as response:
+                self.assertIn('no-store',response.headers['Cache-Control'])
+                self.assertIn('charset=utf-8',response.headers['Content-Type'])
+
+    def test_changed_scripts_change_page_asset_urls_and_launch_revision(self):
+        from .server import ui_revision
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            for name in ('web.html','i18n.js','app.js'):(root/name).write_bytes((ROOT/name).read_bytes())
+            with patch('pdetector.server.ROOT',root):
+                with urlopen(self.url+'/',timeout=10) as response:before=response.read().decode('utf-8')
+                version_before=ui_revision()
+                script_before=re.search(r'src="(/app.js\?v=[0-9a-f]+)"',before).group(1)
+                content=(root/'app.js').read_bytes()+b'\n// Changed release fixture.\n'
+                (root/'app.js').write_bytes(content)
+                with urlopen(self.url+'/',timeout=10) as response:after=response.read().decode('utf-8')
+                script_after=re.search(r'src="(/app.js\?v=[0-9a-f]+)"',after).group(1)
+                self.assertNotEqual(script_before,script_after)
+                self.assertNotEqual(version_before,ui_revision())
+                with urlopen(self.url+script_after,timeout=10) as response:self.assertEqual(response.read(),content)
 
     def test_served_sidebar_has_exact_english_chinese_options(self):
         with urlopen(self.url+'/',timeout=10) as response:source=response.read().decode('utf-8')
