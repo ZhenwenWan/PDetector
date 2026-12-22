@@ -1,6 +1,6 @@
 # PDetector
 
-## Language and current test build
+## Language and current version
 
 Select **Language → English / 中文** in the sidebar. Titles, captions,
 parameter tables, chart axes and legends, statuses and accessible names update

@@ -8,7 +8,7 @@ PDetector connects a **simulator**, **physics-informed neural surrogate**, **cal
 
 ![Closed-loop PDetector workflow](docs/assets/overview.svg)
 
-## Bilingual Round 1 test build
+## English / 中文 interface
 
 Use **Language** in the sidebar for **English / 中文**. Navigation, titles,
 captions, parameter tables, chart axes/legends and accessibility labels switch
@@ -16,7 +16,7 @@ together. The preference persists; edited inputs and plot selections are retaine
 The report link selects the matching language PDF. Scientific units and JSON/CSV
 keys remain stable.
 
-This branch includes the isolated 25/10/14 dataset, pure-data/physics ablations,
+The app includes the isolated 25/10/14 dataset, pure-data/physics ablations,
 robust CSV calibration and identifiability diagnostics from Round 1.
 **No new v2 model passed the unchanged validation gate.** Physics fine-tuning
 showed no consistent practical advantage. See the [Round 1 report and exact
@@ -25,7 +25,7 @@ and [measurement stress report](pdetector/results/calibration_stress/STRESS.md).
 The 25/8 model below is archived legacy evidence.
 
 ```powershell
-git clone --branch codex/round1-bilingual-testing https://github.com/ZhenwenWan/PDetector.git
+git clone https://github.com/ZhenwenWan/PDetector.git
 cd PDetector
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r pdetector/requirements.txt
@@ -34,7 +34,11 @@ python -m venv .venv
 .\run_PDetector.ps1 test
 ```
 
-[Download this test build as ZIP](https://github.com/ZhenwenWan/PDetector/archive/refs/heads/codex/round1-bilingual-testing.zip).
+[Download the current app as ZIP](https://github.com/ZhenwenWan/PDetector/archive/refs/heads/main.zip).
+
+For an existing checkout, stop the running server, switch to `main`, run
+`git pull --ff-only origin main`, restart PDetector, and refresh the browser
+with Ctrl+F5. The sidebar displays both **English** and **中文** buttons.
 
 ## Run locally
 
@@ -87,4 +91,4 @@ This is a numerical prototype, with simulator-generated experiments rather than 
 
 PDetector 是面向光电探测器的闭环建模、设计与优化浏览器框架，包含仿真器、物理信息神经网络代理、校准器和逆向设计器。当前仅针对一维五层全 InP 原型。代理模型预测候选设计，原生仿真器独立产生实验 I-V 曲线；新增证据用于更新代理，只有通过留出验证的版本才能启用。详见[中文项目页](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html)和[中文用户指南](docs/User_Guide_CN.md)。
 
-侧栏“语言”可切换 English / 中文，并保留编辑中的输入和图表选项。当前分支提供 82 项回归测试和 Round 1 的完整数值证据。新的 24 个试验模型均未通过既定验证门限，因此未替换已接受模型。
+侧栏“语言”可切换 English / 中文，并保留编辑中的输入和图表选项。main 分支提供 82 项回归测试和 Round 1 的完整数值证据。新的 24 个试验模型均未通过既定验证门限，因此未替换已接受模型。
