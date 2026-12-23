@@ -14,8 +14,8 @@ import numpy as np
 import torch
 from torch import nn
 from simulator.export import write_json
-from .config import validate,case_at
-from .physics import fingerprint,solve_curve,currents
+from .workspaces import validate,case_at
+from .workspaces import fingerprint,solve_curve,currents
 from .constraints import fields_to_normalized,normalized_to_unknowns,device_for,constraint_loss
 
 torch.set_num_threads(1)
@@ -84,7 +84,7 @@ class Model:
         c=validate(raw);base=deepcopy(self.meta['base_config']);candidate=deepcopy(c)
         if self.meta.get('format')!=1 or self.meta.get('kind')!='discrete_PINN':
             return 'Not a supported PDetector PINN bundle'
-        if self.meta['solver_fingerprint']!=fingerprint():return 'Physics fingerprint changed; regenerate and retrain'
+        if self.meta['solver_fingerprint']!=fingerprint(base):return 'Physics fingerprint changed; regenerate and retrain'
         if require_valid and not self.meta.get('validated'):return 'PINN has not passed held-out acceptance limits'
         grid=np.array(base['voltages_V'])
         if any(not np.any(np.isclose(v,grid,rtol=0,atol=1e-9)) for v in c['voltages_V']):
@@ -277,7 +277,7 @@ def fit_arrays(meta,arrays,output,settings=None,progress=print,warm=None):
     meta.update(validated=bool(worst_rms<=.02 and worst_max<=.05),heldout=per_device,val=per_device,
         worst_curve_rms_relative=worst_rms,maximum_relative=worst_max,train_devices=len(X),heldout_devices=len(predicted),
         physics_training=histories,training_seconds=time.perf_counter()-started,
-        source_fingerprint_matches=meta['solver_fingerprint']==fingerprint())
+        source_fingerprint_matches=meta['solver_fingerprint']==fingerprint(meta['base_config']))
     if not meta['source_fingerprint_matches']:raise RuntimeError('Physics sources changed during training')
     model=Model(meta,arrays);save(model,output)
     write_json(Path(output)/'training_history.json',histories)
@@ -301,7 +301,7 @@ def update(model,experiments,output,settings=None,progress=print,trial_id=None):
     meta=deepcopy(model.meta);nv=model.nv
     added=[]
     for curve in experiments:
-        if curve.get('engine')!='physics' or curve['solver_fingerprint']!=fingerprint():
+        if curve.get('engine')!='physics' or curve['solver_fingerprint']!=fingerprint(curve['config']):
             raise ValueError('Only current-physics simulator experiments may update this model')
         reason=model.guard(curve['config'])
         if reason:raise ValueError(reason)
@@ -335,7 +335,7 @@ def curve(raw,model_path,fallback=True):
         if not fallback:raise ValueError(reason)
         result=solve_curve(c);result['fallback_reason']=reason;return result
     mean,std=model.predict(c)
-    return {'framework':'PDetector','config':c,'layers':__import__('pdetector.config',fromlist=['reference']).reference(c,0).layers,
+    return {'framework':'PDetector','config':c,'layers':__import__('pdetector.workspaces',fromlist=['reference']).reference(c,0).layers,
         'engine':'PINN','solver_fingerprint':model.meta['solver_fingerprint'],
         'points':[{'voltage_V':v,'current_A':float(y),'ensemble_std_A':float(s),'status':'predicted'} for v,y,s in zip(c['voltages_V'],mean,std)],
         'profiles':[],'model_version':model.meta.get('version',1)}

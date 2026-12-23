@@ -2,6 +2,7 @@
 (function(root){
 'use strict';
 const messages={
+  "Applied bias (V)": "外加偏压 (V)",
   "{name} / v{version}": "{name} / v{version}",
   "PDetector | Photodetector design": "PDetector | 光电探测器设计",
   "Model-based design lab": "基于模型的设计工作室",
@@ -405,7 +406,32 @@ const messages={
   "Rechecking fitted options with physics: condition {index}": "正在使用物理仿真复核拟合参数：工作条件 {index}",
   "PINN member {index}/{total}: physics loss {before} -> {after}": "PINN 成员 {index}/{total}：物理损失 {before} → {after}",
   "Technical diagnostic: {message}": "技术诊断：{message}",
-  "Run or reopen a simulator experiment first": "请先运行仿真实验，或重新打开已有实验"
+  "Run or reopen a simulator experiment first": "请先运行仿真实验，或重新打开已有实验",
+  "Material workspace": "材料工作区",
+  "Five-layer photodetector": "五层光电探测器",
+  "One-layer wafer": "单层晶圆",
+  "Uniform wafer": "均匀晶圆",
+  "Uniform doping": "均匀掺杂",
+  "Uniform doping type": "均匀掺杂类型",
+  "n-type (donors)": "n 型（施主）",
+  "p-type (acceptors)": "p 型（受主）",
+  "Wafer thickness (µm)": "晶圆厚度 (µm)",
+  "Uniform doping (cm⁻³)": "均匀掺杂 (cm⁻³)",
+  "Mobility scale": "迁移率比例",
+  "Lifetime scale": "寿命比例",
+  "UNIFORM WAFER / 1D": "均匀晶圆 / 一维",
+  "1D uniform wafer": "一维均匀晶圆",
+  "Two ohmic contacts · uniform InP · applied bias": "双欧姆接触 · 均匀 InP · 外加偏压",
+  "Configure a uniform wafer and inspect I–V curves and depth profiles.": "配置均匀晶圆，查看 I–V 曲线与深度分布。",
+  "One homogeneous slab with uniform n-type or p-type doping. No internal junction. Doping and mobility can be correlated; independent metrology helps calibration.": "单个均质层，采用均匀 n 型或 p 型掺杂，无内部结。掺杂与迁移率可能相关，独立计量有助于标定。",
+  "Ideal uniform InP photoconductor. Simulator evidence supports screening and experiment planning; fabrication yield improvement is not yet measured.": "理想均匀 InP 光电导体。仿真证据用于筛选与实验规划，尚未测量制造良率提升。",
+  "The target and search bounds must match the uniform-wafer model. Verify proposed wafer options with physics before planning fabrication.": "目标与搜索边界须匹配均匀晶圆模型。规划制造前，先用物理仿真验证候选晶圆参数。",
+  "PDetector · Uniform-wafer fabrication planning · Ideal 1D InP material · Simulator evidence, not measured manufacturing yield.": "PDetector · 均匀晶圆制造规划 · 理想一维 InP 材料 · 仿真证据，非实测制造良率。",
+  "Applied biases (V)": "外加偏压 (V)",
+  "Ready to explore the uniform wafer.": "准备探索均匀晶圆。",
+  "Configuration belongs to another workspace": "配置属于另一个工作区",
+  "Uniform wafer thickness in micrometers": "均匀晶圆厚度，单位微米",
+  "Uniform wafer doping per cubic centimeter": "均匀晶圆掺杂，单位每立方厘米"
 };
 let locale='en';
 const supported=['en','zh-CN'];

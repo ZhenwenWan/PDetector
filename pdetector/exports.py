@@ -10,6 +10,8 @@ from simulator.export import export_curve as old_export,svg_figure,write_json
 def export_curve(curve,out):
     page=old_export(curve,out)
     text=page.read_text(encoding='utf-8').replace('APD simulation results','PDetector simulation results').replace('<title>APD results','<title>PDetector results')
+    if curve['config'].get('workspace')=='one_layer':
+        text=text.replace('Layered APD / steady local avalanche','Uniform InP photoconductor').replace('Reverse bias (V)','Applied bias (V)').replace('All-InP, steady linear mode.','Uniform InP slab with two ohmic contacts. Ideal 1D material; no fabrication-yield validation.')
     if curve['engine']=='PINN':text=text.replace('Failed points are unavailable.','Neural predictions are estimates. Run verification to compare with the simulator.')
     page.write_text(text,encoding='utf-8');return page
 

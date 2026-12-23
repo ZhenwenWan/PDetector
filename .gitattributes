@@ -21,3 +21,9 @@ pdetector/results/calibration_stress/**/*.json -diff
 pdetector/results/calibration_stress/**/*.csv -diff
 pdetector/results/ablation/**/*.json -diff
 pdetector/results/cli_data_baseline/**/*.json -diff
+
+# Freeze uniform-wafer physics and SHA-logged numerical evidence across platforms.
+pdetector/workspaces.py -text
+pdetector/one_layer.py -text
+pdetector/results/one_layer/** -text whitespace=cr-at-eol
+pdetector/results/one_layer/**/*.json -diff

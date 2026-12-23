@@ -1,0 +1,9 @@
+{
+  "adam_epochs": 800,
+  "lbfgs_steps": 200,
+  "physics_steps": 20,
+  "physics_weight": 0.001,
+  "ensemble": 3,
+  "width": 32,
+  "seed": 814
+}

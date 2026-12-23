@@ -8,9 +8,8 @@ All 24 new ablation trials failed the unchanged validation gate; none is promote
 Physics regularization showed no consistent practical advantage over pure-data controls.
 
 Local browser framework for model-based photodetector design and optimization.
-It has four workspaces: **Simulator**, **PINN surrogate**, **Calibrator**, and
-**Inverse designer**. All devices have five fixed layer roles in a 1D all-InP
-stack. APD1DSolver and the Reference avalanche/optical/thermal model supply the
+Each material workspace has four tools: **Simulator**, **PINN surrogate**, **Calibrator**, and
+**Inverse designer**. Use the sidebar to select a five-layer 1D all-InP stack or an ideal one-layer uniform InP wafer. The new wafer workflow and measured scope are documented in [the task and delivery record](../docs/One_Layer_Workspace.md). The following original examples describe the five-layer workspace unless specified. APD1DSolver and the Reference avalanche/optical/thermal model supply the
 native numerical physics; their source files are preserved.
 
 From the APD folder, launch:

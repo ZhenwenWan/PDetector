@@ -103,7 +103,7 @@ const buttons=['en','zh-CN'].map(locale=>({dataset:{locale},setAttribute(key,val
 const report={},storage={};
 const context={intl,document:{documentElement:{},querySelectorAll:()=>buttons},
  t:(...args)=>intl.t(...args),$:()=>report,localStorage:{setItem:(key,value)=>storage[key]=value},
- translateDOM(){},navigate(){},updateModelSummary(){},renderStatus(){},currentView:'simulator',catalog:{},lastRendered:null};
+ translateDOM(){},navigate(){},workspaceCopy(){},updateModelSummary(){},renderStatus(){},currentView:'simulator',catalog:{},lastRendered:null};
 vm.createContext(context);vm.runInContext(buttonSource,context);
 for(const language of ['zh-CN','en','zh-CN']){
  context.setLanguage(language);

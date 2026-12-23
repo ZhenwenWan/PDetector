@@ -1,0 +1,27 @@
+{
+  "test_accessed_once": true,
+  "status": "complete",
+  "utc": "2026-12-23T09:11:14.392466+00:00",
+  "dataset_sha256": "54c4bf0dbfab5181a47ec2a03a2c45b31be819593531293df9d2ae7632c92daf",
+  "frozen_models": [
+    {
+      "path": "C:/Users/aw4wz/OneDrive/Documents/ChatGPT/APD/pdetector/results/one_layer/model/model.zip",
+      "sha256": "a717fd538dda0bc01d7e45d38709a51141d87eeced11c87102094249d3e799f2"
+    },
+    {
+      "path": "C:/Users/aw4wz/OneDrive/Documents/ChatGPT/APD/pdetector/results/one_layer/campaign/model_v3/model.zip",
+      "sha256": "c80cdb11b91e25830640d7b9c8f2dbba062e29a451b628ca77a2c8736b8d7f3b"
+    }
+  ],
+  "test_curve_sha256": [
+    "5e5069e5d3d188138ee23bcb82cda418ac455a386d94c211dc5c42b5452b3a08",
+    "1eeb5f91fc6297500baa4c1a93631162df8fc0bfb0fa695c1dfbdb7fa92cf7b9",
+    "36d7020be03a81770237c42a89f200c6e5b4f67aac89ee5ee0738d40dba0dca3",
+    "68c7e071e60e3c3ea38d537cfe18b0eecba1a372d395fea48dd02d9fd5723471",
+    "5061b132e2194a4af5ac5d336102676e6d73cf4f99339b8f1ea7466cfb3c0824",
+    "9e69cb8e9bc51e6d308c2e6b1eb234b142e236489ec67b038577d1ed9869356d"
+  ],
+  "output": "C:\\Users\\aw4wz\\OneDrive\\Documents\\ChatGPT\\APD\\pdetector\\results\\one_layer\\final",
+  "policy": "Models frozen before opening test labels. No post-test selection.",
+  "report_sha256": "48935c4088b399861ff42af6f1fdd35eb1e255be3afb794f702e0367ff5e5564"
+}

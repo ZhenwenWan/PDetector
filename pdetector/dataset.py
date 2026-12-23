@@ -8,14 +8,14 @@ import time
 import numpy as np
 from scipy.stats import qmc
 from simulator.export import write_json
-from .config import DEFAULT,DOMAIN,validate,validate_domain,case_at
-from .physics import solve_curve,currents,fingerprint
+from .workspaces import DEFAULT,DOMAIN,validate,validate_domain,case_at
+from .workspaces import solve_curve,currents,fingerprint
 
 
 def generate(output, base=None, domain=None, grid_size=5, holdouts=8, progress=print,
              val_count=None, test_count=None, reuse_train=None):
     base=validate(DEFAULT if base is None else base)
-    domain=validate_domain(base,DOMAIN if domain is None else domain)
+    domain=validate_domain(base,(__import__('pdetector.workspaces',fromlist=['schema']).schema(base.get('workspace','five_layer'))['domain']) if domain is None else domain)
     if type(grid_size) is not int or not 3<=grid_size<=9 or type(holdouts) is not int or not 4<=holdouts<=40:
         raise ValueError('Grid size must be 3..9; holdouts 4..40')
     if grid_size**len(domain)>250:
@@ -27,7 +27,7 @@ def generate(output, base=None, domain=None, grid_size=5, holdouts=8, progress=p
         existing=json.loads((out/'dataset.json').read_text())
         if existing.get('format')==2 and existing.get('complete'):
             raise ValueError('Complete three-way dataset is frozen; create a new output directory')
-    frozen=fingerprint();started=time.perf_counter()
+    frozen=fingerprint(base);started=time.perf_counter()
     train=np.array(np.meshgrid(*([np.linspace(0,1,grid_size)]*len(domain)),indexing='ij')).reshape(len(domain),-1).T
     three_way=val_count is not None or test_count is not None
     val_count=10 if val_count is None else val_count
@@ -66,7 +66,7 @@ def generate(output, base=None, domain=None, grid_size=5, holdouts=8, progress=p
                                    'sha256':hashlib.sha256((out/file).read_bytes()).hexdigest()})
             progress(f'Dataset {split}: {index+1}/{len(values)}')
             write_json(out/'dataset.json',manifest)
-    if fingerprint()!=frozen:raise RuntimeError('Physics sources changed during generation')
+    if fingerprint(base)!=frozen:raise RuntimeError('Physics sources changed during generation')
     manifest['seconds']=time.perf_counter()-started
     manifest['complete']=not manifest['excluded']
     assert_disjoint(manifest)
@@ -90,7 +90,7 @@ def assert_disjoint(manifest):
 def manifest_at(path):
     path=Path(path);path=path/'dataset.json' if path.is_dir() else path
     m=json.loads(path.read_text(encoding='utf-8'))
-    if m['solver_fingerprint']!=fingerprint() or not m.get('complete'):
+    if m['solver_fingerprint']!=fingerprint(m['base_config']) or not m.get('complete'):
         raise ValueError('Dataset is stale or contains excluded/nonconverged configurations')
     assert_disjoint(m)
     return path,m

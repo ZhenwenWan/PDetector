@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.parse import urlparse,unquote,parse_qs
 import uuid
 from simulator.export import write_json
-from .config import DEFAULT,DOMAIN,RANGES,LAYERS,validate
+from .workspaces import DEFAULT,DOMAIN,RANGES,LAYERS,validate,workspace,schema,ONE_DEFAULT
 from .store import ROOT,WORK,Store
 
 
@@ -30,7 +30,7 @@ def make_server(port=8766,store=None):
         from .pinn import load
         model=load(path)
         value={'name':label,'path':str(Path(path).resolve()),'url':public_file(path),
-            'validated':model.meta['validated'],'version':model.meta['version'],
+            'workspace':workspace(model.meta['base_config']),'validated':model.meta['validated'],'version':model.meta['version'],
             'domain':model.meta['domain'],'rms_relative':model.meta['worst_curve_rms_relative'],
             'maximum_relative':model.meta['maximum_relative']}
         return store.add('models',value,key)
@@ -46,6 +46,27 @@ def make_server(port=8766,store=None):
             state=json.loads(demonstration.read_text())
             store.add('campaigns',{'name':'Delivered three-experiment demonstration','path':str(demonstration),
                 'status':state['status'],'iterations':len(state['history'])},'demonstration')
+        for group,file,label in [('models','model/model.zip','Uniform-wafer PINN'),('datasets','dataset/dataset.json','Uniform-wafer 25/6/6 split'),('campaigns','campaign/campaign.json','Uniform-wafer fabrication campaign')]:
+            path=ROOT/'results/one_layer'/file
+            archived_campaign=group=='campaigns' and Path(data[group].get('one_layer',{}).get('path','')).resolve()==path.resolve()
+            if path.exists() and ('one_layer' not in data[group] or archived_campaign):
+                if group=='models':register_model(path,label,'one_layer')
+                else:
+                    if group=='campaigns':
+                        # Keep released, SHA-logged campaign evidence immutable.
+                        # Interactive continuation operates on a durable user copy.
+                        import shutil
+                        from .inverse import portable
+                        destination=store.root/'campaigns'/'one_layer'
+                        if not destination.exists():
+                            shutil.copytree(path.parent,destination)
+                            state=json.loads((destination/'campaign.json').read_text())
+                            state['model_path']=portable(destination/Path(state['model_path']).parent.name/'model.zip')
+                            write_json(destination/'campaign.json',state)
+                        path=destination/'campaign.json'
+                    store.add(group,{'name':label,'path':str(path),'workspace':'one_layer'},'one_layer')
+        if 'uniform' not in data['cases']:
+            store.add('cases',{'name':'Uniform InP wafer','config':ONE_DEFAULT,'workspace':'one_layer'},'uniform')
         if 'reference' not in data['cases']:
             store.add('cases',{'name':'Five-layer reference device','config':DEFAULT},'reference')
 
@@ -65,7 +86,7 @@ def make_server(port=8766,store=None):
         try:
             action=payload['action']
             if action=='solve':
-                from .physics import solve_curve
+                from .workspaces import solve_curve
                 from .exports import export_curve
                 result=solve_curve(payload['config'],progress);export_curve(result,out)
                 result_job(jobid,result,out/'result.json')
@@ -79,13 +100,13 @@ def make_server(port=8766,store=None):
                 from .dataset import generate
                 result=generate(out,payload['config'],payload['domain'],payload.get('grid_size',5),payload.get('holdouts',8),progress,
                                 val_count=payload.get('val_count',10),test_count=payload.get('test_count',14))
-                key=store.add('datasets',{'name':payload.get('name','Five-layer physics dataset'),'path':str(out/'dataset.json')})
+                key=store.add('datasets',{'name':payload.get('name','Uniform-wafer physics dataset' if payload.get('workspace')=='one_layer' else 'Five-layer physics dataset'),'path':str(out/'dataset.json'),'workspace':payload.get('workspace','five_layer')})
                 result['dataset_id']=key;result_job(jobid,result,out/'result.json')
             elif action=='train':
                 from .pinn import train
                 dataset=store.get('datasets',payload['dataset_id'])['path']
                 model=train(dataset,out,payload.get('settings'),progress)
-                key=register_model(out/'model.zip',payload.get('name','Five-layer PINN'))
+                key=register_model(out/'model.zip',payload.get('name','Uniform-wafer PINN' if payload.get('workspace')=='one_layer' else 'Five-layer PINN'))
                 result=dict(model.meta,model_id=key,voltage_V=model.meta['base_config']['voltages_V'],
                     reference_current_A=model.arrays['heldout_current'].tolist(),
                     predicted_current_A=model.predict_units(model.arrays['heldout_x'])[0].tolist())
@@ -104,7 +125,7 @@ def make_server(port=8766,store=None):
                 from .inverse import create
                 from .exports import report
                 result=create(payload['spec'],store.get('models',payload['model_id'])['path'],out,payload.get('pool_size',768))
-                key=store.add('campaigns',{'name':payload.get('name','Target matching campaign'),'path':str(out/'campaign.json')})
+                key=store.add('campaigns',{'name':payload.get('name','Target matching campaign'),'path':str(out/'campaign.json'),'workspace':payload.get('workspace','five_layer')})
                 result['campaign_id']=key;write_json(out/'campaign.json',result)
                 report('campaign',result,out);result_job(jobid,result,out/'campaign.json')
             elif action in ('campaign_step','campaign_ingest'):
@@ -165,8 +186,10 @@ def make_server(port=8766,store=None):
                 path=unquote(urlparse(self.path).path)
                 if path=='/':return self.file(ROOT/'web.html')
                 if path in ('/i18n.js','/app.js'):return self.file(ROOT/path[1:])
-                if path=='/api/schema':return self.reply({'framework':'PDetector','config':DEFAULT,'domain':DOMAIN,'ranges':RANGES,'layers':LAYERS})
-                if path=='/api/catalog':bootstrap();return self.reply(store.catalog())
+                if path=='/api/schema':return self.reply(schema(parse_qs(urlparse(self.path).query).get('workspace',['five_layer'])[0]))
+                if path=='/api/catalog':
+                    bootstrap();catalog=store.catalog();name=parse_qs(urlparse(self.path).query).get('workspace',['five_layer'])[0];schema(name)
+                    return self.reply({group:{key:row for key,row in rows.items() if row.get('workspace','five_layer')==name} for group,rows in catalog.items()})
                 if path.startswith('/api/jobs/'):
                     job=store.get('jobs',path.rsplit('/',1)[-1])
                     if job['status']=='complete':job['result']=json.loads(Path(job['result_path']).read_text())
@@ -180,10 +203,13 @@ def make_server(port=8766,store=None):
                 if path.startswith('/api/campaigns/'):
                     row=store.get('campaigns',path.rsplit('/',1)[-1]);return self.reply(json.loads(Path(row['path']).read_text()))
                 if path=='/api/example':
-                    file=ROOT/'results/validation/measurement.json'
+                    name=parse_qs(urlparse(self.path).query).get('workspace',['five_layer'])[0];schema(name)
+                    file=ROOT/('results/one_layer/measurement.json' if name=='one_layer' else 'results/validation/measurement.json')
                     return self.file(file)
                 if path=='/api/target':
-                    return self.reply(json.loads((ROOT/'examples/target.json').read_text())['target'])
+                    name=parse_qs(urlparse(self.path).query).get('workspace',['five_layer'])[0];schema(name)
+                    file=ROOT/('results/one_layer/target.json' if name=='one_layer' else 'examples/target.json')
+                    return self.reply(json.loads(file.read_text())['target'])
                 if path=='/report':
                     language=parse_qs(urlparse(self.path).query).get('lang',['en'])[0]
                     if language not in ('en','zh-CN'):raise ValueError('Unsupported report language')
@@ -206,20 +232,33 @@ def make_server(port=8766,store=None):
                 if not 0<size<=40_000_000:raise ValueError('Payload limit is 40 MB')
                 data=json.loads(self.rfile.read(size))
                 if self.path=='/api/cases':
-                    c=validate(data['config']);key=store.add('cases',{'name':str(data.get('name','Five-layer case'))[:120],'config':c})
+                    c=validate(data['config']);key=store.add('cases',{'name':str(data.get('name','Five-layer case'))[:120],'config':c,'workspace':workspace(c)})
                     return self.reply({'id':key},201)
                 if self.path=='/api/model/import':
                     content=base64.b64decode(data['data'],validate=True)
                     if len(content)>25_000_000:raise ValueError('Model archive exceeds 25 MB')
                     key=uuid.uuid4().hex;out=store.root/'models'/key;out.mkdir(parents=True)
                     (out/'model.zip').write_bytes(content)
+                    from .pinn import load
+                    imported=load(out/'model.zip')
+                    if workspace(imported.meta['base_config'])!=data.get('workspace','five_layer'):raise ValueError('Model belongs to another workspace')
                     register_model(out/'model.zip',str(data.get('name','Imported PINN'))[:120],key)
                     return self.reply({'id':key},201)
                 if self.path=='/api/jobs':
                     allowed={'solve','predict','dataset','train','verify','calibrate','campaign_create','campaign_step','campaign_ingest'}
                     if data.get('action') not in allowed:raise ValueError('Unknown workflow action')
-                    if data['action'] in ('solve','predict','dataset','verify'):validate(data['config'])
-                    key=store.add('jobs',{'action':data['action'],'status':'queued','created_utc':datetime.now(timezone.utc).isoformat(),'log':[]})
+                    name=data.get('workspace','five_layer');schema(name)
+                    configurations=[data[k] for k in ('config',) if k in data]
+                    if 'measurement' in data:
+                        configurations.extend(item['config'] for item in data['measurement'].get('measurements',[data['measurement']]))
+                    if 'spec' in data and 'config' in data['spec']:configurations.append(data['spec']['config'])
+                    for c in configurations:
+                        validate(c)
+                        if workspace(c)!=name:raise ValueError('Configuration belongs to another workspace')
+                    for field,group in [('model_id','models'),('dataset_id','datasets'),('campaign_id','campaigns'),('experiment_job_id','jobs')]:
+                        if field in data and store.get(group,data[field]).get('workspace','five_layer')!=name:
+                            raise ValueError('Selected artifact belongs to another workspace')
+                    key=store.add('jobs',{'action':data['action'],'workspace':name,'status':'queued','created_utc':datetime.now(timezone.utc).isoformat(),'log':[]})
                     executor.submit(run,key,data);return self.reply({'id':key},202)
                 return self.reply({'error':'Not found'},404)
             except (ValueError,KeyError,TypeError,OSError,RuntimeError) as e:self.reply({'error':str(e)},400)

@@ -103,3 +103,11 @@ validate 核查交付证据，复用已保存的八器件计时记录。数值�
 
 
 [English implementation report](https://zhenwenwan.github.io/Pages/Projects/PDetector/assets/PDetector_Implementation_Report.pdf) · [中文详细实现报告](https://zhenwenwan.github.io/Pages/Projects/PDetector/assets/PDetector_Implementation_Report_CN.pdf)
+
+## 单层晶圆工作流程
+
+在侧栏选择 **材料工作区 → 单层晶圆**。仿真器、代理模型、参数标定和逆向设计器均切换到具有双欧姆接触的均匀 InP 层。在仿真器中设置厚度、均匀掺杂浓度与 n/p 类型；迁移率和寿命比例位于工作条件中。随附模型固定厚度 10 µm、n 型、300 K、650 nm；训练域为掺杂 0.9–1.1 × 10¹⁴ cm⁻³、迁移率比例 0.9–1.1，使用 0–0.5 V 的六个偏置点。
+
+在代理模型中查看随附均匀晶圆模型和 25/6/6 数据划分，或生成兼容数据并训练。参数标定中的“加载随附示例”在迁移率已知时拟合掺杂，并执行独立物理复核。逆向设计器可加载随附目标，选择均匀晶圆任务并打开两次仿真实验记录。不同工作区分别保留配置、模型、数据与任务；切换时保留本次浏览会话的未保存输入。材料目标需要工艺工程师映射为可行工艺后才能制造。
+
+详见[单层晶圆任务与验证记录](One_Layer_Workspace.md)及[英文旁白演示](https://splain.it/x/x42789c)。原 PDF 报告对应早期五层版本，新任务记录是单层功能的补充说明。当前结果来自理想材料仿真，尚未实测制造良率提升。

@@ -1,0 +1,1358 @@
+{
+  "scope": "Ideal uniform InP slab; simulator-generated evidence; no measured fabrication-yield claim",
+  "dataset": {
+    "train": 25,
+    "validation": 6,
+    "frozen_test": 6,
+    "biases": 6,
+    "excluded": 0
+  },
+  "validation_rms": 8.092396537114341e-05,
+  "validation_maximum": 9.04991572345612e-05,
+  "calibration_truth_doping_cm3": 103500000000000.0,
+  "calibration_parameters": {
+    "doping_cm3": {
+      "value": 103503631970653.81,
+      "bounds": [
+        90000000000000.0,
+        110000000000000.0
+      ],
+      "local_1sigma": 230876907952.87976,
+      "ci95": [
+        103051113231066.17,
+        103956150710241.45
+      ]
+    }
+  },
+  "calibration_physics_rms": 3.2029614996449086e-05,
+  "verification": {
+    "curve_error": {
+      "rms_relative": 3.23867785488289e-05,
+      "maximum_relative": 3.764768693652028e-05
+    },
+    "physics_seconds": 1.0903898999968078,
+    "prediction_seconds": 0.038156399998115376,
+    "speedup": 28.57685473605121,
+    "sample_scope": "out-of-sample"
+  },
+  "campaign": {
+    "experiments": 2,
+    "best_rms": 3.203072399565983e-05,
+    "accepted_updates": 2,
+    "initial_retained": 116,
+    "retained": [
+      62,
+      53
+    ]
+  },
+  "final": {
+    "dataset_sha256": "54c4bf0dbfab5181a47ec2a03a2c45b31be819593531293df9d2ae7632c92daf",
+    "test_accessed_once": true,
+    "models": [
+      {
+        "model": "C:\\Users\\aw4wz\\OneDrive\\Documents\\ChatGPT\\APD\\pdetector\\results\\one_layer\\model\\model.zip",
+        "model_sha256": "a717fd538dda0bc01d7e45d38709a51141d87eeced11c87102094249d3e799f2",
+        "validated": true,
+        "training_seconds": 18.097058100014692,
+        "splits": {
+          "train": {
+            "worst_rms_relative": 3.0313440010056077e-06,
+            "median_rms_relative": 1.644351673319933e-06,
+            "maximum_relative": 4.853145806576169e-06,
+            "per_device": [
+              {
+                "id": 0,
+                "features": [
+                  0.0,
+                  0.0
+                ],
+                "rms_relative": 1.7471419400540012e-06,
+                "maximum_relative": 2.400121060475128e-06,
+                "field_relative_l2": {
+                  "potential": 5.072470151495853e-08,
+                  "n": 1.071148192512267e-06,
+                  "p": 9.702977623445685e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.326263434908251e-08
+                }
+              },
+              {
+                "id": 1,
+                "features": [
+                  0.0,
+                  0.25
+                ],
+                "rms_relative": 1.5304023012791e-06,
+                "maximum_relative": 2.726800802313767e-06,
+                "field_relative_l2": {
+                  "potential": 8.638424593110313e-08,
+                  "n": 1.824932207400572e-06,
+                  "p": 7.313274315052975e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 4.64454861413458e-08
+                }
+              },
+              {
+                "id": 2,
+                "features": [
+                  0.0,
+                  0.5
+                ],
+                "rms_relative": 1.1810471896794322e-06,
+                "maximum_relative": 2.4040347467115833e-06,
+                "field_relative_l2": {
+                  "potential": 5.078533293989338e-08,
+                  "n": 1.072247707512695e-06,
+                  "p": 4.538790084094999e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.747615665907182e-08
+                }
+              },
+              {
+                "id": 3,
+                "features": [
+                  0.0,
+                  0.75
+                ],
+                "rms_relative": 1.6042863839085778e-06,
+                "maximum_relative": 3.0787213595970696e-06,
+                "field_relative_l2": {
+                  "potential": 7.235984562842288e-08,
+                  "n": 1.527863603493691e-06,
+                  "p": 1.169300854572089e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.657358255702888e-08
+                }
+              },
+              {
+                "id": 4,
+                "features": [
+                  0.0,
+                  1.0
+                ],
+                "rms_relative": 1.3008525146258462e-06,
+                "maximum_relative": 1.9674426671616235e-06,
+                "field_relative_l2": {
+                  "potential": 1.4870109734000922e-08,
+                  "n": 3.1422888297868193e-07,
+                  "p": 5.4309962418140087e-08,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 7.622520836713395e-09
+                }
+              },
+              {
+                "id": 5,
+                "features": [
+                  0.25,
+                  0.0
+                ],
+                "rms_relative": 1.0079846397076503e-06,
+                "maximum_relative": 1.3936568878747147e-06,
+                "field_relative_l2": {
+                  "potential": 4.8911060150164145e-08,
+                  "n": 1.0359221479530028e-06,
+                  "p": 3.348354388883056e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.582627682890231e-08
+                }
+              },
+              {
+                "id": 6,
+                "features": [
+                  0.25,
+                  0.25
+                ],
+                "rms_relative": 1.4783313155381722e-06,
+                "maximum_relative": 2.657807644664216e-06,
+                "field_relative_l2": {
+                  "potential": 7.005648065551187e-08,
+                  "n": 1.4830375071745513e-06,
+                  "p": 1.4771632518311826e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 4.804114683049387e-08
+                }
+              },
+              {
+                "id": 7,
+                "features": [
+                  0.25,
+                  0.5
+                ],
+                "rms_relative": 2.078039763095726e-06,
+                "maximum_relative": 2.778774924714059e-06,
+                "field_relative_l2": {
+                  "potential": 1.6215859728850237e-07,
+                  "n": 3.4335900080970765e-06,
+                  "p": 7.85140843163935e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 8.379303922213378e-08
+                }
+              },
+              {
+                "id": 8,
+                "features": [
+                  0.25,
+                  0.75
+                ],
+                "rms_relative": 1.4113634971142057e-06,
+                "maximum_relative": 2.652325084663895e-06,
+                "field_relative_l2": {
+                  "potential": 3.441774575829876e-08,
+                  "n": 7.278349060708927e-07,
+                  "p": 9.009708720064927e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.6461745002196833e-08
+                }
+              },
+              {
+                "id": 9,
+                "features": [
+                  0.25,
+                  1.0
+                ],
+                "rms_relative": 1.4083557782293422e-06,
+                "maximum_relative": 2.4926105685573666e-06,
+                "field_relative_l2": {
+                  "potential": 3.992328087012111e-08,
+                  "n": 8.450485632615101e-07,
+                  "p": 9.721460568504143e-08,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.0316384307380343e-08
+                }
+              },
+              {
+                "id": 10,
+                "features": [
+                  0.5,
+                  0.0
+                ],
+                "rms_relative": 1.2299936715292585e-06,
+                "maximum_relative": 2.4273186377084903e-06,
+                "field_relative_l2": {
+                  "potential": 6.22442559158839e-08,
+                  "n": 1.3210602156758719e-06,
+                  "p": 5.505318013056383e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.374966732385245e-08
+                }
+              },
+              {
+                "id": 11,
+                "features": [
+                  0.5,
+                  0.25
+                ],
+                "rms_relative": 1.679516467688064e-06,
+                "maximum_relative": 2.67402700194695e-06,
+                "field_relative_l2": {
+                  "potential": 7.537369108488872e-08,
+                  "n": 1.5998958367506451e-06,
+                  "p": 4.174335851810631e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.93020508068509e-08
+                }
+              },
+              {
+                "id": 12,
+                "features": [
+                  0.5,
+                  0.5
+                ],
+                "rms_relative": 2.115712045307844e-06,
+                "maximum_relative": 2.9909739430886194e-06,
+                "field_relative_l2": {
+                  "potential": 2.9087020508692354e-08,
+                  "n": 6.179497785074464e-07,
+                  "p": 2.1188720612689524e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 4.9077037164573875e-08
+                }
+              },
+              {
+                "id": 13,
+                "features": [
+                  0.5,
+                  0.75
+                ],
+                "rms_relative": 2.630402419394225e-06,
+                "maximum_relative": 4.76120398403792e-06,
+                "field_relative_l2": {
+                  "potential": 1.6243346727785358e-07,
+                  "n": 3.447251109646454e-06,
+                  "p": 3.1727235810019395e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 8.25533483765997e-08
+                }
+              },
+              {
+                "id": 14,
+                "features": [
+                  0.5,
+                  1.0
+                ],
+                "rms_relative": 1.644351673319933e-06,
+                "maximum_relative": 3.154547833198115e-06,
+                "field_relative_l2": {
+                  "potential": 3.5592107535091203e-08,
+                  "n": 7.555338317379768e-07,
+                  "p": 2.557169521005595e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.8909124328266147e-08
+                }
+              },
+              {
+                "id": 15,
+                "features": [
+                  0.75,
+                  0.0
+                ],
+                "rms_relative": 1.4871074134464196e-06,
+                "maximum_relative": 3.3654074649027347e-06,
+                "field_relative_l2": {
+                  "potential": 2.0600600761154737e-08,
+                  "n": 4.389156884850635e-07,
+                  "p": 1.1880152974658614e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.8104515283445352e-08
+                }
+              },
+              {
+                "id": 16,
+                "features": [
+                  0.75,
+                  0.25
+                ],
+                "rms_relative": 1.0822078957678228e-06,
+                "maximum_relative": 2.5008246510375613e-06,
+                "field_relative_l2": {
+                  "potential": 9.8695586310834e-08,
+                  "n": 2.0994532295683113e-06,
+                  "p": 1.106211419051146e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 5.5715444359035874e-08
+                }
+              },
+              {
+                "id": 17,
+                "features": [
+                  0.75,
+                  0.5
+                ],
+                "rms_relative": 2.8390678173761907e-06,
+                "maximum_relative": 4.853145806576169e-06,
+                "field_relative_l2": {
+                  "potential": 1.1319518889350018e-07,
+                  "n": 2.4083472578707534e-06,
+                  "p": 3.742478019839538e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 5.8055266551554594e-08
+                }
+              },
+              {
+                "id": 18,
+                "features": [
+                  0.75,
+                  0.75
+                ],
+                "rms_relative": 1.8643592495929245e-06,
+                "maximum_relative": 2.9081062594507766e-06,
+                "field_relative_l2": {
+                  "potential": 5.079545638738024e-08,
+                  "n": 1.0805004380940812e-06,
+                  "p": 7.758322613507751e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.1015061631637035e-08
+                }
+              },
+              {
+                "id": 19,
+                "features": [
+                  0.75,
+                  1.0
+                ],
+                "rms_relative": 3.0313440010056077e-06,
+                "maximum_relative": 4.700693053249856e-06,
+                "field_relative_l2": {
+                  "potential": 1.18627960243615e-07,
+                  "n": 2.5232452120825916e-06,
+                  "p": 1.55344253846379e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 6.030251057225254e-08
+                }
+              },
+              {
+                "id": 20,
+                "features": [
+                  1.0,
+                  0.0
+                ],
+                "rms_relative": 1.6555380553399575e-06,
+                "maximum_relative": 3.299782688428823e-06,
+                "field_relative_l2": {
+                  "potential": 1.1909416750318586e-07,
+                  "n": 2.5389051204831792e-06,
+                  "p": 5.706788609549067e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 6.185915605712527e-08
+                }
+              },
+              {
+                "id": 21,
+                "features": [
+                  1.0,
+                  0.25
+                ],
+                "rms_relative": 2.3187324810061024e-06,
+                "maximum_relative": 4.652651502741998e-06,
+                "field_relative_l2": {
+                  "potential": 5.626235865410264e-08,
+                  "n": 1.1995217524840055e-06,
+                  "p": 7.698484174332809e-08,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.8675309151130106e-08
+                }
+              },
+              {
+                "id": 22,
+                "features": [
+                  1.0,
+                  0.5
+                ],
+                "rms_relative": 1.668482063912755e-06,
+                "maximum_relative": 2.7318435933800763e-06,
+                "field_relative_l2": {
+                  "potential": 6.74428525377163e-08,
+                  "n": 1.4375067461494593e-06,
+                  "p": 6.113448847769107e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.6891407813523374e-08
+                }
+              },
+              {
+                "id": 23,
+                "features": [
+                  1.0,
+                  0.75
+                ],
+                "rms_relative": 2.6278462518988335e-06,
+                "maximum_relative": 4.331592663013321e-06,
+                "field_relative_l2": {
+                  "potential": 1.1461005492109705e-07,
+                  "n": 2.443353993038091e-06,
+                  "p": 2.4096518133518196e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 5.8547683418887575e-08
+                }
+              },
+              {
+                "id": 24,
+                "features": [
+                  1.0,
+                  1.0
+                ],
+                "rms_relative": 1.6380261601831936e-06,
+                "maximum_relative": 2.813660816163168e-06,
+                "field_relative_l2": {
+                  "potential": 4.7278069307571276e-08,
+                  "n": 1.007618007663679e-06,
+                  "p": 3.63948240545629e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.5368131938860042e-08
+                }
+              }
+            ],
+            "field_relative_l2_mean": {
+              "potential": 7.207696953254176e-08,
+              "n": 1.530196477787702e-06,
+              "p": 6.01818762508806e-07,
+              "T": 0.0,
+              "carrier_log_normalized_rms": 4.095778750047778e-08
+            },
+            "mean_FVM_residual_norm": 2.108472901927884e-07,
+            "residual_device_bias_pairs": 150,
+            "residual_definition": "RMS native dimensionless residual, reference-state carrier scaling; all nodes, equations and biases"
+          },
+          "val": {
+            "worst_rms_relative": 8.092396537114341e-05,
+            "median_rms_relative": 2.3206494101147232e-05,
+            "maximum_relative": 9.04991572345612e-05,
+            "per_device": [
+              {
+                "id": 0,
+                "features": [
+                  0.03,
+                  0.97
+                ],
+                "rms_relative": 9.881375560220573e-06,
+                "maximum_relative": 1.1920383741618103e-05,
+                "field_relative_l2": {
+                  "potential": 5.567884679533155e-07,
+                  "n": 1.1777276616049894e-05,
+                  "p": 8.811318286768133e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.9511955665409534e-07
+                }
+              },
+              {
+                "id": 1,
+                "features": [
+                  0.97,
+                  0.03
+                ],
+                "rms_relative": 1.2274199380036555e-05,
+                "maximum_relative": 1.52849608615336e-05,
+                "field_relative_l2": {
+                  "potential": 3.107482652954307e-07,
+                  "n": 6.630399038113457e-06,
+                  "p": 1.865025041802793e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 4.832974030643787e-07
+                }
+              },
+              {
+                "id": 2,
+                "features": [
+                  0.30570722217022733,
+                  0.27401221465891284
+                ],
+                "rms_relative": 3.308295459356345e-05,
+                "maximum_relative": 3.8406548079839927e-05,
+                "field_relative_l2": {
+                  "potential": 2.0037925396270144e-06,
+                  "n": 4.242109483088648e-05,
+                  "p": 1.427702508337447e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.0611564098415866e-06
+                }
+              },
+              {
+                "id": 3,
+                "features": [
+                  0.5739397957194949,
+                  0.38503342653772615
+                ],
+                "rms_relative": 8.092396537114341e-05,
+                "maximum_relative": 9.04991572345612e-05,
+                "field_relative_l2": {
+                  "potential": 1.0362439426435905e-06,
+                  "n": 2.1972499999284084e-05,
+                  "p": 1.3643427348496653e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 5.259340784207849e-07
+                }
+              },
+              {
+                "id": 4,
+                "features": [
+                  0.85534515807523,
+                  0.519581284161064
+                ],
+                "rms_relative": 4.2591790782111335e-05,
+                "maximum_relative": 4.999316045982818e-05,
+                "field_relative_l2": {
+                  "potential": 1.7213592244256527e-06,
+                  "n": 3.662939885306771e-05,
+                  "p": 3.0103754979598996e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 8.772055831103511e-07
+                }
+              },
+              {
+                "id": 5,
+                "features": [
+                  0.7481485299031352,
+                  0.7736080279587059
+                ],
+                "rms_relative": 1.3330033608731012e-05,
+                "maximum_relative": 1.677262770352687e-05,
+                "field_relative_l2": {
+                  "potential": 1.1576145335021083e-07,
+                  "n": 2.471083905634177e-06,
+                  "p": 7.518834248046236e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.9719012874668341e-07
+                }
+              }
+            ],
+            "field_relative_l2_mean": {
+              "potential": 9.57448982215869e-07,
+              "n": 2.03169588738393e-05,
+              "p": 8.938691044837723e-06,
+              "T": 0.0,
+              "carrier_log_normalized_rms": 5.899838599729799e-07
+            },
+            "mean_FVM_residual_norm": 2.803264237826076e-06,
+            "residual_device_bias_pairs": 36,
+            "residual_definition": "RMS native dimensionless residual, reference-state carrier scaling; all nodes, equations and biases"
+          },
+          "test": {
+            "worst_rms_relative": 5.6172361685026896e-05,
+            "median_rms_relative": 1.1206422622358746e-05,
+            "maximum_relative": 6.429011525562224e-05,
+            "per_device": [
+              {
+                "id": 0,
+                "features": [
+                  0.015,
+                  0.985
+                ],
+                "rms_relative": 5.417959328113531e-06,
+                "maximum_relative": 7.084539365491586e-06,
+                "field_relative_l2": {
+                  "potential": 3.1310800267660905e-07,
+                  "n": 6.621610891470074e-06,
+                  "p": 5.0565024379451635e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.213509280645114e-07
+                }
+              },
+              {
+                "id": 1,
+                "features": [
+                  0.985,
+                  0.015
+                ],
+                "rms_relative": 6.24229724980531e-06,
+                "maximum_relative": 8.009146277341128e-06,
+                "field_relative_l2": {
+                  "potential": 2.417591615929004e-07,
+                  "n": 5.157419643779293e-06,
+                  "p": 1.034347302337537e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.808413133121974e-07
+                }
+              },
+              {
+                "id": 2,
+                "features": [
+                  0.02970964087429606,
+                  0.9927662324337945
+                ],
+                "rms_relative": 6.3107599016197e-06,
+                "maximum_relative": 7.477171678435962e-06,
+                "field_relative_l2": {
+                  "potential": 6.539123179096687e-07,
+                  "n": 1.3818361980452869e-05,
+                  "p": 1.4600290575836822e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.3725840515668445e-07
+                }
+              },
+              {
+                "id": 3,
+                "features": [
+                  0.35069527281757124,
+                  0.546931003775638
+                ],
+                "rms_relative": 5.6172361685026896e-05,
+                "maximum_relative": 6.429011525562224e-05,
+                "field_relative_l2": {
+                  "potential": 2.4003996359303767e-06,
+                  "n": 5.084605026494587e-05,
+                  "p": 1.2073461900902297e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.2428983689605203e-06
+                }
+              },
+              {
+                "id": 4,
+                "features": [
+                  0.22523860559131428,
+                  0.8219224764895071
+                ],
+                "rms_relative": 1.8845108984519004e-05,
+                "maximum_relative": 2.342109458741196e-05,
+                "field_relative_l2": {
+                  "potential": 6.272438353704407e-07,
+                  "n": 1.329111648006133e-05,
+                  "p": 1.2956240004825383e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 4.885233094764184e-07
+                }
+              },
+              {
+                "id": 5,
+                "features": [
+                  0.8819784430820713,
+                  0.15386548592580757
+                ],
+                "rms_relative": 1.6102085343097792e-05,
+                "maximum_relative": 2.0454264971960122e-05,
+                "field_relative_l2": {
+                  "potential": 4.07203352079607e-07,
+                  "n": 8.682556892005403e-06,
+                  "p": 3.379009098128986e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 8.441253917951583e-07
+                }
+              }
+            ],
+            "field_relative_l2_mean": {
+              "potential": 7.739377175932671e-07,
+              "n": 1.6402852692119143e-05,
+              "p": 1.2613299567653625e-05,
+              "T": 0.0,
+              "carrier_log_normalized_rms": 5.691662861275817e-07
+            },
+            "mean_FVM_residual_norm": 2.265969470192393e-06,
+            "residual_device_bias_pairs": 36,
+            "residual_definition": "RMS native dimensionless residual, reference-state carrier scaling; all nodes, equations and biases"
+          }
+        },
+        "comprehensive_mean_FVM_residual_norm": 9.645022838629872e-07
+      },
+      {
+        "model": "C:\\Users\\aw4wz\\OneDrive\\Documents\\ChatGPT\\APD\\pdetector\\results\\one_layer\\campaign\\model_v3\\model.zip",
+        "model_sha256": "c80cdb11b91e25830640d7b9c8f2dbba062e29a451b628ca77a2c8736b8d7f3b",
+        "validated": true,
+        "training_seconds": 5.820462100004079,
+        "splits": {
+          "train": {
+            "worst_rms_relative": 1.0382296841450222e-05,
+            "median_rms_relative": 4.545825265062411e-06,
+            "maximum_relative": 1.4712700102744394e-05,
+            "per_device": [
+              {
+                "id": 0,
+                "features": [
+                  0.0,
+                  0.0
+                ],
+                "rms_relative": 5.4212845625259005e-06,
+                "maximum_relative": 8.165576272454308e-06,
+                "field_relative_l2": {
+                  "potential": 2.0160431987708327e-07,
+                  "n": 4.257551037673965e-06,
+                  "p": 6.447503841991807e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.0256317494498937e-07
+                }
+              },
+              {
+                "id": 1,
+                "features": [
+                  0.0,
+                  0.25
+                ],
+                "rms_relative": 1.4527338226091998e-06,
+                "maximum_relative": 3.071333251826459e-06,
+                "field_relative_l2": {
+                  "potential": 2.0105712456153406e-09,
+                  "n": 4.26224863442116e-08,
+                  "p": 1.8172914822546649e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 4.014982654323147e-08
+                }
+              },
+              {
+                "id": 2,
+                "features": [
+                  0.0,
+                  0.5
+                ],
+                "rms_relative": 4.706362942286847e-06,
+                "maximum_relative": 7.325329943789719e-06,
+                "field_relative_l2": {
+                  "potential": 1.0340484583780865e-07,
+                  "n": 2.184366574403967e-06,
+                  "p": 5.800028543037194e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 5.367147898483943e-08
+                }
+              },
+              {
+                "id": 3,
+                "features": [
+                  0.0,
+                  0.75
+                ],
+                "rms_relative": 3.6638229260605153e-06,
+                "maximum_relative": 5.341145200110796e-06,
+                "field_relative_l2": {
+                  "potential": 1.9032820383768547e-07,
+                  "n": 4.020132971664194e-06,
+                  "p": 1.2616539173882707e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 9.993360065746535e-08
+                }
+              },
+              {
+                "id": 4,
+                "features": [
+                  0.0,
+                  1.0
+                ],
+                "rms_relative": 2.7219987510948386e-06,
+                "maximum_relative": 4.654445059239154e-06,
+                "field_relative_l2": {
+                  "potential": 9.272680388086492e-08,
+                  "n": 1.9591069451331228e-06,
+                  "p": 1.040992657148725e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 5.217934990004949e-08
+                }
+              },
+              {
+                "id": 5,
+                "features": [
+                  0.25,
+                  0.0
+                ],
+                "rms_relative": 7.269336014319015e-06,
+                "maximum_relative": 9.777311995382955e-06,
+                "field_relative_l2": {
+                  "potential": 2.767378519919855e-07,
+                  "n": 5.860185823451487e-06,
+                  "p": 3.347034583590507e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.5803566875420381e-07
+                }
+              },
+              {
+                "id": 6,
+                "features": [
+                  0.25,
+                  0.25
+                ],
+                "rms_relative": 6.734447200059179e-06,
+                "maximum_relative": 8.431390705182616e-06,
+                "field_relative_l2": {
+                  "potential": 2.9913996704511806e-07,
+                  "n": 6.334514419357607e-06,
+                  "p": 4.150486531443255e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.7677113039217968e-07
+                }
+              },
+              {
+                "id": 7,
+                "features": [
+                  0.25,
+                  0.5
+                ],
+                "rms_relative": 4.952452006891465e-06,
+                "maximum_relative": 7.272668326207841e-06,
+                "field_relative_l2": {
+                  "potential": 4.725116088843005e-08,
+                  "n": 1.0001178969783308e-06,
+                  "p": 3.4659186383981196e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.519573946758712e-08
+                }
+              },
+              {
+                "id": 8,
+                "features": [
+                  0.25,
+                  0.75
+                ],
+                "rms_relative": 1.8032950088477983e-06,
+                "maximum_relative": 3.7369070261494404e-06,
+                "field_relative_l2": {
+                  "potential": 1.1109677075578129e-07,
+                  "n": 2.353744548026751e-06,
+                  "p": 3.964200270192088e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 5.695086196360704e-08
+                }
+              },
+              {
+                "id": 9,
+                "features": [
+                  0.25,
+                  1.0
+                ],
+                "rms_relative": 1.6300166715326034e-06,
+                "maximum_relative": 3.381712150776715e-06,
+                "field_relative_l2": {
+                  "potential": 1.233620334449957e-07,
+                  "n": 2.6125976816024053e-06,
+                  "p": 3.23421057041271e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 9.535898228999923e-08
+                }
+              },
+              {
+                "id": 10,
+                "features": [
+                  0.5,
+                  0.0
+                ],
+                "rms_relative": 7.181886156999465e-06,
+                "maximum_relative": 8.844364864705916e-06,
+                "field_relative_l2": {
+                  "potential": 2.662314625691663e-07,
+                  "n": 5.650114181675816e-06,
+                  "p": 1.268540926275001e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.377036121648505e-07
+                }
+              },
+              {
+                "id": 11,
+                "features": [
+                  0.5,
+                  0.25
+                ],
+                "rms_relative": 8.846776635989665e-06,
+                "maximum_relative": 1.0874337575317724e-05,
+                "field_relative_l2": {
+                  "potential": 4.140631213896372e-07,
+                  "n": 8.78866203241605e-06,
+                  "p": 4.8123216617048925e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.3510347823108432e-07
+                }
+              },
+              {
+                "id": 12,
+                "features": [
+                  0.5,
+                  0.5
+                ],
+                "rms_relative": 4.0109928782737035e-06,
+                "maximum_relative": 6.952027923657846e-06,
+                "field_relative_l2": {
+                  "potential": 5.967591083954449e-08,
+                  "n": 1.2673514976649288e-06,
+                  "p": 1.7653105246738762e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 4.937072519745002e-08
+                }
+              },
+              {
+                "id": 13,
+                "features": [
+                  0.5,
+                  0.75
+                ],
+                "rms_relative": 2.9089955223733324e-06,
+                "maximum_relative": 4.121260723402557e-06,
+                "field_relative_l2": {
+                  "potential": 7.70499569968551e-08,
+                  "n": 1.6355626869528456e-06,
+                  "p": 3.6817169152860175e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 9.096074229609189e-08
+                }
+              },
+              {
+                "id": 14,
+                "features": [
+                  0.5,
+                  1.0
+                ],
+                "rms_relative": 6.8245298701385405e-06,
+                "maximum_relative": 9.52291401730998e-06,
+                "field_relative_l2": {
+                  "potential": 1.2648590681385113e-07,
+                  "n": 2.685300519455476e-06,
+                  "p": 3.528308896765332e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 6.456172384730022e-08
+                }
+              },
+              {
+                "id": 15,
+                "features": [
+                  0.75,
+                  0.0
+                ],
+                "rms_relative": 4.488844884347259e-06,
+                "maximum_relative": 5.9156376946022365e-06,
+                "field_relative_l2": {
+                  "potential": 1.342594619651934e-07,
+                  "n": 2.8551316753483713e-06,
+                  "p": 3.0440632518932464e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 6.846229632180276e-08
+                }
+              },
+              {
+                "id": 16,
+                "features": [
+                  0.75,
+                  0.25
+                ],
+                "rms_relative": 6.958651793821822e-06,
+                "maximum_relative": 8.290578868355197e-06,
+                "field_relative_l2": {
+                  "potential": 2.2069572531740653e-07,
+                  "n": 4.694674883935567e-06,
+                  "p": 3.8434575891051845e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.4063202088499853e-07
+                }
+              },
+              {
+                "id": 17,
+                "features": [
+                  0.75,
+                  0.5
+                ],
+                "rms_relative": 1.0382296841450222e-05,
+                "maximum_relative": 1.4712700102744394e-05,
+                "field_relative_l2": {
+                  "potential": 4.110377880191576e-07,
+                  "n": 8.746553944993746e-06,
+                  "p": 7.027397458679707e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.600446971206887e-07
+                }
+              },
+              {
+                "id": 18,
+                "features": [
+                  0.75,
+                  0.75
+                ],
+                "rms_relative": 2.233243625387217e-06,
+                "maximum_relative": 4.4475093479147874e-06,
+                "field_relative_l2": {
+                  "potential": 1.3641632204799302e-07,
+                  "n": 2.901379748435747e-06,
+                  "p": 1.3496983092978431e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 7.543256660657014e-08
+                }
+              },
+              {
+                "id": 19,
+                "features": [
+                  0.75,
+                  1.0
+                ],
+                "rms_relative": 9.102534330243382e-06,
+                "maximum_relative": 1.09300429889807e-05,
+                "field_relative_l2": {
+                  "potential": 1.6068310163994602e-07,
+                  "n": 3.4169034707119883e-06,
+                  "p": 2.0092422704336038e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 9.296457184545437e-08
+                }
+              },
+              {
+                "id": 20,
+                "features": [
+                  1.0,
+                  0.0
+                ],
+                "rms_relative": 1.1385543375083723e-06,
+                "maximum_relative": 2.011661075884532e-06,
+                "field_relative_l2": {
+                  "potential": 5.640196023354106e-08,
+                  "n": 1.2026165483315124e-06,
+                  "p": 3.148197640547743e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.9517570085635056e-08
+                }
+              },
+              {
+                "id": 21,
+                "features": [
+                  1.0,
+                  0.25
+                ],
+                "rms_relative": 4.972288220776817e-06,
+                "maximum_relative": 5.675412156219741e-06,
+                "field_relative_l2": {
+                  "potential": 1.6168009677275732e-07,
+                  "n": 3.4465427446660237e-06,
+                  "p": 1.3108647036538927e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 8.721752254172952e-08
+                }
+              },
+              {
+                "id": 22,
+                "features": [
+                  1.0,
+                  0.5
+                ],
+                "rms_relative": 2.075052960041837e-06,
+                "maximum_relative": 3.0699834358071237e-06,
+                "field_relative_l2": {
+                  "potential": 1.5466524844633014e-08,
+                  "n": 3.304940382695097e-07,
+                  "p": 3.0967005649014267e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 6.901667104921997e-08
+                }
+              },
+              {
+                "id": 23,
+                "features": [
+                  1.0,
+                  0.75
+                ],
+                "rms_relative": 4.545825265062411e-06,
+                "maximum_relative": 6.8360266040337126e-06,
+                "field_relative_l2": {
+                  "potential": 8.824695332159284e-08,
+                  "n": 1.8805273970017286e-06,
+                  "p": 5.921584818652756e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 4.6782183974276325e-08
+                }
+              },
+              {
+                "id": 24,
+                "features": [
+                  1.0,
+                  1.0
+                ],
+                "rms_relative": 4.221459354133247e-06,
+                "maximum_relative": 6.942488145902122e-06,
+                "field_relative_l2": {
+                  "potential": 7.531338388023946e-08,
+                  "n": 1.6051999559046818e-06,
+                  "p": 5.154668463662944e-07,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 4.008281363383662e-08
+                }
+              }
+            ],
+            "field_relative_l2_mean": {
+              "potential": 1.5405480821827529e-07,
+              "n": 3.2692782284160016e-06,
+              "p": 1.9625747241105482e-06,
+              "T": 0.0,
+              "carrier_log_normalized_rms": 9.394652038796565e-08
+            },
+            "mean_FVM_residual_norm": 4.508824390479636e-07,
+            "residual_device_bias_pairs": 150,
+            "residual_definition": "RMS native dimensionless residual, reference-state carrier scaling; all nodes, equations and biases"
+          },
+          "val": {
+            "worst_rms_relative": 0.0001020992058773651,
+            "median_rms_relative": 2.6109938208268027e-05,
+            "maximum_relative": 0.00011275523499622115,
+            "per_device": [
+              {
+                "id": 0,
+                "features": [
+                  0.03,
+                  0.97
+                ],
+                "rms_relative": 1.0380225170526256e-05,
+                "maximum_relative": 2.0899193802973857e-05,
+                "field_relative_l2": {
+                  "potential": 4.606214273406881e-07,
+                  "n": 9.744325852791136e-06,
+                  "p": 4.845895054799633e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.237939270053472e-07
+                }
+              },
+              {
+                "id": 1,
+                "features": [
+                  0.97,
+                  0.03
+                ],
+                "rms_relative": 3.797335317892086e-05,
+                "maximum_relative": 4.998189556526379e-05,
+                "field_relative_l2": {
+                  "potential": 8.702812378722929e-07,
+                  "n": 1.853110810266285e-05,
+                  "p": 1.2347717855422443e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 5.851284209650984e-07
+                }
+              },
+              {
+                "id": 2,
+                "features": [
+                  0.30570722217022733,
+                  0.27401221465891284
+                ],
+                "rms_relative": 2.440458670207624e-05,
+                "maximum_relative": 4.264788084005957e-05,
+                "field_relative_l2": {
+                  "potential": 9.745448342802198e-07,
+                  "n": 2.0632692015867524e-05,
+                  "p": 1.568383000145217e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 6.221414928895542e-07
+                }
+              },
+              {
+                "id": 3,
+                "features": [
+                  0.5739397957194949,
+                  0.38503342653772615
+                ],
+                "rms_relative": 0.0001020992058773651,
+                "maximum_relative": 0.00011275523499622115,
+                "field_relative_l2": {
+                  "potential": 4.37835463102938e-06,
+                  "n": 9.298505101710478e-05,
+                  "p": 4.8578600337367276e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.462296221749913e-06
+                }
+              },
+              {
+                "id": 4,
+                "features": [
+                  0.85534515807523,
+                  0.519581284161064
+                ],
+                "rms_relative": 1.9001690545494352e-05,
+                "maximum_relative": 3.025810189846862e-05,
+                "field_relative_l2": {
+                  "potential": 5.66495537057531e-08,
+                  "n": 1.1929343548004408e-06,
+                  "p": 3.969196135226422e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 8.8295108264691e-07
+                }
+              },
+              {
+                "id": 5,
+                "features": [
+                  0.7481485299031352,
+                  0.7736080279587059
+                ],
+                "rms_relative": 2.7815289714459814e-05,
+                "maximum_relative": 3.59240480152322e-05,
+                "field_relative_l2": {
+                  "potential": 5.418522142236979e-07,
+                  "n": 1.1512038825605067e-05,
+                  "p": 1.0277882787014096e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 3.7231568260846325e-07
+                }
+              }
+            ],
+            "field_relative_l2_mean": {
+              "potential": 1.2137173164086718e-06,
+              "n": 2.5766358361471964e-05,
+              "p": 2.190431456471997e-05,
+              "T": 0.0,
+              "carrier_log_normalized_rms": 8.747711379775476e-07
+            },
+            "mean_FVM_residual_norm": 3.5779054488211315e-06,
+            "residual_device_bias_pairs": 36,
+            "residual_definition": "RMS native dimensionless residual, reference-state carrier scaling; all nodes, equations and biases"
+          },
+          "test": {
+            "worst_rms_relative": 0.0001447081634828076,
+            "median_rms_relative": 3.4272936021979936e-05,
+            "maximum_relative": 0.00018483828788900956,
+            "per_device": [
+              {
+                "id": 0,
+                "features": [
+                  0.015,
+                  0.985
+                ],
+                "rms_relative": 5.195071429651355e-06,
+                "maximum_relative": 1.0223856787631067e-05,
+                "field_relative_l2": {
+                  "potential": 3.5200824290235967e-07,
+                  "n": 7.442963812221453e-06,
+                  "p": 2.534707817788294e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.152122104236421e-07
+                }
+              },
+              {
+                "id": 1,
+                "features": [
+                  0.985,
+                  0.015
+                ],
+                "rms_relative": 1.885278213930446e-05,
+                "maximum_relative": 2.4302573155962492e-05,
+                "field_relative_l2": {
+                  "potential": 3.6378346184467105e-07,
+                  "n": 7.745425825701514e-06,
+                  "p": 6.6481621171083e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.7714506485953484e-07
+                }
+              },
+              {
+                "id": 2,
+                "features": [
+                  0.02970964087429606,
+                  0.9927662324337945
+                ],
+                "rms_relative": 8.12844928194934e-06,
+                "maximum_relative": 1.3167303021975568e-05,
+                "field_relative_l2": {
+                  "potential": 3.185335092749243e-07,
+                  "n": 6.733394992502428e-06,
+                  "p": 3.085014812016555e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 1.7790802116398135e-07
+                }
+              },
+              {
+                "id": 3,
+                "features": [
+                  0.35069527281757124,
+                  0.546931003775638
+                ],
+                "rms_relative": 8.069489289193664e-05,
+                "maximum_relative": 0.00010342805751045447,
+                "field_relative_l2": {
+                  "potential": 5.142597429907079e-06,
+                  "n": 0.00010897042035632799,
+                  "p": 3.7663315055846e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.7322575024281627e-06
+                }
+              },
+              {
+                "id": 4,
+                "features": [
+                  0.22523860559131428,
+                  0.8219224764895071
+                ],
+                "rms_relative": 4.969308990465541e-05,
+                "maximum_relative": 6.227097214024706e-05,
+                "field_relative_l2": {
+                  "potential": 8.956712882258187e-07,
+                  "n": 1.8944999798990946e-05,
+                  "p": 5.931601566305962e-06,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 5.360845169266649e-07
+                }
+              },
+              {
+                "id": 5,
+                "features": [
+                  0.8819784430820713,
+                  0.15386548592580757
+                ],
+                "rms_relative": 0.0001447081634828076,
+                "maximum_relative": 0.00018483828788900956,
+                "field_relative_l2": {
+                  "potential": 4.056118985180375e-06,
+                  "n": 8.633127435636198e-05,
+                  "p": 3.8542894430588464e-05,
+                  "T": 0.0,
+                  "carrier_log_normalized_rms": 2.2796097755801605e-06
+                }
+              }
+            ],
+            "field_relative_l2_mean": {
+              "potential": 1.854785486222538e-06,
+              "n": 3.936141319035106e-05,
+              "p": 1.5734282633275594e-05,
+              "T": 0.0,
+              "carrier_log_normalized_rms": 1.0363695152303578e-06
+            },
+            "mean_FVM_residual_norm": 5.422666027404175e-06,
+            "residual_device_bias_pairs": 36,
+            "residual_definition": "RMS native dimensionless residual, reference-state carrier scaling; all nodes, equations and biases"
+          }
+        },
+        "comprehensive_mean_FVM_residual_norm": 1.764202427933809e-06
+      }
+    ]
+  }
+}

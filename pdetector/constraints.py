@@ -8,7 +8,7 @@ import numpy as np
 import torch
 from apd1dsolver.solver import Q, VREF, NREF, TREF
 from reference.model import APDDevice
-from .config import reference
+from .workspaces import device
 
 
 def fields_to_normalized(profiles, phi_scale, ambient):
@@ -25,7 +25,7 @@ def normalized_to_unknowns(f, phi_scale, ambient):
 
 
 def device_for(c, voltage, target_normalized, phi_scale):
-    d=APDDevice(reference(c,voltage))
+    d=device(c,voltage)
     f=np.asarray(target_normalized)
     carriers=NREF*np.exp(np.clip(f[:,1:3]*30,-150,150))
     weights=np.r_[1/d.dx[0],1/d.dx[:-1]+1/d.dx[1:],1/d.dx[-1]]

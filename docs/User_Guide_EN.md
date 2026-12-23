@@ -176,3 +176,11 @@ reports; `validation.py` evidence audit; `report.py` detailed PDF builder;
 
 
 [English implementation report](https://zhenwenwan.github.io/Pages/Projects/PDetector/assets/PDetector_Implementation_Report.pdf) · [中文详细实现报告](https://zhenwenwan.github.io/Pages/Projects/PDetector/assets/PDetector_Implementation_Report_CN.pdf)
+
+## One-layer wafer workflow
+
+Select **Material workspace → One-layer wafer** in the sidebar. The same four tools now use a uniform InP slab with two ohmic contacts. Set thickness, uniform doping and n/p type in Simulator; mobility and lifetime scales are under operating conditions. The delivered model fixes thickness at 10 µm, n type, 300 K and 650 nm, and varies doping 0.9–1.1 × 10¹⁴ cm⁻³ and mobility scale 0.9–1.1 at six biases from 0 to 0.5 V.
+
+In Surrogate, inspect the delivered **Uniform-wafer PINN** and **25/6/6 split**, or generate and train a new compatible model. In Calibrator, **Load delivered example** fits doping with mobility known and includes a fresh physics recheck. In Inverse Designer, **Load delivered target**, select the delivered wafer campaign and **Open campaign** to inspect its two simulator experiments. Material targets require a process engineer's mapping before fabrication. Cases and evidence persist separately by workspace; unsaved form edits survive switching within the session.
+
+The [detailed task and validation record](One_Layer_Workspace.md) includes reproduction, numerical results, limitations and the [narrated demonstration](https://splain.it/x/x42789c). The existing PDF reports describe the earlier five-layer delivery; this task record is the current one-layer supplement. No measured fabrication-yield improvement is claimed.

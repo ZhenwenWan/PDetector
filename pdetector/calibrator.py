@@ -5,9 +5,9 @@ import time
 import numpy as np
 from scipy.optimize import least_squares
 from simulator.export import write_json
-from .config import validate
+from .workspaces import validate
 from .pinn import load,errors
-from .physics import solve_curve,currents
+from .workspaces import solve_curve,currents
 
 
 def measurement_from_curve(curve,model,unknowns=None,relative_sigma=.005):

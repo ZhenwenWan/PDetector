@@ -1,0 +1,72 @@
+<Slide anchor="intro" title="PDetector: Wafer Fabrication Demo">
+<Narration lang="en-US">[PDetector](#intro) turns [wafer targets](#hook-targets) into [tested candidates](#hook-tested) before you plan fabrication experiments.</Narration>
+<Kinetic><Phrase anchor="hook">PDetector</Phrase><Phrase anchor="hook-targets">Wafer targets</Phrase><Phrase anchor="hook-tested" look="huge">Tested candidates</Phrase></Kinetic>
+</Slide>
+<Slide anchor="workspace" title="Choose the one-layer workspace">
+<Screenshot file="workspace.jpg"><Spot anchor="material-picker" box="344 30 493 560">Material workspace</Spot><Spot anchor="four-tools" box="523 43 590 804">Four connected tools</Spot></Screenshot>
+<Narration lang="en-US">[Your wafer study](#workspace) begins in the local browser app. Select One-layer wafer under [Material workspace](#material-picker), then use the [four connected tools](#four-tools) for the same material case. The five-layer photodetector remains available, and switching preserves the inputs in each workspace.</Narration>
+</Slide>
+<Slide anchor="uniform-slab" title="One uniform material, two contacts" text="Ideal InP photoconductor; no internal junction.">
+<Sketch brief="A uniform semiconductor slab between two ohmic contacts, with thickness dimension and uniform donor dots throughout">
+<Stroke anchor="slab-body" look="shape" brief="single uniform rectangular semiconductor body" d="M 180 170 L 820 170 L 820 410 L 180 410 Z">Uniform InP</Stroke>
+<Stroke anchor="slab-contacts" look="accent" brief="two ohmic contact plates touching the two ends of the slab" d="M 160 145 L 180 145 L 180 435 L 160 435 Z M 820 145 L 840 145 L 840 435 L 820 435 Z"/>
+<Stroke anchor="slab-thickness" brief="thickness dimension with two endpoint ticks" d="M 180 470 L 820 470 M 180 455 L 180 485 M 820 455 L 820 485">10 micrometers</Stroke>
+</Sketch>
+<Narration lang="en-US">[This worked example](#uniform-slab) starts with [uniform InP](#slab-body), contacted at [two ohmic terminals](#slab-contacts). The slab is [ten micrometers thick](#slab-thickness), with uniform donor density and known mobility. A homogeneous wafer has no internal junction, so this study uses a photoconductor response.</Narration>
+</Slide>
+<Slide anchor="simulate" title="Simulator: establish the reference response">
+<Procedure><Task anchor="set-wafer" title="Set wafer and operating inputs" text="Use 10 µm, n-type InP, 300 K and 650 nm illumination."/><Task anchor="solve-wafer" title="Run simulator" text="Solve six applied biases from 0 to 0.5 V."/><Task anchor="inspect-wafer" title="Inspect and export evidence" text="Review current, depth profiles and convergence."/>
+</Procedure><Narration lang="en-US">[The Simulator](#simulate) establishes the reference before you screen options. [Set the wafer and operating inputs](#set-wafer), then [Run simulator](#solve-wafer) to solve potential, carriers and temperature. [Inspect and export evidence](#inspect-wafer) so each candidate has a traceable curve and convergence record.</Narration></Slide>
+<Slide anchor="learning-splits" title="Surrogate: learn from separate devices">
+<Diagram><![CDATA[flowchart TD
+ A["37 complete wafer cases"] --> B["25 training devices"]
+ A --> C["6 validation devices"]
+ A --> D["6 frozen test devices"]
+ B --> E["Train neural surrogate"]
+ C --> F["Gate model acceptance"]
+ E --> F
+ F --> G["Freeze model choices"]
+ G --> D]]></Diagram>
+<Narration lang="en-US">[Surrogate learning](#learning-splits) uses independent simulator cases. [Twenty-five training devices](#learning-splits:L2 '25 training devices') teach the model, while [six validation devices](#learning-splits:L3 '6 validation devices') control acceptance. [Six frozen test devices](#learning-splits:L4 '6 frozen test devices') stay outside training and feedback selection until the demonstration choices are fixed.</Narration></Slide>
+<Slide anchor="accuracy" title="Validation passes the original gates" text="Errors apply to this bounded uniform-wafer example.">
+<Table><Row><Cell>Check</Cell><Cell>Measured</Cell><Cell>Limit</Cell></Row>
+<Row anchor="rms-gate"><Cell>Worst curve RMS</Cell><Cell>0.0081%</Cell><Cell>2%</Cell></Row>
+<Row anchor="point-gate"><Cell>Maximum point</Cell><Cell>0.0090%</Cell><Cell>5%</Cell></Row>
+<Row anchor="test-gate"><Cell>Frozen-test RMS</Cell><Cell>0.0056%</Cell><Cell>Base model</Cell></Row></Table>
+<Narration lang="en-US">[The accepted surrogate](#accuracy) meets the unchanged limits. [Worst curve RMS](#rms-gate) is zero point zero zero eight one percent against two percent. [Maximum point](#point-gate) error is zero point zero zero nine zero percent against five percent. [Frozen-test RMS](#test-gate) is zero point zero zero five six percent for the base model.</Narration></Slide>
+<Slide anchor="calibrate" title="Calibrator: recover an unknown wafer property">
+<Screenshot file="calibration.png"/>
+<Narration lang="en-US">[Calibration](#calibrate) treats the doping as unknown and keeps mobility fixed. The fit recovers one point zero three five zero three six times ten to the fourteenth donors per cubic centimeter, compared with the hidden value one point zero three five times ten to the fourteenth. The independent physics recheck differs from the synthetic measurement by about zero point zero zero three two percent RMS.</Narration>
+</Slide>
+<Slide anchor="design-loop" title="Inverse Designer: verify each proposal">
+<Diagram><![CDATA[flowchart TD
+ A["Target current curve"] --> B["Propose wafer options"]
+ B --> C["Independent simulator experiment"]
+ C --> D["Assimilate evidence"]
+ D --> E{"Pass validation gates?"}
+ E -->|Yes| F["Accept trial model"]
+ E -->|No| G["Keep prior model"]
+ F --> H["Update candidate envelope"]
+ G --> H
+ H --> B]]></Diagram>
+<Narration lang="en-US">[Inverse design](#design-loop) starts from the target curve and [proposes wafer options](#design-loop:L2 'Propose wafer options'). Each proposal gets an [independent simulator experiment](#design-loop:L3 'Independent simulator experiment'). Feedback can update the surrogate, but [validation gates](#design-loop:L5 'Pass validation gates?') decide whether the trial replaces the accepted model.</Narration></Slide>
+<Slide anchor="candidate-evidence" title="Two experiments narrow the candidate pool" text="A heuristic search envelope, not confidence bounds.">
+<DataChart kind="line" across="Simulator experiments" measure="Retained candidates"><Series title="Uniform-wafer campaign">
+<Value label="Initial" anchor="initial-options">116</Value>
+<Value label="Experiment 1" anchor="first-options">62</Value>
+<Value label="Experiment 2" anchor="second-options">53</Value>
+</Series></DataChart>
+<Narration lang="en-US">[The recorded campaign](#candidate-evidence) begins with [one hundred sixteen retained candidates](#initial-options). The [first experiment](#first-options) leaves sixty-two, and the [second experiment](#second-options) leaves fifty-three. Both trial models pass validation, and the best simulator-verified target match is about zero point zero zero three two percent RMS.</Narration></Slide>
+<Slide anchor="manufacturing-handoff" title="Move from numerical evidence to a wafer study">
+<Procedure><Task anchor="metrology" title="Measure independent wafer properties" text="Use thickness and mobility metrology to constrain calibration."/>
+<Task anchor="process-map" title="Map candidates to process controls" text="A process engineer relates material targets to a feasible recipe."/>
+<Task anchor="pilot-run" title="Run a controlled pilot" text="Compare measured response, uniformity and yield against a baseline."/>
+</Procedure><Callout anchor="synthetic-scope" look="warning" title="Evidence scope">The demonstration uses synthetic curves; measured fabrication benefit remains open.</Callout>
+<Narration lang="en-US">[The fabrication handoff](#manufacturing-handoff) needs [independent wafer measurements](#metrology) because doping and mobility can explain similar curves. [Map material candidates to process controls](#process-map), then [run a controlled pilot](#pilot-run). Which measurement would help separate doping from mobility? [This demonstration uses synthetic evidence](#synthetic-scope), so it establishes the workflow before measured yield improvement.</Narration></Slide>
+<Slide anchor="summary" title="Screen, constrain, verify, then fabricate">
+<Bullets><Entry anchor="screen-summary" title="Screen with a validated surrogate" text="Explore material options inside a documented domain."/>
+<Entry anchor="constrain-summary" title="Constrain unknown wafer properties" text="Combine current curves with independent metrology."/>
+<Entry anchor="verify-summary" title="Verify each candidate" text="Keep simulator checks and a traceable experiment history."/>
+</Bullets><Narration lang="en-US">[PDetector supports fabrication planning](#summary) by [screening with a validated surrogate](#screen-summary), [constraining unknown wafer properties](#constrain-summary), and [verifying each candidate](#verify-summary). Use the saved evidence to choose the next controlled experiment. Every proposed wafer target should earn its place through verification.</Narration></Slide>
+<Followup prompt="How do I reproduce the uniform-wafer example?"/>
+<Followup prompt="Which measurements separate wafer doping from mobility?"/>

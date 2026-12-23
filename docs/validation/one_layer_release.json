@@ -1,0 +1,43 @@
+{
+  "task": "PD-WAFER-001",
+  "validated_utc": "2026-12-23T09:27:53.606984+00:00",
+  "python": "3.12.14",
+  "suite": {
+    "command": "python -m pdetector test",
+    "tests": 124,
+    "result": "passed",
+    "seconds": 141.024,
+    "log": "one_layer_tests.log"
+  },
+  "targeted_suite": {
+    "tests": 40,
+    "result": "passed",
+    "scope": "uniform physics, workspace API, legacy framework, localization and manifest"
+  },
+  "browser_checks": [
+    "switch five-layer to one-layer and back",
+    "preserve edited wafer thickness",
+    "Chinese labels and scientific units",
+    "accepted one-layer model inspection",
+    "load synthetic measurement and fit doping with known mobility",
+    "known mobility remains fixed after result refresh",
+    "open two-experiment campaign and review 53 retained candidates",
+    "English and Chinese project-page preview",
+    "narrated demo has 11 slides, 2:55 duration and successful playback"
+  ],
+  "artifact_protection": "Interactive continuation copies the delivered campaign into the user workspace.",
+  "page_checks": {
+    "local_assets_links_anchors": "passed",
+    "evidence_values_match": "passed"
+  },
+  "source_sha256": {
+    "pdetector/app.js": "3e0883caa12608abc5f2a473d1b3865496c3114aea5adfb81b146d64027131b0",
+    "pdetector/server.py": "9bd27b15ee4bff98d6b65fe0a6669e566911c32d341c4e396c59448e9c547d6f",
+    "pdetector/workspaces.py": "c55ef3a075392c5f1ed3f02e97a8f464cc8d071d89f3dbeb79240f52d5216537",
+    "pdetector/one_layer.py": "a31b2cee5f45ebd006a4575fcd0f9f71e07ffd9ad61c72c0e99c61f411a289be",
+    "pdetector/test_one_layer.py": "6ffbf2da12053287c57db41369cb8899f434d28e60a75fe952e5461a302143cd"
+  },
+  "evidence": "../../pdetector/results/one_layer/acceptance.json",
+  "video": "https://splain.it/x/x42789c",
+  "limits": "Ideal uniform InP and synthetic experiments; measured fabrication benefit remains open"
+}

@@ -1,0 +1,215 @@
+[
+  {
+    "member": 0,
+    "physics_loss_before": 1.7827896132731355e-12,
+    "physics_loss_after": 1.406079377914385e-12,
+    "balanced_weight": null,
+    "collocation_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        24,
+        5
+      ]
+    ],
+    "history": [
+      {
+        "step": 0,
+        "data_loss": 3.0532768024566374e-07,
+        "physics_loss": 1.7219720022338894e-12,
+        "gradient_norm": 0.0014556950067930823,
+        "poisson": 2.4644612987717095e-13,
+        "electron": 2.3322667744616543e-13,
+        "hole": 2.3394190890367255e-13,
+        "heat": 0.0,
+        "boundary": 7.084260328768041e-12,
+        "current_consistency": 1.2671625742352893e-11
+      },
+      {
+        "step": 10,
+        "data_loss": 2.973489067786577e-07,
+        "physics_loss": 4.071743028324186e-12,
+        "gradient_norm": 0.0024392320663254425,
+        "poisson": 6.000768361747468e-13,
+        "electron": 5.539585617380376e-13,
+        "hole": 5.593575890515455e-13,
+        "heat": 0.0,
+        "boundary": 1.6826491285241762e-11,
+        "current_consistency": 2.7809652453475076e-11
+      },
+      {
+        "step": 19,
+        "data_loss": 2.909411864254752e-07,
+        "physics_loss": 2.4978885532324873e-12,
+        "gradient_norm": 0.0010381762075601644,
+        "poisson": 3.855433414455983e-13,
+        "electron": 3.6486075296573356e-13,
+        "hole": 3.671639394501671e-13,
+        "heat": 0.0,
+        "boundary": 1.1082645384906866e-11,
+        "current_consistency": 1.967467785738973e-13
+      }
+    ],
+    "budget_polish_closures": 0
+  },
+  {
+    "member": 1,
+    "physics_loss_before": 1.1663520481360524e-12,
+    "physics_loss_after": 6.863726932661321e-13,
+    "balanced_weight": null,
+    "collocation_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        24,
+        5
+      ]
+    ],
+    "history": [
+      {
+        "step": 0,
+        "data_loss": 3.3194754881806697e-07,
+        "physics_loss": 4.1431853957688236e-13,
+        "gradient_norm": 0.0014019656950889166,
+        "poisson": 6.368245499920159e-14,
+        "electron": 6.026604671324455e-14,
+        "hole": 6.042224335250819e-14,
+        "heat": 0.0,
+        "boundary": 1.8305811730755675e-12,
+        "current_consistency": 2.1096186955302207e-13
+      },
+      {
+        "step": 10,
+        "data_loss": 3.238998487508847e-07,
+        "physics_loss": 1.12718070389566e-13,
+        "gradient_norm": 0.002387232463024146,
+        "poisson": 5.009984827665476e-15,
+        "electron": 4.6249158641816335e-15,
+        "hole": 5.0952004677917554e-15,
+        "heat": 0.0,
+        "boundary": 1.4048181782577527e-13,
+        "current_consistency": 8.093918153450122e-12
+      },
+      {
+        "step": 19,
+        "data_loss": 3.1827355603298287e-07,
+        "physics_loss": 3.241673005438585e-13,
+        "gradient_norm": 0.0015704931269156228,
+        "poisson": 4.7041060209828695e-14,
+        "electron": 4.4517469921637445e-14,
+        "hole": 4.453562895827037e-14,
+        "heat": 0.0,
+        "boundary": 1.3522181554289235e-12,
+        "current_consistency": 1.970012968563966e-12
+      }
+    ],
+    "budget_polish_closures": 0
+  },
+  {
+    "member": 2,
+    "physics_loss_before": 8.109307836056176e-13,
+    "physics_loss_after": 3.3887483785181567e-13,
+    "balanced_weight": null,
+    "collocation_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        24,
+        5
+      ]
+    ],
+    "history": [
+      {
+        "step": 0,
+        "data_loss": 3.8487962602227025e-07,
+        "physics_loss": 4.0489513696717693e-13,
+        "gradient_norm": 0.0009662299404354091,
+        "poisson": 6.015516169507401e-14,
+        "electron": 5.692830239574484e-14,
+        "hole": 5.707296664135083e-14,
+        "heat": 0.0,
+        "boundary": 1.7291971818950839e-12,
+        "current_consistency": 1.5516592905117742e-12
+      },
+      {
+        "step": 10,
+        "data_loss": 3.757722593846102e-07,
+        "physics_loss": 4.8935590090569155e-14,
+        "gradient_norm": 0.002352314996210379,
+        "poisson": 6.571589689533024e-16,
+        "electron": 6.06708047790904e-16,
+        "hole": 1.4323307085824418e-15,
+        "heat": 0.0,
+        "boundary": 1.842875720285259e-14,
+        "current_consistency": 4.457578921866697e-12
+      },
+      {
+        "step": 19,
+        "data_loss": 3.6768019844567914e-07,
+        "physics_loss": 6.349588807752779e-13,
+        "gradient_norm": 0.0016998687665154442,
+        "poisson": 8.966131365869717e-14,
+        "electron": 8.485163592006695e-14,
+        "hole": 8.485511369779851e-14,
+        "heat": 0.0,
+        "boundary": 2.577368440248373e-12,
+        "current_consistency": 5.464317690646269e-12
+      }
+    ],
+    "budget_polish_closures": 0
+  }
+]

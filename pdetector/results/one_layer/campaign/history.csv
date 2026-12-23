@@ -1,0 +1,3 @@
+iteration,best_observed_rms,tested_rms,retained_count,model_version,update_accepted
+1,3.203072399565983e-05,3.203072399565983e-05,62,2,True
+2,3.203072399565983e-05,0.018037154288369172,53,3,True

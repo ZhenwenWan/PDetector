@@ -26,12 +26,12 @@ def main(argv=None):
     s.add_parser('test');s.add_parser('test-all');va=s.add_parser('validate');va.add_argument('--fresh',action='store_true');s.add_parser('report')
     args=p.parse_args(argv);progress=lambda m:print(m,flush=True)
     try:
-        from .config import load
+        from .workspaces import load
         from .exports import export_curve,report
         if args.command=='serve':
             from .server import serve;serve(args.port,not args.no_browser)
         elif args.command=='solve':
-            from .physics import solve_curve
+            from .workspaces import solve_curve
             r=solve_curve(load(args.config),progress);print(export_curve(r,args.output));return 2 if any(p['status']=='nonconverged' for p in r['points']) else 0
         elif args.command=='dataset':
             from .dataset import generate

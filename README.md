@@ -4,7 +4,7 @@
 
 [English project page](https://zhenwenwan.github.io/Pages/Projects/PDetector/index.html) · [中文项目介绍](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html) · [English guide](docs/User_Guide_EN.md) · [中文指南](docs/User_Guide_CN.md) · [English report](output/pdf/PDetector_Framework_Implementation_Report.pdf) · [中文实现报告](output/pdf/PDetector_Framework_Implementation_Report_CN.pdf)
 
-PDetector connects a **simulator**, **physics-informed neural surrogate**, **calibrator**, and **inverse designer**. The current prototype represents a one-dimensional five-layer all-InP photodetector. Simulator-generated experiments close the loop between proposed design options and accepted model updates.
+PDetector connects a **simulator**, **physics-informed neural surrogate**, **calibrator**, and **inverse designer**. The sidebar selects either a one-dimensional five-layer all-InP photodetector or a one-layer uniform InP wafer photoconductor. Simulator-generated experiments close the loop between proposed design options and accepted model updates.
 
 ![Closed-loop PDetector workflow](docs/assets/overview.svg)
 
@@ -83,11 +83,19 @@ To install or repair dependencies without starting the app, run
 
 On Linux/macOS, create and activate a Python 3.12 virtual environment, install the same requirements, then run `python -m pdetector serve`. Open http://127.0.0.1:8766. The public website is documentation; the numerical Python app runs on your computer.
 
+## One-layer wafer workspace
+
+Choose **Material workspace → One-layer wafer** in the sidebar. Simulator, Surrogate, Calibrator and Inverse Designer share a uniform, n-type or p-type InP slab with two ohmic contacts. Wafer thickness, doping, mobility and lifetime are explicit inputs. Cases, models, learning data and campaign history are scoped to the selected workspace; switching retains edited session inputs.
+
+The delivered 25/6/6 whole-device demonstration passes the original 2% RMS / 5% maximum acceptance limits. Validation worst RMS is **0.00809%**, and the frozen test worst RMS is **0.0056%** for the base model. Calibration rechecks the fitted doping with physics; two feedback experiments narrow the heuristic candidate pool **116 → 62 → 53**. These are simulator-generated results for a narrow ideal-material domain. Measured yield, process recipes and fabrication savings remain open.
+
+Read the [detailed task, acceptance evidence and fabrication handoff](docs/One_Layer_Workspace.md), inspect the [machine-readable wafer results](pdetector/results/one_layer/acceptance.json), or watch the [2:55 narrated wafer demo](https://splain.it/x/x42789c). Reproduce in a new directory with `python -m pdetector.wafer_demo --output pdetector/workspace/wafer-reproduction`.
+
 ## Four connected components
 
 | Component | Workflow |
 | --- | --- |
-| Simulator | Configure all five layers and operating conditions; solve the coupled native physics; visualize I-V and depth profiles; export evidence. |
+| Simulator | Configure the selected structure and operating conditions; solve the coupled native physics; visualize I-V and depth profiles; export evidence. |
 | Surrogate | Generate whole-device data splits; train a discrete PINN ensemble; inspect held-out errors and losses; verify cases; import/export numeric models. |
 | Calibrator | Supply measured I-V and known options; fit selected unknown trained options; inspect local identifiability and uncertainty; recheck with physics. |
 | Inverse designer | Supply target I-V and bounds; propose and independently simulate experiments; assimilate evidence; retain only validated model updates; narrow a persistent candidate pool. |
@@ -99,7 +107,7 @@ On Linux/macOS, create and activate a Python 3.12 virtual environment, install t
 - Fresh 8-device benchmark: **289.9x** aggregate speedup including model loading, excluding data generation, training and exports.
 - Model-based calibration recovers hidden ionization scale 1.045 as 1.03429 with the n-layer thickness known; physics recheck differs from the synthetic measurement by 1.044% RMS.
 - Three independent inverse-design simulator experiments; best verified target match **0.101% RMS**; retained candidates 266 initially, then 220, 211 and 209. One model update accepted and two rejected.
-- **112 regression tests** cover the 48 original checks, Round 1, bilingual UI, first-run setup and automatic updates. See [acceptance audit](pdetector/results/ACCEPTANCE.md), [machine-readable evidence](pdetector/results/validation/acceptance.json), and [training/model bundle](pdetector/results/pinn/).
+- **124 regression tests** cover the 48 original checks, Round 1, bilingual UI, first-run setup and automatic updates. See [acceptance audit](pdetector/results/ACCEPTANCE.md), [machine-readable evidence](pdetector/results/validation/acceptance.json), and [training/model bundle](pdetector/results/pinn/).
 
 The delivered PINN varies n-layer thickness 1.1–1.3 um and ionization scale 0.9–1.1, at 0,20,40,60,70,75,80,85 V. Other inputs remain fixed. Predictions outside that scope fall back to physics. Calibration and inverse design require a compatible accepted model.
 
@@ -119,7 +127,7 @@ This is a numerical prototype, with simulator-generated experiments rather than 
 
 ## 中文简介
 
-PDetector 是面向光电探测器的闭环建模、设计与优化浏览器框架，包含仿真器、物理信息神经网络代理、校准器和逆向设计器。当前仅针对一维五层全 InP 原型。代理模型预测候选设计，原生仿真器独立产生实验 I-V 曲线；新增证据用于更新代理，只有通过留出验证的版本才能启用。详见[中文项目页](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html)和[中文用户指南](docs/User_Guide_CN.md)。
+PDetector 是面向光电探测器的闭环建模、设计与优化浏览器框架，包含仿真器、物理信息神经网络代理、校准器和逆向设计器。侧栏可在一维五层全 InP 探测器与单层均匀 InP 晶圆光电导体之间切换。四个工具均支持单层材料，工作区数据分别保留。详见[单层晶圆任务与验证记录](docs/One_Layer_Workspace.md)。代理模型预测候选设计，原生仿真器独立产生实验 I-V 曲线；新增证据用于更新代理，只有通过留出验证的版本才能启用。详见[中文项目页](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html)和[中文用户指南](docs/User_Guide_CN.md)。
 
 侧栏“语言”可切换 English / 中文，并保留编辑中的输入和图表选项。main 分支提供 112 项回归测试和 Round 1 的完整数值证据。新的 24 个试验模型均未通过既定验证门限，因此未替换已接受模型。
 

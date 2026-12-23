@@ -8,8 +8,8 @@ import numpy as np
 from scipy.optimize import minimize
 from scipy.stats import qmc
 from simulator.export import write_json
-from .config import validate,case_at
-from .physics import solve_curve,currents,fingerprint
+from .workspaces import validate,case_at
+from .workspaces import solve_curve,currents,fingerprint
 from .pinn import load,update,errors
 
 REPO=Path(__file__).resolve().parents[1]
@@ -54,7 +54,7 @@ def create(spec,model_path,output,pool_size=768):
     state={'format':1,'framework':'PDetector','created_utc':datetime.now(timezone.utc).isoformat(),
         'base_config':c,'target':{'voltages_V':c['voltages_V'],'current_A':y.tolist(),'rms_tolerance':tolerance},
         'options':options,'model_path':portable(model_path),'initial_model_path':portable(model_path),
-        'solver_fingerprint':fingerprint(),'pool':candidates,'experiments':[],'history':[],
+        'solver_fingerprint':fingerprint(c),'pool':candidates,'experiments':[],'history':[],
         'status':'ready','uncertainty_scope':'Heuristic search envelope, not confidence or infeasibility proof',
         'observation_definition':'Experimental curves are independent simulator solves driven by a design-option set'}
     state['initial_summary']=analyze(state,model)[0]
@@ -85,7 +85,7 @@ def analyze(state,model):
 def step(campaign_path,progress=print,proposed_design=None):
     path=Path(campaign_path);out=path.parent
     state=json.loads(path.read_text());model=load(resolve_model(state['model_path']))
-    if state['solver_fingerprint']!=fingerprint():raise ValueError('Campaign physics is stale; start from a regenerated model')
+    if state['solver_fingerprint']!=fingerprint(state.get('base_config')):raise ValueError('Campaign physics is stale; start from a regenerated model')
     if state.get('pending_update'):
         return finish_update(state,model,path,progress)
     summary,mean,std,error,margin,retained,distance=analyze(state,model)
@@ -164,7 +164,7 @@ def ingest(campaign_path,curve,progress=print):
     """Use an existing simulator-generated I-V experiment without solving again."""
     path=Path(campaign_path);state=json.loads(path.read_text());model=load(resolve_model(state['model_path']))
     if state.get('pending_update'):raise ValueError('Finish the pending model update first')
-    if curve.get('engine')!='physics' or curve.get('solver_fingerprint')!=fingerprint():
+    if curve.get('engine')!='physics' or curve.get('solver_fingerprint')!=fingerprint(curve.get('config',{})):
         raise ValueError('Import a current PDetector simulator result, including its profiles')
     c=validate(curve['config']);reason=model.guard(c)
     if reason:raise ValueError(reason)
