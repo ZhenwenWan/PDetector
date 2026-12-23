@@ -13,8 +13,8 @@
       "text_sha256": "f550b8bf620b8e1375e35afe9cad29015515e00edd5071b3c59b3ddce008cc4a"
     },
     "README.md": {
-      "sha256": "0f144a4710e15a56c72a59442043deeab4328acd82d6e3df5d6e50b0e1f948ba",
-      "text_sha256": "0f144a4710e15a56c72a59442043deeab4328acd82d6e3df5d6e50b0e1f948ba"
+      "sha256": "7798c7baaced8cf488dfcca053dd45d5ab18afe1c98f0ce1ad973a843e8c0d94",
+      "text_sha256": "7798c7baaced8cf488dfcca053dd45d5ab18afe1c98f0ce1ad973a843e8c0d94"
     },
     "apd1dsolver/README.md": {
       "sha256": "f4e397265f5484193beeda0fd21163f16f4a3638772059bc5d1e8e810b6a3b2f",
@@ -53,8 +53,8 @@
       "text_sha256": "0b341ae6ce401b24679754504cb1ca39ec50695c552276e655c517560b3b37fc"
     },
     "docs/One_Layer_Workspace.md": {
-      "sha256": "bac557ee62c33ccb82f35f9557342684e4dd5ddd426eab4a2698f0f929e1bfdd",
-      "text_sha256": "bac557ee62c33ccb82f35f9557342684e4dd5ddd426eab4a2698f0f929e1bfdd"
+      "sha256": "b90521a4256e55b6d1147ba5614a3d65afa4807b52c29dc85eccc1f1ef5f19c1",
+      "text_sha256": "b90521a4256e55b6d1147ba5614a3d65afa4807b52c29dc85eccc1f1ef5f19c1"
     },
     "docs/Updating.md": {
       "sha256": "c8c867ec48ac89c0c15ba327014f78042c0788d1cd723670588431507f76011f",
@@ -89,9 +89,41 @@
       "sha256": "1b0455b9191569dc2d0b5e62a72c2ee154ded9dea759ebc063449b903c124abf",
       "text_sha256": "1b0455b9191569dc2d0b5e62a72c2ee154ded9dea759ebc063449b903c124abf"
     },
+    "docs/wafer-demo-cn/PDetector_CN.srt": {
+      "sha256": "69201b3772f9afe0d241ef57c30040da9b409310a87b8eaa6dbbeb572a5e40d3",
+      "text_sha256": "69201b3772f9afe0d241ef57c30040da9b409310a87b8eaa6dbbeb572a5e40d3"
+    },
+    "docs/wafer-demo-cn/README.md": {
+      "sha256": "5a43dd52a0a01019bdc45158ccdd5c586d658818d1a383dddc82e1243639d04d",
+      "text_sha256": "5a43dd52a0a01019bdc45158ccdd5c586d658818d1a383dddc82e1243639d04d"
+    },
+    "docs/wafer-demo-cn/SPEC.md": {
+      "sha256": "097bb180321bcf2da25638d759f7af9c0440dc2896fbaa7391580144f6b88695",
+      "text_sha256": "097bb180321bcf2da25638d759f7af9c0440dc2896fbaa7391580144f6b88695"
+    },
+    "docs/wafer-demo-cn/STORYBOARD.md": {
+      "sha256": "9eba717d6febbfe32b738dcc01470bbcc59a918c0c626e8e60e6c795e245a152",
+      "text_sha256": "9eba717d6febbfe32b738dcc01470bbcc59a918c0c626e8e60e6c795e245a152"
+    },
+    "docs/wafer-demo-cn/cues.json": {
+      "sha256": "56186ffd73403a173674fc884f3fa4cb70b04dd945d9525e3c363305779b1189",
+      "text_sha256": "56186ffd73403a173674fc884f3fa4cb70b04dd945d9525e3c363305779b1189"
+    },
+    "docs/wafer-demo-cn/data.json": {
+      "sha256": "593f06e3cc002bc46b9880475ef134d0239224a3248c0a868133fd783af22cb7",
+      "text_sha256": "593f06e3cc002bc46b9880475ef134d0239224a3248c0a868133fd783af22cb7"
+    },
+    "docs/wafer-demo-cn/evidence-summary.json": {
+      "sha256": "828061366658a8fbafbff5c69a9aadf8cfb9dc67f0b462ff0541a08672225494",
+      "text_sha256": "828061366658a8fbafbff5c69a9aadf8cfb9dc67f0b462ff0541a08672225494"
+    },
     "docs/wafer-demo.xml": {
       "sha256": "4a13b85c657fab5467f9fe5a70eee5584bd3610dacc7ee64e198cba1a24d2d36",
       "text_sha256": "4a13b85c657fab5467f9fe5a70eee5584bd3610dacc7ee64e198cba1a24d2d36"
+    },
+    "examples/wafer_video_demo.py": {
+      "sha256": "f9210ad4473e1047eac99c7391bab056be011bc479f871e7432d178de789f1bb",
+      "text_sha256": "f9210ad4473e1047eac99c7391bab056be011bc479f871e7432d178de789f1bb"
     },
     "fvm_carriers_1d/MIGRATION.md": {
       "sha256": "cd72576c7dff16b76a67452fa84d50a7013a1d69d0c542da69d7bc6aedc52a2c",

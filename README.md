@@ -89,7 +89,7 @@ Choose **Material workspace → One-layer wafer** in the sidebar. Simulator, Sur
 
 The delivered 25/6/6 whole-device demonstration passes the original 2% RMS / 5% maximum acceptance limits. Validation worst RMS is **0.00809%**, and the frozen test worst RMS is **0.0056%** for the base model. Calibration rechecks the fitted doping with physics; two feedback experiments narrow the heuristic candidate pool **116 → 62 → 53**. These are simulator-generated results for a narrow ideal-material domain. Measured yield, process recipes and fabrication savings remain open.
 
-Read the [detailed task, acceptance evidence and fabrication handoff](docs/One_Layer_Workspace.md), inspect the [machine-readable wafer results](pdetector/results/one_layer/acceptance.json), or watch the [2:55 narrated wafer demo](https://splain.it/x/x42789c). Reproduce in a new directory with `python -m pdetector.wafer_demo --output pdetector/workspace/wafer-reproduction`.
+Read the [detailed task, acceptance evidence and fabrication handoff](docs/One_Layer_Workspace.md), inspect the [machine-readable wafer results](pdetector/results/one_layer/acceptance.json), or watch the [3:56 Chinese immersive wafer demo](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html#wafer-film). Reproduce in a new directory with `python -m pdetector.wafer_demo --output pdetector/workspace/wafer-reproduction`.
 
 ## Four connected components
 
@@ -134,3 +134,5 @@ PDetector 是面向光电探测器的闭环建模、设计与优化浏览器框�
 安装新版启动器后，运行 `.\run_PDetector.ps1` 会先检查 GitHub 的 main 分支，安装更新后启动应用；ZIP 和 Git 安装均支持。保存的工作和虚拟环境会保留，本地源码修改会阻止自动更新。断网时启动已安装的版本；可用 `--offline` 跳过更新检查，用 `update` 仅更新而不启动。请先按 Ctrl+C 停止旧服务，再重新运行命令。
 
 Windows 首次运行 `.\run_PDetector.ps1` 时会自动创建 `.venv` 并安装依赖（包括 CPU PyTorch），请等待安装完成。ZIP 不含虚拟环境。可用 `.\run_PDetector.ps1 setup` 单独安装或修复依赖。
+
+The [Chinese immersive demo record](docs/wafer-demo-cn/README.md) documents a separate electrothermal two-factor training domain, two-unknown calibration, and eight noisy feedback experiments. Its results are distinct from the original narrow-domain acceptance figures above.

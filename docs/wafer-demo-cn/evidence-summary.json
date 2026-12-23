@@ -1,0 +1,35 @@
+{
+  "factor_scans": 8,
+  "states": 3,
+  "final_validation_worst_rms": 0.002970520986429559,
+  "calibration_unknowns": [
+    "doping_cm3",
+    "mobility_scale"
+  ],
+  "calibration_rank": 2,
+  "calibration_physics_rms": 0.00734060548725176,
+  "all_confidence_regions_inside_viewing_window": true,
+  "experiments": 8,
+  "pairs": 33,
+  "historical_best_noisy_rms": 0.00622783690090293,
+  "realized_noise_z_mean": 0.1828342563153564,
+  "realized_noise_z_std": 1.0489653976020346,
+  "test_accessed_once": true,
+  "source_data_sha256": "9c249a90080ac55ba76687115063ff35d10ec6514c7159987513f8fd7ba776c2",
+  "media": {
+    "duration_seconds": 236.0,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "video_frames": 7080,
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "chapter_count": 5,
+    "full_file_decode": "passed, no FFmpeg errors",
+    "sha256": "e97fd618f2791a0a2e32629bc94168b5283571e525c74b30c257dc7f7226eae1",
+    "bytes": 49711895
+  },
+  "public_data_sha256": "593f06e3cc002bc46b9880475ef134d0239224a3248c0a868133fd783af22cb7"
+}

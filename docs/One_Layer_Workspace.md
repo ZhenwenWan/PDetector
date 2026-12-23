@@ -86,7 +86,8 @@ Important artifacts:
 - [Dataset manifest](../pdetector/results/one_layer/dataset/dataset.json), [model metadata](../pdetector/results/one_layer/model/metadata.json) and numeric [model bundle](../pdetector/results/one_layer/model/model.zip).
 - [Synthetic measurement](../pdetector/results/one_layer/measurement.json), [calibration report](../pdetector/results/one_layer/calibration/report.html) and [verification report](../pdetector/results/one_layer/verification/report.html).
 - [Campaign](../pdetector/results/one_layer/campaign/campaign.json), [history](../pdetector/results/one_layer/campaign/history.csv), and [frozen final report](../pdetector/results/one_layer/final/FINAL.md).
-- [Narrated demo, approximately 2 minutes 55 seconds](https://splain.it/x/x42789c), with [editable narration/visual source](wafer-demo.xml). It includes an actual application screenshot and a plot generated from the calibration data.
+- [Current Chinese immersive demo, 3 minutes 56 seconds](https://zhenwenwan.github.io/Pages/Projects/PDetector/index_CN.html#wafer-film): eight material scans, real surrogate states, exactly two unknowns from one noisy I–V, and eight noisy design-feedback experiments. [Detailed record and reproduction](wafer-demo-cn/README.md). This separate, broader electrothermal demonstration does not overwrite the original baseline results above.
+- The earlier [English narrated overview](https://splain.it/x/x42789c) and [editable source](wafer-demo.xml) remain archived.
 
 ## Project management review
 
