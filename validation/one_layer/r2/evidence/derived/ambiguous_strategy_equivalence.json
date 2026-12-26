@@ -1,0 +1,16 @@
+[
+  {
+    "version": "R1",
+    "all_updates_rejected": true,
+    "max_measured_current_difference_A": 3.175919542543898e-13,
+    "byte_identical_observations": false,
+    "scope": "No learned bias updates; small optimizer-start floating-point differences need not be byte-identical."
+  },
+  {
+    "version": "R2",
+    "all_updates_rejected": true,
+    "max_measured_current_difference_A": 3.175919542543898e-13,
+    "byte_identical_observations": false,
+    "scope": "No learned bias updates; small optimizer-start floating-point differences need not be byte-identical."
+  }
+]

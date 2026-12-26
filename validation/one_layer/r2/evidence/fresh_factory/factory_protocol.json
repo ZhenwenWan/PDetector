@@ -1,0 +1,59 @@
+{
+  "scenarios": [
+    {
+      "id": "noncanceling_261328",
+      "seed": 261328,
+      "target_values": [
+        102300000000000.0,
+        1.017
+      ],
+      "noise": 0.005,
+      "material_measurement": true,
+      "bias_unit": [
+        -0.12,
+        -0.14
+      ],
+      "drift_unit": [
+        -0.003,
+        -0.002
+      ],
+      "scatter_unit": [
+        0.012,
+        0.015
+      ]
+    },
+    {
+      "id": "noncanceling_261329",
+      "seed": 261329,
+      "target_values": [
+        102300000000000.0,
+        1.017
+      ],
+      "noise": 0.005,
+      "material_measurement": true,
+      "bias_unit": [
+        -0.12,
+        -0.14
+      ],
+      "drift_unit": [
+        -0.003,
+        -0.002
+      ],
+      "scatter_unit": [
+        0.012,
+        0.015
+      ]
+    }
+  ],
+  "strategies": [
+    "feedback",
+    "no_feedback",
+    "random",
+    "oracle_bias"
+  ],
+  "budget": 6,
+  "random_design_seed": "factory seed + 72",
+  "matching": "same first design and exogenous per-round draws",
+  "measurement_plan": "Known declared relative noise and 1e-10 A floor; not hidden realized material",
+  "oracle_scope": "Validation-only mean-bias oracle after the common first design; no scatter/noise foreknowledge; privileged benchmark, not an available app policy"
+}

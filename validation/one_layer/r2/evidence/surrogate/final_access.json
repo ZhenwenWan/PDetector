@@ -1,0 +1,7 @@
+{
+  "seed": 261327,
+  "registered_protocol_sha256": "f739e7967da31b8010dcd7af2454f01ce5d2d768a1842d97ef48131f3a703efe",
+  "model_sha256": "a717fd538dda0bc01d7e45d38709a51141d87eeced11c87102094249d3e799f2",
+  "configs_sha256": "e0d8162a88fad65145c48fad40a8f1015622d424098417d317caebc194d74681",
+  "role": "Diagnostic only; no production selection/tuning"
+}

@@ -1,0 +1,42 @@
+{
+  "proposal_id": "proposal-003",
+  "experiment_id": "noncanceling_261328-oracle_bias-3",
+  "provenance": {
+    "kind": "synthetic_measurement",
+    "source_id": "held-out-factory-261328-r3"
+  },
+  "voltages_V": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "current_A": [
+    1.5288127202217563e-10,
+    -2.5896353755324622e-05,
+    -5.158150765896874e-05,
+    -7.596206529746377e-05,
+    -9.997412722745572e-05,
+    -0.00012228553040235325
+  ],
+  "sigma_A": [
+    1e-10,
+    1.292436756443637e-07,
+    2.5636293822971456e-07,
+    3.7943053032719397e-07,
+    4.968177187287039e-07,
+    6.072838751855897e-07
+  ],
+  "conditions": {
+    "ambient_K": 300.0,
+    "wavelength_nm": 650.0
+  },
+  "material_measurements": {
+    "mobility_scale": {
+      "value": 1.0107289018659302,
+      "sigma": 0.002
+    }
+  }
+}

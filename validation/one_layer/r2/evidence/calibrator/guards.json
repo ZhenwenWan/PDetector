@@ -1,0 +1,20 @@
+[
+  {
+    "input": "ambient_K",
+    "value": 301,
+    "reason": "Calibration needs a compatible validated model: A fixed design, material or operating condition differs from training",
+    "rejected": true
+  },
+  {
+    "input": "wavelength_nm",
+    "value": 651,
+    "reason": "Calibration needs a compatible validated model: A fixed design, material or operating condition differs from training",
+    "rejected": true
+  },
+  {
+    "input": "unknown",
+    "value": "thickness_um",
+    "reason": "Unknown is outside the trained model feature set: thickness_um",
+    "rejected": true
+  }
+]

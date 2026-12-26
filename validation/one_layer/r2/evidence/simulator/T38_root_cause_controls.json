@@ -1,0 +1,197 @@
+{
+  "scope": "Post-failure exploratory controls, not preregistered acceptance cases; frozen numerical source unchanged",
+  "interpretation": "Large optical forcing and extremely small equilibrium minority carriers cause finite-difference sensitivity cancellation at initialization. Dark and lower-doping controls converge; isothermal control still fails. This is a numerical initialization/conditioning limitation, not evidence that no physical solution exists.",
+  "disposition": "Retain failed T38; outside demonstrated applicability. Production recovery requires a separate fingerprinted solver/setup revision and requalification, beyond the frozen-core R2 scope.",
+  "controls": [
+    {
+      "control": "registered",
+      "change_from_registered": {},
+      "status": "ConvergenceError",
+      "details": {
+        "reason": "Singular coupled Jacobian"
+      },
+      "initial_jacobian": {
+        "max_hole_residual": 1536.7306430716017,
+        "zero_hole_equations_in_own_log_carrier_block": 2,
+        "hole_equations": 79,
+        "initial_structural_rank": 324,
+        "unknowns": 324,
+        "initial_minority_density_m3": 16900.00000000005
+      },
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1536.7306430716017,
+          "l2": 1819.291215589755
+        }
+      ]
+    },
+    {
+      "control": "dark_control",
+      "change_from_registered": {
+        "optical_power_W": 0
+      },
+      "status": "converged",
+      "details": {
+        "peak_K": 300.0,
+        "residual": 1.0390752160991386e-15
+      },
+      "initial_jacobian": {
+        "max_hole_residual": 0.0,
+        "zero_hole_equations_in_own_log_carrier_block": 0,
+        "hole_equations": 79,
+        "initial_structural_rank": 324,
+        "unknowns": 324,
+        "initial_minority_density_m3": 16900.00000000005
+      },
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1.0390752160991386e-15,
+          "l2": 9.320527285655476e-15
+        }
+      ]
+    },
+    {
+      "control": "lower_doping_control",
+      "change_from_registered": {
+        "doping_cm3": 1000000000000000.0
+      },
+      "status": "converged",
+      "details": {
+        "peak_K": 300.00000759431384,
+        "residual": 4.166705798387292e-12
+      },
+      "initial_jacobian": {
+        "max_hole_residual": 1536.7306430716017,
+        "zero_hole_equations_in_own_log_carrier_block": 0,
+        "hole_equations": 79,
+        "initial_structural_rank": 324,
+        "unknowns": 324,
+        "initial_minority_density_m3": 169000.0000000001
+      },
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1536.7306430716017,
+          "l2": 1819.291215589755
+        },
+        {
+          "iteration": 1,
+          "residual": 1536.7306430872109,
+          "l2": 1819.291215563281
+        },
+        {
+          "iteration": 2,
+          "residual": 1536.7306426983266,
+          "l2": 1819.291215257034
+        },
+        {
+          "iteration": 3,
+          "residual": 1536.7306432000164,
+          "l2": 1819.2912132691542
+        },
+        {
+          "iteration": 4,
+          "residual": 1536.730619011167,
+          "l2": 1819.2911935723694
+        },
+        {
+          "iteration": 5,
+          "residual": 1536.7306227369932,
+          "l2": 1819.2910508913085
+        },
+        {
+          "iteration": 6,
+          "residual": 1536.7291078994135,
+          "l2": 1819.2897838609877
+        },
+        {
+          "iteration": 7,
+          "residual": 1536.7279529754574,
+          "l2": 1819.2796754388216
+        },
+        {
+          "iteration": 8,
+          "residual": 1536.6326025778503,
+          "l2": 1819.1982060759547
+        },
+        {
+          "iteration": 9,
+          "residual": 1536.476499238275,
+          "l2": 1818.4758231298986
+        },
+        {
+          "iteration": 10,
+          "residual": 1530.5163431249248,
+          "l2": 1813.2858444182011
+        },
+        {
+          "iteration": 11,
+          "residual": 1514.3072412275699,
+          "l2": 1760.6075634246906
+        },
+        {
+          "iteration": 12,
+          "residual": 1138.4514275502283,
+          "l2": 1488.8041848096323
+        },
+        {
+          "iteration": 13,
+          "residual": 665.8031186393682,
+          "l2": 724.1519757081584
+        },
+        {
+          "iteration": 14,
+          "residual": 213.67939078811895,
+          "l2": 278.0862805252156
+        },
+        {
+          "iteration": 15,
+          "residual": 11.31730523118079,
+          "l2": 15.743174554092974
+        },
+        {
+          "iteration": 16,
+          "residual": 0.05514526733316225,
+          "l2": 0.06558962663326011
+        },
+        {
+          "iteration": 17,
+          "residual": 7.82653822606559e-07,
+          "l2": 9.72863819684888e-07
+        },
+        {
+          "iteration": 18,
+          "residual": 4.166705798387292e-12,
+          "l2": 6.982713369175724e-12
+        }
+      ]
+    },
+    {
+      "control": "isothermal_control",
+      "change_from_registered": {
+        "isothermal": true
+      },
+      "status": "ConvergenceError",
+      "details": {
+        "reason": "Singular coupled Jacobian"
+      },
+      "initial_jacobian": {
+        "max_hole_residual": 1536.7306430716017,
+        "zero_hole_equations_in_own_log_carrier_block": 2,
+        "hole_equations": 79,
+        "initial_structural_rank": 324,
+        "unknowns": 324,
+        "initial_minority_density_m3": 16900.00000000005
+      },
+      "iterations": [
+        {
+          "iteration": 0,
+          "residual": 1536.7306430716017,
+          "l2": 1819.291215589755
+        }
+      ]
+    }
+  ]
+}

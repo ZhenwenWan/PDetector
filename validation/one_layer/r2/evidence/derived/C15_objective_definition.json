@@ -1,0 +1,13 @@
+{
+  "case": "C15",
+  "grid": [
+    251,
+    251
+  ],
+  "sigma": "saved R2 effective_sigma_A",
+  "prior": {
+    "mean": 1.0537082525265558,
+    "sigma": 0.002
+  },
+  "threshold_scope": "Diagnostic delta-objective contours, no calibrated/global confidence claim"
+}

@@ -1,0 +1,131 @@
+{
+  "simulator": {
+    "independent_profile_points": 183,
+    "strict_max": 1.6127588385127676e-07,
+    "S33_trace_meshes": 3,
+    "supplementary_configs": 4,
+    "supplementary_mesh_runs": 10,
+    "supplementary_failures": [
+      {
+        "id": "T38",
+        "mesh": 1,
+        "biases": [
+          0.0,
+          0.1,
+          0.5,
+          1.0,
+          2.0
+        ]
+      }
+    ],
+    "dark_refinements": 2,
+    "wall_seconds": 46.86942509999972
+  },
+  "calibrator": {
+    "cases": 15,
+    "repeats": 3,
+    "guards": 3,
+    "status_counts": {
+      "identified": 11,
+      "non_unique": 4
+    },
+    "wall_seconds": 16.914459299999635
+  },
+  "surrogate": {
+    "fresh_devices": 24,
+    "seed": 261327,
+    "models": {
+      "released": {
+        "worst_rms": 8.170590399138916e-05,
+        "worst_point": 9.34320539717127e-05
+      },
+      "polynomial_only": {
+        "worst_rms": 0.00017183966472464427,
+        "worst_point": 0.00019061220707575498
+      },
+      "pure_data": {
+        "worst_rms": 7.936300787164109e-05,
+        "worst_point": 9.048204637806237e-05
+      }
+    },
+    "scope": "Preregistered diagnostic; original production model/dataset/thresholds unchanged",
+    "wall_seconds": 23.29337349999969
+  },
+  "interfaces": {
+    "seed": 261330,
+    "csv_roundtrip": true,
+    "robust_outlier_results": [
+      {
+        "case": "outlier",
+        "loss": "linear",
+        "status": "poor_fit",
+        "recovered_N": 98975849782594.95,
+        "truth_N": 101300000000000.0,
+        "relative_parameter_error": -0.022943240053356795,
+        "chi2_effective": 378.7074964351074
+      },
+      {
+        "case": "outlier",
+        "loss": "huber",
+        "status": "poor_fit",
+        "recovered_N": 100953947277183.58,
+        "truth_N": 101300000000000.0,
+        "relative_parameter_error": -0.0034161176980890273,
+        "chi2_effective": 454.1829722949151
+      },
+      {
+        "case": "outlier",
+        "loss": "soft_l1",
+        "status": "poor_fit",
+        "recovered_N": 100932316168189.8,
+        "truth_N": 101300000000000.0,
+        "relative_parameter_error": -0.003629652831295238,
+        "chi2_effective": 452.5390777065976
+      }
+    ],
+    "replicated_conditions": 2,
+    "duplicate_observation_scope": "API concatenation only; duplicate observations do not constitute independent information or new operating conditions",
+    "poor_fit_status": "poor_fit",
+    "poor_fit_reduced_chi2": 19845366.371338,
+    "wall_seconds": 11.112474099999872
+  },
+  "fabrication": {
+    "scenario_count": 3,
+    "strategy_count": 3,
+    "experiments": 54,
+    "scope": "Fixed seeded diagnostics; not a powered comparison or real-wafer validation",
+    "maximum_verification_rms": 0.00010684361363771182,
+    "maximum_verification_point": 0.0001202953039362309,
+    "wall_seconds": 189.16694430000007
+  },
+  "fresh_factory": {
+    "scenario_count": 2,
+    "strategy_count": 4,
+    "experiments": 48,
+    "scope": "Fixed seeded diagnostics; not a powered comparison or real-wafer validation",
+    "maximum_verification_rms": 9.792451429694559e-05,
+    "maximum_verification_point": 0.00010906869204537746,
+    "wall_seconds": 154.9981176000001
+  },
+  "derived": {
+    "fresh_field_devices": 24,
+    "photo_gain_cases": 12,
+    "ambiguous_checks": [
+      {
+        "version": "R1",
+        "all_updates_rejected": true,
+        "max_measured_current_difference_A": 3.175919542543898e-13,
+        "byte_identical_observations": false,
+        "scope": "No learned bias updates; small optimizer-start floating-point differences need not be byte-identical."
+      },
+      {
+        "version": "R2",
+        "all_updates_rejected": true,
+        "max_measured_current_difference_A": 3.175919542543898e-13,
+        "byte_identical_observations": false,
+        "scope": "No learned bias updates; small optimizer-start floating-point differences need not be byte-identical."
+      }
+    ],
+    "wall_seconds": 0.7882345000002715
+  }
+}

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\aw4wz\OneDrive\Documents\ChatGPT\APD\validation-worktrees\PDetector\validation\one_layer\r2\figures.py", line 294, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\aw4wz\OneDrive\Documents\ChatGPT\APD\validation-worktrees\PDetector\validation\one_layer\r2\figures.py", line 291, in main
+    methods();simulator();surrogate();calibration();fabrication();print('Figures complete',LANG,flush=True)
+                          ^^^^^^^^^^^
+  File "C:\Users\aw4wz\OneDrive\Documents\ChatGPT\APD\validation-worktrees\PDetector\validation\one_layer\r2\figures.py", line 129, in surrogate
+    r=read(R1/f"surrogate/raw/{row['id']}.json.gz");ref=currents(r['reference']);point.append(abs(np.array(r['prediction_A'])-ref)/np.maximum(abs(ref),1e-10)*100)
+                                                        ^^^^^^^^
+NameError: name 'currents' is not defined

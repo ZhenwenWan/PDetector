@@ -1,0 +1,11 @@
+R2 supplementary physics T36 1 []
+R2 supplementary physics T36 2 []
+R2 supplementary physics T36 4 []
+R2 supplementary physics T37 1 []
+R2 supplementary physics T37 2 []
+R2 supplementary physics T37 4 []
+R2 supplementary physics T38 1 [0.0, 0.1, 0.5, 1.0, 2.0]
+R2 supplementary physics T39 1 []
+R2 supplementary physics T39 2 []
+R2 supplementary physics T39 4 []
+simulator {'independent_profile_points': 183, 'strict_max': 1.6127588385127676e-07, 'S33_trace_meshes': 3, 'supplementary_configs': 4, 'supplementary_mesh_runs': 10, 'supplementary_failures': [{'id': 'T38', 'mesh': 1, 'biases': [0.0, 0.1, 0.5, 1.0, 2.0]}], 'dark_refinements': 2, 'wall_seconds': 46.86942509999972}

@@ -1,0 +1,104 @@
+[
+  {
+    "member": 0,
+    "physics_loss_before": null,
+    "physics_loss_after": null,
+    "balanced_weight": null,
+    "collocation_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        24,
+        5
+      ]
+    ],
+    "history": [],
+    "budget_polish_closures": 0
+  },
+  {
+    "member": 1,
+    "physics_loss_before": null,
+    "physics_loss_after": null,
+    "balanced_weight": null,
+    "collocation_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        24,
+        5
+      ]
+    ],
+    "history": [],
+    "budget_polish_closures": 0
+  },
+  {
+    "member": 2,
+    "physics_loss_before": null,
+    "physics_loss_after": null,
+    "balanced_weight": null,
+    "collocation_pairs": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        24,
+        3
+      ],
+      [
+        24,
+        5
+      ]
+    ],
+    "history": [],
+    "budget_polish_closures": 0
+  }
+]

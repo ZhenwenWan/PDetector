@@ -1,0 +1,80 @@
+{
+  "scenarios": [
+    {
+      "id": "principal",
+      "target_values": [
+        102300000000000.0,
+        1.017
+      ],
+      "noise": 0.005,
+      "material_measurement": true,
+      "bias_unit": [
+        0.1,
+        0.17
+      ],
+      "drift_unit": [
+        0.004,
+        -0.003
+      ],
+      "scatter_unit": [
+        0.012,
+        0.015
+      ],
+      "seed": 261228
+    },
+    {
+      "id": "opposite_drift",
+      "target_values": [
+        98100000000000.0,
+        1.032
+      ],
+      "noise": 0.01,
+      "material_measurement": true,
+      "bias_unit": [
+        -0.09,
+        0.12
+      ],
+      "drift_unit": [
+        -0.003,
+        0.004
+      ],
+      "scatter_unit": [
+        0.015,
+        0.018
+      ],
+      "seed": 261229
+    },
+    {
+      "id": "iv_only_ambiguous",
+      "target_values": [
+        101100000000000.0,
+        0.993
+      ],
+      "noise": 0.01,
+      "material_measurement": false,
+      "bias_unit": [
+        0.11,
+        -0.13
+      ],
+      "drift_unit": [
+        0.003,
+        0.004
+      ],
+      "scatter_unit": [
+        0.015,
+        0.015
+      ],
+      "seed": 261230
+    }
+  ],
+  "strategies": [
+    "feedback",
+    "no_feedback",
+    "random"
+  ],
+  "budget": 6,
+  "random_design_seed": "factory seed + 72",
+  "matching": "same first design and exogenous per-round draws",
+  "measurement_plan": "Known declared relative noise and 1e-10 A floor; not hidden realized material",
+  "oracle_scope": "Validation-only mean-bias oracle after the common first design; no scatter/noise foreknowledge; privileged benchmark, not an available app policy"
+}

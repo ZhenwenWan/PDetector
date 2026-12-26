@@ -1,0 +1,698 @@
+[
+  {
+    "id": "V01",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 1.308692856083482e-06,
+          "carrier_log10_rms": 1.5831200144476037e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0011479808646331611
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 1.276646251602287e-06,
+          "carrier_log10_rms": 1.5482841313339245e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0012849497247674256
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.175627371481248e-06,
+          "carrier_log10_rms": 3.209913819921821e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.010642719121291158
+      }
+    }
+  },
+  {
+    "id": "V02",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 8.567350113786176e-07,
+          "carrier_log10_rms": 1.092479437981867e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0020939886205585618
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 8.742344107526279e-07,
+          "carrier_log10_rms": 1.1027768305025084e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0019387854047336868
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.515795956670175e-06,
+          "carrier_log10_rms": 3.164431501260418e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0054467347294240315
+      }
+    }
+  },
+  {
+    "id": "V03",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 2.4523676526166938e-06,
+          "carrier_log10_rms": 2.9562485791249677e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.00011015154850547117
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 2.4047922738690275e-06,
+          "carrier_log10_rms": 2.900035440706295e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.00014917920278121092
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 8.225473365763847e-07,
+          "carrier_log10_rms": 1.337862544523289e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.00504858074620162
+      }
+    }
+  },
+  {
+    "id": "V04",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 8.351739315681783e-07,
+          "carrier_log10_rms": 1.1093814387272246e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0024808783304518314
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 9.558961265865307e-07,
+          "carrier_log10_rms": 1.2432204833195462e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.002497253429188537
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.353625097151202e-06,
+          "carrier_log10_rms": 3.330862348729106e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.009206505147711985
+      }
+    }
+  },
+  {
+    "id": "V05",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 1.348859558492066e-07,
+          "carrier_log10_rms": 5.271407682393643e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.002930548286236716
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 1.5466101999095372e-07,
+          "carrier_log10_rms": 5.133053451719612e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0027419387130213062
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 7.003343860390032e-08,
+          "carrier_log10_rms": 7.712440841329938e-07,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.00010680235673620301
+      }
+    }
+  },
+  {
+    "id": "V06",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 6.143959777604735e-07,
+          "carrier_log10_rms": 7.37953924194912e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.00021218494640674388
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 5.152750374159965e-07,
+          "carrier_log10_rms": 6.19593118787358e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0002618996841981673
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 1.8127210505980429e-06,
+          "carrier_log10_rms": 2.2947327208213658e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.004075224086776835
+      }
+    }
+  },
+  {
+    "id": "V07",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 1.1169226208362915e-06,
+          "carrier_log10_rms": 1.407301686280568e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0024093559294873636
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 1.1706199060101952e-06,
+          "carrier_log10_rms": 1.4593789816661865e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0022314592424525193
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 7.772129259064897e-07,
+          "carrier_log10_rms": 1.0976196823747816e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0032872250600894785
+      }
+    }
+  },
+  {
+    "id": "V08",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 2.138415879704425e-06,
+          "carrier_log10_rms": 2.6973862370916584e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.004507482608163896
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 2.1645333559972e-06,
+          "carrier_log10_rms": 2.7346141941096865e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.004625164566647601
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.2725038987259083e-06,
+          "carrier_log10_rms": 3.068453809464238e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.008013578545664656
+      }
+    }
+  },
+  {
+    "id": "V09",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 7.906023569148601e-07,
+          "carrier_log10_rms": 1.364044150571599e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.005097159973898401
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 6.989824397063416e-07,
+          "carrier_log10_rms": 1.2849492381165405e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.005061218449067185
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 5.359313376418484e-07,
+          "carrier_log10_rms": 1.556249723966055e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0072312191524473825
+      }
+    }
+  },
+  {
+    "id": "V10",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 5.441534252081937e-07,
+          "carrier_log10_rms": 8.954289984106099e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.002899511970667395
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 5.578455426480389e-07,
+          "carrier_log10_rms": 9.019673744577018e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.002766517964077071
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 1.3113901821126817e-06,
+          "carrier_log10_rms": 1.7486254686618646e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.004643342694392635
+      }
+    }
+  },
+  {
+    "id": "V11",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 1.5283290742962308e-06,
+          "carrier_log10_rms": 1.869536495198991e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.001765538116954463
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 1.502288867527568e-06,
+          "carrier_log10_rms": 1.844059324787991e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0018902215001045226
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 8.783242555487902e-08,
+          "carrier_log10_rms": 1.1976675948781772e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.006671056432338456
+      }
+    }
+  },
+  {
+    "id": "V12",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 5.311100652605205e-07,
+          "carrier_log10_rms": 7.0891170771391705e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0005597183887101889
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 5.402580040003713e-07,
+          "carrier_log10_rms": 7.186960801070611e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.000546298415254544
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 1.9873304445416906e-06,
+          "carrier_log10_rms": 2.404949761320861e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0014157332945455997
+      }
+    }
+  },
+  {
+    "id": "V13",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 3.9617631730770597e-07,
+          "carrier_log10_rms": 7.724358617214823e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0032390907507536407
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 3.5388952146497843e-07,
+          "carrier_log10_rms": 7.392723375198839e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0032162562216389756
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.4754255149028737e-06,
+          "carrier_log10_rms": 3.2833300196368444e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.007382233068792378
+      }
+    }
+  },
+  {
+    "id": "V14",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 1.3876580603477962e-06,
+          "carrier_log10_rms": 1.8109339181801805e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.004367321965517892
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 1.3441936768110452e-06,
+          "carrier_log10_rms": 1.7538006936595938e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.004234905510748131
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.0431467136483583e-06,
+          "carrier_log10_rms": 2.4629739739487328e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0011194382978579151
+      }
+    }
+  },
+  {
+    "id": "V15",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 1.0444674715115454e-06,
+          "carrier_log10_rms": 1.3778765859597353e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0028811799169778554
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 1.1361693676992246e-06,
+          "carrier_log10_rms": 1.4769414238051333e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.002854044026051755
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 1.3627942548888328e-06,
+          "carrier_log10_rms": 1.628956030365316e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 5.2462581653145435e-05
+      }
+    }
+  },
+  {
+    "id": "V16",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 2.7507051209019195e-06,
+          "carrier_log10_rms": 3.318683734225564e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0009859869348145139
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 2.7030079553513886e-06,
+          "carrier_log10_rms": 3.2632755318558e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0010710280213451526
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 1.6336344266232317e-06,
+          "carrier_log10_rms": 2.214126209631142e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.00577167900667229
+      }
+    }
+  },
+  {
+    "id": "V17",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 1.7969598897771277e-07,
+          "carrier_log10_rms": 2.247375096662659e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.00028669495653333945
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 1.0033165642742148e-07,
+          "carrier_log10_rms": 1.3818574350349568e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0003242746290465022
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 1.9380739513241707e-08,
+          "carrier_log10_rms": 7.575686371455732e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.004072439635876232
+      }
+    }
+  },
+  {
+    "id": "V18",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 6.410036276216502e-07,
+          "carrier_log10_rms": 1.039182635383932e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0037625873642631487
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 5.359918515690509e-07,
+          "carrier_log10_rms": 9.482202913044728e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.003754011838643093
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.3677375632358277e-06,
+          "carrier_log10_rms": 3.137495209335183e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.007179309762821838
+      }
+    }
+  },
+  {
+    "id": "V19",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 6.131203714732081e-07,
+          "carrier_log10_rms": 7.3772960855310945e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.000308971552091572
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 5.222733940879465e-07,
+          "carrier_log10_rms": 6.296563068105897e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0003543217436052756
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 1.2079876000603562e-06,
+          "carrier_log10_rms": 1.617029066488419e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0039580874935375605
+      }
+    }
+  },
+  {
+    "id": "V20",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 2.1782934345182525e-07,
+          "carrier_log10_rms": 6.9602592806829345e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.00389741882351798
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 1.6739858366143778e-07,
+          "carrier_log10_rms": 6.517975717939981e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0037237234715383973
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.3009888341363194e-06,
+          "carrier_log10_rms": 2.7663856888444033e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0003438587241724452
+      }
+    }
+  },
+  {
+    "id": "V21",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 7.377722980317358e-07,
+          "carrier_log10_rms": 1.2190461461720542e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.005093595187727619
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 6.969192304362437e-07,
+          "carrier_log10_rms": 1.1668650692182792e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0049346716290528106
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 5.286796057601961e-07,
+          "carrier_log10_rms": 8.672007154835895e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0035659901136453724
+      }
+    }
+  },
+  {
+    "id": "V22",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 3.81041931452053e-07,
+          "carrier_log10_rms": 7.1801117749110795e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.002998157129339264
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 2.718396348577734e-07,
+          "carrier_log10_rms": 6.385465254921919e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0029742079342908695
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.4362661847909806e-06,
+          "carrier_log10_rms": 3.155457364886994e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.006453190086716717
+      }
+    }
+  },
+  {
+    "id": "V23",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 1.7133442631322993e-07,
+          "carrier_log10_rms": 4.331084567303384e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0021723147443382103
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 1.580949924306907e-07,
+          "carrier_log10_rms": 4.546937420929336e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.002368855074170931
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 2.697948887075974e-07,
+          "carrier_log10_rms": 1.6841228319813827e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.009349735702019201
+      }
+    }
+  },
+  {
+    "id": "V24",
+    "models": {
+      "released": {
+        "fields": {
+          "potential_max_V": 6.76553920775369e-07,
+          "carrier_log10_rms": 9.740433368515288e-06,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.002278560959404504
+      },
+      "pure_data": {
+        "fields": {
+          "potential_max_V": 7.673839539368288e-07,
+          "carrier_log10_rms": 1.050255038502534e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0021257753135402392
+      },
+      "polynomial_only": {
+        "fields": {
+          "potential_max_V": 1.1829889325909448e-06,
+          "carrier_log10_rms": 1.5027377998746418e-05,
+          "temperature_max_K": 0.0
+        },
+        "native_unrescaled_max_residual": 0.0027605680424062145
+      }
+    }
+  }
+]

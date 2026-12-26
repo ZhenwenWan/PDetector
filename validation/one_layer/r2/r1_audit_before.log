@@ -1,0 +1,10 @@
+{
+  "artifact_files": 667,
+  "source_files": 60,
+  "unseen_devices": 32,
+  "simulator_configs": 35,
+  "audited_fabrication_observations": 54,
+  "strict_continuity_maximum": 1.6127588330221984e-07,
+  "status": "passed",
+  "scope": "Hash, split, saved native outputs and provenance accounting; not independent real-wafer validation"
+}

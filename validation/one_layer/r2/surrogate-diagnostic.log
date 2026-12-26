@@ -1,0 +1,28 @@
+PINN member 1/3: physics loss None -> None
+PINN member 2/3: physics loss None -> None
+PINN member 3/3: physics loss None -> None
+R2 diagnostic surrogate V01
+R2 diagnostic surrogate V02
+R2 diagnostic surrogate V03
+R2 diagnostic surrogate V04
+R2 diagnostic surrogate V05
+R2 diagnostic surrogate V06
+R2 diagnostic surrogate V07
+R2 diagnostic surrogate V08
+R2 diagnostic surrogate V09
+R2 diagnostic surrogate V10
+R2 diagnostic surrogate V11
+R2 diagnostic surrogate V12
+R2 diagnostic surrogate V13
+R2 diagnostic surrogate V14
+R2 diagnostic surrogate V15
+R2 diagnostic surrogate V16
+R2 diagnostic surrogate V17
+R2 diagnostic surrogate V18
+R2 diagnostic surrogate V19
+R2 diagnostic surrogate V20
+R2 diagnostic surrogate V21
+R2 diagnostic surrogate V22
+R2 diagnostic surrogate V23
+R2 diagnostic surrogate V24
+surrogate {'fresh_devices': 24, 'seed': 261327, 'models': {'released': {'worst_rms': 8.170590399138916e-05, 'worst_point': 9.34320539717127e-05}, 'polynomial_only': {'worst_rms': 0.00017183966472464427, 'worst_point': 0.00019061220707575498}, 'pure_data': {'worst_rms': 7.936300787164109e-05, 'worst_point': 9.048204637806237e-05}}, 'scope': 'Preregistered diagnostic; original production model/dataset/thresholds unchanged', 'wall_seconds': 23.29337349999969}

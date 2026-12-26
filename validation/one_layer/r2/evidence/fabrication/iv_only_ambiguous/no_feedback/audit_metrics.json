@@ -1,0 +1,641 @@
+{
+  "rows": [
+    {
+      "round": 1,
+      "observed_nrmse": 0.016423832126131396,
+      "clean_nrmse": 0.0008748750855199465,
+      "nominal_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ],
+      "realized_unit_audit_only": [
+        0.674398199326082,
+        0.3395192235838689
+      ],
+      "inferred_unit": [
+        0.09075686755742265,
+        0.9674587491942468
+      ],
+      "true_mean_bias_unit_audit_only": [
+        0.11,
+        -0.13
+      ],
+      "estimated_bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "bias_rmse_unit_audit_only": 0.12041594578792296,
+      "inferred_property_rmse_unit_audit_only": 0.606195204522636,
+      "realized_distance_to_chosen_target_unit_audit_only": 0.12247725350510154,
+      "calibration_accepted": false,
+      "feedback_update_applied": false,
+      "proposal_feedback_enabled": false,
+      "calibration_status": "non_unique",
+      "latent_clean_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legacy_latent_measured_hits": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prospective_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_standardized_residual": [
+        -0.3172055154067143,
+        0.13464341018944553,
+        0.033130111563767536,
+        -0.034003370602462134,
+        -0.08664771638439324,
+        0.3584908226665705
+      ],
+      "latent_sigma_A": [
+        8.103373752862038e-15,
+        1.7792056561418886e-06,
+        3.5024063841915717e-06,
+        5.120694238036684e-06,
+        6.597056536237336e-06,
+        7.911899123329829e-06
+      ],
+      "conditional_observation_sigma_A": [
+        1.0000000032832333e-10,
+        1.7968950102534443e-06,
+        3.5378075241500858e-06,
+        5.173842935373065e-06,
+        6.667975549691821e-06,
+        8.000533285998351e-06
+      ],
+      "verification_error": {
+        "rms_relative": 7.384278104879884e-05,
+        "maximum_relative": 8.284429787655362e-05
+      },
+      "realized_outside_trained_domain": false,
+      "expected_material_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ]
+    },
+    {
+      "round": 2,
+      "observed_nrmse": 0.009550899782946553,
+      "clean_nrmse": 0.0014260479863818533,
+      "nominal_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ],
+      "realized_unit_audit_only": [
+        0.6762395017006516,
+        0.34452679621702553
+      ],
+      "inferred_unit": [
+        1.0,
+        0.07071906606917863
+      ],
+      "true_mean_bias_unit_audit_only": [
+        0.113,
+        -0.126
+      ],
+      "estimated_bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "bias_rmse_unit_audit_only": 0.11967664768032234,
+      "inferred_property_rmse_unit_audit_only": 0.2998262274616403,
+      "realized_distance_to_chosen_target_unit_audit_only": 0.12085696008578967,
+      "calibration_accepted": false,
+      "feedback_update_applied": false,
+      "proposal_feedback_enabled": false,
+      "calibration_status": "non_unique",
+      "latent_clean_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legacy_latent_measured_hits": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prospective_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_standardized_residual": [
+        -0.7152216838474863,
+        0.17118808116232614,
+        -0.15029502987191815,
+        -0.20996015009387273,
+        -0.128091148186727,
+        -0.09984472338744686
+      ],
+      "latent_sigma_A": [
+        8.109757976517369e-15,
+        1.7806210943805918e-06,
+        3.505192706244375e-06,
+        5.124767980978039e-06,
+        6.602304792000903e-06,
+        7.918193395485696e-06
+      ],
+      "conditional_observation_sigma_A": [
+        1.0000000032884087e-10,
+        1.7983452955135858e-06,
+        3.540662501500235e-06,
+        5.178017144335871e-06,
+        6.6733532626090036e-06,
+        8.006982494383802e-06
+      ],
+      "verification_error": {
+        "rms_relative": 7.384278104879884e-05,
+        "maximum_relative": 8.284429787655362e-05
+      },
+      "realized_outside_trained_domain": false,
+      "expected_material_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ]
+    },
+    {
+      "round": 3,
+      "observed_nrmse": 0.02381174291929739,
+      "clean_nrmse": 0.010768079836221169,
+      "nominal_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ],
+      "realized_unit_audit_only": [
+        0.7119755421169164,
+        0.3584950369708916
+      ],
+      "inferred_unit": [
+        0.9999999999999969,
+        0.1293430846909876
+      ],
+      "true_mean_bias_unit_audit_only": [
+        0.116,
+        -0.122
+      ],
+      "estimated_bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "bias_rmse_unit_audit_only": 0.11903780911962383,
+      "inferred_property_rmse_unit_audit_only": 0.2602582424943865,
+      "realized_distance_to_chosen_target_unit_audit_only": 0.13413543150996954,
+      "calibration_accepted": false,
+      "feedback_update_applied": false,
+      "proposal_feedback_enabled": false,
+      "calibration_status": "non_unique",
+      "latent_clean_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legacy_latent_measured_hits": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prospective_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_standardized_residual": [
+        -0.2513268812507185,
+        -0.24641210914195277,
+        -0.030221915459749255,
+        -0.3008443882779906,
+        -0.31508114359120076,
+        -0.41644751025147486
+      ],
+      "latent_sigma_A": [
+        8.116137178288744e-15,
+        1.7820354083628596e-06,
+        3.507976815173049e-06,
+        5.128838488220637e-06,
+        6.607548879171792e-06,
+        7.924482668217483e-06
+      ],
+      "conditional_observation_sigma_A": [
+        1.0000000032935842e-10,
+        1.8000924082072896e-06,
+        3.5441095125197846e-06,
+        5.18307533327908e-06,
+        6.679901920686134e-06,
+        8.014882306866151e-06
+      ],
+      "verification_error": {
+        "rms_relative": 7.384278104879884e-05,
+        "maximum_relative": 8.284429787655362e-05
+      },
+      "realized_outside_trained_domain": false,
+      "expected_material_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ]
+    },
+    {
+      "round": 4,
+      "observed_nrmse": 0.005517252182927305,
+      "clean_nrmse": 0.001608693205352778,
+      "nominal_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ],
+      "realized_unit_audit_only": [
+        0.6768820569487812,
+        0.33082932331435044
+      ],
+      "inferred_unit": [
+        0.6357092603520156,
+        0.36742610076397275
+      ],
+      "true_mean_bias_unit_audit_only": [
+        0.119,
+        -0.11800000000000001
+      ],
+      "estimated_bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "bias_rmse_unit_audit_only": 0.11850105484762573,
+      "inferred_property_rmse_unit_audit_only": 0.0389520429457546,
+      "realized_distance_to_chosen_target_unit_audit_only": 0.12817372251821152,
+      "calibration_accepted": false,
+      "feedback_update_applied": false,
+      "proposal_feedback_enabled": false,
+      "calibration_status": "non_unique",
+      "latent_clean_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legacy_latent_measured_hits": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prospective_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_standardized_residual": [
+        -0.3470851624165952,
+        0.1802604008142467,
+        -0.04746430543610708,
+        -0.06554553851734836,
+        0.12455382208892678,
+        0.023495261593884948
+      ],
+      "latent_sigma_A": [
+        8.122511370008323e-15,
+        1.7834486007633722e-06,
+        3.510758716242763e-06,
+        5.13290576746242e-06,
+        6.612788807667361e-06,
+        7.93076695341915e-06
+      ],
+      "conditional_observation_sigma_A": [
+        1.0000000032987596e-10,
+        1.8010503988497348e-06,
+        3.5459865175064335e-06,
+        5.18579875875304e-06,
+        6.683374612803548e-06,
+        8.018996597042331e-06
+      ],
+      "verification_error": {
+        "rms_relative": 7.384278104879884e-05,
+        "maximum_relative": 8.284429787655362e-05
+      },
+      "realized_outside_trained_domain": false,
+      "expected_material_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ]
+    },
+    {
+      "round": 5,
+      "observed_nrmse": 0.01036736181898922,
+      "clean_nrmse": 0.0020331598976902152,
+      "nominal_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ],
+      "realized_unit_audit_only": [
+        0.6714285998939625,
+        0.3532307741725226
+      ],
+      "inferred_unit": [
+        0.8438979377175133,
+        0.17437958579209262
+      ],
+      "true_mean_bias_unit_audit_only": [
+        0.122,
+        -0.114
+      ],
+      "estimated_bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "bias_rmse_unit_audit_only": 0.11806777714516353,
+      "inferred_property_rmse_unit_audit_only": 0.17568924280442746,
+      "realized_distance_to_chosen_target_unit_audit_only": 0.11412269431480747,
+      "calibration_accepted": false,
+      "feedback_update_applied": false,
+      "proposal_feedback_enabled": false,
+      "calibration_status": "non_unique",
+      "latent_clean_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legacy_latent_measured_hits": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prospective_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_standardized_residual": [
+        0.8618672261778603,
+        0.0071661265880496195,
+        0.1830547673725371,
+        0.06206282640566836,
+        -0.22922075990096147,
+        0.09447464918700163
+      ],
+      "latent_sigma_A": [
+        8.12888056346187e-15,
+        1.784860674246222e-06,
+        3.5135384146978413e-06,
+        5.136969826370854e-06,
+        6.618024587365708e-06,
+        7.93704626293757e-06
+      ],
+      "conditional_observation_sigma_A": [
+        1.0000000033039349e-10,
+        1.8025733403303987e-06,
+        3.5489832494726142e-06,
+        5.190177011564965e-06,
+        6.689009111129519e-06,
+        8.025743622928349e-06
+      ],
+      "verification_error": {
+        "rms_relative": 7.384278104879884e-05,
+        "maximum_relative": 8.284429787655362e-05
+      },
+      "realized_outside_trained_domain": false,
+      "expected_material_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ]
+    },
+    {
+      "round": 6,
+      "observed_nrmse": 0.011128036568436384,
+      "clean_nrmse": 0.0039728814004253155,
+      "nominal_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ],
+      "realized_unit_audit_only": [
+        0.6789570807217086,
+        0.3561845314588601
+      ],
+      "inferred_unit": [
+        1.0,
+        0.05429977269987505
+      ],
+      "true_mean_bias_unit_audit_only": [
+        0.125,
+        -0.11
+      ],
+      "estimated_bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "bias_rmse_unit_audit_only": 0.11773911839316617,
+      "inferred_property_rmse_unit_audit_only": 0.31161110666157116,
+      "realized_distance_to_chosen_target_unit_audit_only": 0.11663225123197252,
+      "calibration_accepted": false,
+      "feedback_update_applied": false,
+      "proposal_feedback_enabled": false,
+      "calibration_status": "non_unique",
+      "latent_clean_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legacy_latent_measured_hits": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prospective_observation_hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conditional_standardized_residual": [
+        -0.3928966600511573,
+        0.38428342372972235,
+        -0.08512194669273937,
+        -0.20206221146128203,
+        -0.13918110684661875,
+        -0.14915497135061365
+      ],
+      "latent_sigma_A": [
+        8.135244770389019e-15,
+        1.78627163146497e-06,
+        3.5163159157618794e-06,
+        5.141030672583098e-06,
+        6.623256228105884e-06,
+        7.943320608572792e-06
+      ],
+      "conditional_observation_sigma_A": [
+        1.0000000033091104e-10,
+        1.804043140696591e-06,
+        3.5518778603698052e-06,
+        5.194412101218325e-06,
+        6.6944704685972735e-06,
+        8.03230091350971e-06
+      ],
+      "verification_error": {
+        "rms_relative": 7.384278104879884e-05,
+        "maximum_relative": 8.284429787655362e-05
+      },
+      "realized_outside_trained_domain": false,
+      "expected_material_unit": [
+        0.5553729235799156,
+        0.46503734443070804
+      ]
+    }
+  ],
+  "coverage": {
+    "latent_clean_hits_all": {
+      "hits": 36,
+      "points": 36,
+      "fraction": 1.0
+    },
+    "latent_clean_hits_rounds2_6": {
+      "hits": 30,
+      "points": 30,
+      "fraction": 1.0
+    },
+    "legacy_latent_measured_hits_all": {
+      "hits": 30,
+      "points": 36,
+      "fraction": 0.8333333333333334
+    },
+    "legacy_latent_measured_hits_rounds2_6": {
+      "hits": 25,
+      "points": 30,
+      "fraction": 0.8333333333333334
+    },
+    "conditional_observation_hits_all": {
+      "hits": 36,
+      "points": 36,
+      "fraction": 1.0
+    },
+    "conditional_observation_hits_rounds2_6": {
+      "hits": 30,
+      "points": 30,
+      "fraction": 1.0
+    },
+    "prospective_observation_hits_all": {
+      "hits": 36,
+      "points": 36,
+      "fraction": 1.0
+    },
+    "prospective_observation_hits_rounds2_6": {
+      "hits": 30,
+      "points": 30,
+      "fraction": 1.0
+    }
+  },
+  "bias_rmse_last": 0.11773911839316617,
+  "observed_best": 0.005517252182927305,
+  "clean_best": 0.0008748750855199465,
+  "observed_last": 0.011128036568436384,
+  "clean_last": 0.0039728814004253155,
+  "calibration_accepted": 0,
+  "feedback_updates_applied": 0,
+  "later_proposals_using_applied_updates": 0,
+  "verification_max_rms": 7.384278104879884e-05,
+  "verification_max_point": 8.284429787655362e-05,
+  "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+  "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+  "legacy": false
+}

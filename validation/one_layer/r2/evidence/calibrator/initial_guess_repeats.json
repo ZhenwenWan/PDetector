@@ -1,0 +1,82 @@
+[
+  {
+    "source": "C01",
+    "new_initial_fraction": 0.85,
+    "weights_identical": true,
+    "status_before": "identified",
+    "status_after": "identified",
+    "curve_change_max_A": 0.0,
+    "chi2_before": 0.001616940745393927,
+    "chi2_after": 0.001616940745393927,
+    "covariance_before": [
+      [
+        5.093819740215469e+18
+      ]
+    ],
+    "covariance_after": [
+      [
+        5.093819740215469e+18
+      ]
+    ]
+  },
+  {
+    "source": "C13",
+    "new_initial_fraction": 0.88,
+    "weights_identical": true,
+    "status_before": "non_unique",
+    "status_after": "non_unique",
+    "curve_change_max_A": 5.868428030846029e-13,
+    "chi2_before": 5.089485725491062,
+    "chi2_after": 5.089485725490594,
+    "covariance_before": [
+      [
+        1.0055834263578779e+26,
+        -1101862671659.7036
+      ],
+      [
+        -1101862671659.7036,
+        0.01209490840329235
+      ]
+    ],
+    "covariance_after": [
+      [
+        1.0055830775516271e+26,
+        -1101862411562.632
+      ],
+      [
+        -1101862411562.6326,
+        0.012094906892734555
+      ]
+    ]
+  },
+  {
+    "source": "C15",
+    "new_initial_fraction": 0.12,
+    "weights_identical": true,
+    "status_before": "identified",
+    "status_after": "identified",
+    "curve_change_max_A": 1.4460004374439173e-15,
+    "chi2_before": 3.474889606269047,
+    "chi2_after": 3.474889606265015,
+    "covariance_before": [
+      [
+        2.4224264392296233e+23,
+        -365114975.5397295
+      ],
+      [
+        -365114975.5397292,
+        3.998557010711748e-06
+      ]
+    ],
+    "covariance_after": [
+      [
+        2.422426439656331e+23,
+        -365114975.5319017
+      ],
+      [
+        -365114975.5319014,
+        3.998557010263072e-06
+      ]
+    ]
+  }
+]

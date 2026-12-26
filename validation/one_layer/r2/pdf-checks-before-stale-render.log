@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\aw4wz\OneDrive\Documents\ChatGPT\APD\validation-worktrees\PDetector\validation\one_layer\r2\qa.py", line 69, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\aw4wz\OneDrive\Documents\ChatGPT\APD\validation-worktrees\PDetector\validation\one_layer\r2\qa.py", line 58, in main
+    files=sorted(folder.glob('page-*.png'));assert len(files)==len(pages)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

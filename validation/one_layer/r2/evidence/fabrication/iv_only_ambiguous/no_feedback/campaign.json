@@ -1,0 +1,1555 @@
+{
+  "format": 2,
+  "kind": "measured_fabrication_feedback",
+  "base_config": {
+    "workspace": "one_layer",
+    "thickness_um": 10.0,
+    "doping_cm3": 100000000000000.0,
+    "doping_type": "n",
+    "diameter_um": 20.0,
+    "ambient_K": 300.0,
+    "optical_power_W": 1e-08,
+    "wavelength_nm": 650.0,
+    "absorption_m_inv": 1000000.0,
+    "reflectance": 0.3,
+    "mobility_scale": 1.0,
+    "lifetime_scale": 1.0,
+    "mesh_factor": 1,
+    "voltages_V": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "avalanche": false,
+    "isothermal": true,
+    "saturation": true,
+    "material": {},
+    "ionization_scale": 1.0,
+    "ionization_law": "quay_temperature_table",
+    "electron_vsat_m_s": 68000.0,
+    "hole_vsat_m_s": 49000.0,
+    "thermal_option": "both_fixed",
+    "heat_transfer_W_m2K": 100000.0
+  },
+  "target": {
+    "voltages_V": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "current_A": [
+      -2.332508966095406e-14,
+      -2.5204751463466704e-05,
+      -5.000964103840561e-05,
+      -7.405107974391834e-05,
+      -9.701980982842813e-05,
+      -0.0001186776450878133
+    ],
+    "nrmse_tolerance": 0.02
+  },
+  "options": {
+    "doping_cm3": [
+      92000000000000.0,
+      108000000000000.0
+    ],
+    "mobility_scale": [
+      0.92,
+      1.08
+    ]
+  },
+  "model_path": "pdetector/results/one_layer/model/model.zip",
+  "model_sha256": "a717fd538dda0bc01d7e45d38709a51141d87eeced11c87102094249d3e799f2",
+  "budget": 6,
+  "nrmse_tolerance": 0.02,
+  "status": "budget_complete",
+  "pending": null,
+  "experiments": [
+    {
+      "round": 1,
+      "proposal": {
+        "proposal_id": "proposal-001",
+        "round": 1,
+        "nominal_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "expected_material_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "predicted_current_A": [
+          -2.39855775946055e-14,
+          -2.520478370876285e-05,
+          -5.000955472249708e-05,
+          -7.405111621680396e-05,
+          -9.701984509004581e-05,
+          -0.00011867762280803067
+        ],
+        "predictive_sigma_A": [
+          8.103373752862038e-15,
+          1.7792056561418886e-06,
+          3.5024063841915717e-06,
+          5.120694238036684e-06,
+          6.597056536237336e-06,
+          7.911899123329829e-06
+        ],
+        "latent_predictive_sigma_A": [
+          8.103373752862038e-15,
+          1.7792056561418886e-06,
+          3.5024063841915717e-06,
+          5.120694238036684e-06,
+          6.597056536237336e-06,
+          7.911899123329829e-06
+        ],
+        "predictive_sigma_kind": "latent_device",
+        "predictive_covariance_unit": [
+          [
+            0.062825,
+            0.0
+          ],
+          [
+            0.0,
+            0.062825
+          ]
+        ],
+        "planned_instrument_sigma_A": [
+          1e-10,
+          2.520478370876285e-07,
+          5.000955472249708e-07,
+          7.405111621680397e-07,
+          9.70198450900458e-07,
+          1.1867762280803067e-06
+        ],
+        "observation_predictive_sigma_A": [
+          1.0000000032832333e-10,
+          1.796969916005229e-06,
+          3.5379296256963795e-06,
+          5.173960403864486e-06,
+          6.66801619497444e-06,
+          8.000411586492523e-06
+        ],
+        "physics_verified_current_A": [
+          -2.332226983949676e-14,
+          -2.5206799019098314e-05,
+          -5.001369807219808e-05,
+          -7.405707350816708e-05,
+          -9.702763895362451e-05,
+          -0.00011868718725013739
+        ],
+        "verification_error": {
+          "rms_relative": 7.384278104879884e-05,
+          "maximum_relative": 8.284429787655362e-05
+        },
+        "expected_nrmse": 8.06543484978853e-05,
+        "bias_used_unit": [
+          0.0,
+          0.0
+        ],
+        "feedback_used": false,
+        "screening_trials": []
+      },
+      "measurement": {
+        "proposal_id": "proposal-001",
+        "experiment_id": "iv_only_ambiguous-no_feedback-1",
+        "provenance": {
+          "kind": "synthetic_measurement",
+          "source_id": "held-out-factory-261230-r1"
+        },
+        "voltages_V": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5
+        ],
+        "current_A": [
+          -3.174453722241201e-11,
+          -2.496284363682993e-05,
+          -4.989234676453085e-05,
+          -7.422704431557438e-05,
+          -9.759760994433357e-05,
+          -0.00011580950504856184
+        ],
+        "sigma_A": [
+          1e-10,
+          2.515132422486677e-07,
+          4.992310065561649e-07,
+          7.396899623813211e-07,
+          9.699190631058747e-07,
+          1.1875963635091942e-06
+        ],
+        "conditions": {
+          "ambient_K": 300.0,
+          "wavelength_nm": 650.0
+        }
+      },
+      "inferred_properties": {
+        "doping_cm3": 91815137351148.45,
+        "mobility_scale": 1.0934917498388494
+      },
+      "calibration_status": "non_unique",
+      "calibration_non_unique": true,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false,
+      "calibration_flags": {
+        "bound_limited": false,
+        "high_correlation": true,
+        "ill_conditioned": true
+      },
+      "conditional_observation_sigma_A": [
+        1.0000000032832333e-10,
+        1.7968950102534443e-06,
+        3.5378075241500858e-06,
+        5.173842935373065e-06,
+        6.667975549691821e-06,
+        8.000533285998351e-06
+      ],
+      "rollback_reason": "Ambiguous, bounded, incompatible with response model, or poor fit; prior bias model retained",
+      "bias_before_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_before_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_after_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "objective_nrmse": 0.016423832126131396,
+      "zero_bias_residual_A": -3.172121213275106e-11,
+      "zero_bias_residual_instrument_sigma": -0.3172121213275106
+    },
+    {
+      "round": 2,
+      "proposal": {
+        "proposal_id": "proposal-002",
+        "round": 2,
+        "nominal_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "expected_material_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "predicted_current_A": [
+          -2.39855775946055e-14,
+          -2.520478370876285e-05,
+          -5.000955472249708e-05,
+          -7.405111621680396e-05,
+          -9.701984509004581e-05,
+          -0.00011867762280803067
+        ],
+        "predictive_sigma_A": [
+          8.109757976517369e-15,
+          1.7806210943805918e-06,
+          3.505192706244375e-06,
+          5.124767980978039e-06,
+          6.602304792000903e-06,
+          7.918193395485696e-06
+        ],
+        "latent_predictive_sigma_A": [
+          8.109757976517369e-15,
+          1.7806210943805918e-06,
+          3.505192706244375e-06,
+          5.124767980978039e-06,
+          6.602304792000903e-06,
+          7.918193395485696e-06
+        ],
+        "predictive_sigma_kind": "latent_device",
+        "predictive_covariance_unit": [
+          [
+            0.06292500000000001,
+            0.0
+          ],
+          [
+            0.0,
+            0.06292500000000001
+          ]
+        ],
+        "planned_instrument_sigma_A": [
+          1e-10,
+          2.520478370876285e-07,
+          5.000955472249708e-07,
+          7.405111621680397e-07,
+          9.70198450900458e-07,
+          1.1867762280803067e-06
+        ],
+        "observation_predictive_sigma_A": [
+          1.0000000032884087e-10,
+          1.7983713726407257e-06,
+          3.5406879930690033e-06,
+          5.1779922402561775e-06,
+          6.673208643569279e-06,
+          8.006636276480269e-06
+        ],
+        "physics_verified_current_A": [
+          -2.332226983949676e-14,
+          -2.5206799019098314e-05,
+          -5.001369807219808e-05,
+          -7.405707350816708e-05,
+          -9.702763895362451e-05,
+          -0.00011868718725013739
+        ],
+        "verification_error": {
+          "rms_relative": 7.384278104879884e-05,
+          "maximum_relative": 8.284429787655362e-05
+        },
+        "expected_nrmse": 8.06543484978853e-05,
+        "bias_used_unit": [
+          0.0,
+          0.0
+        ],
+        "feedback_used": false,
+        "screening_trials": []
+      },
+      "measurement": {
+        "proposal_id": "proposal-002",
+        "experiment_id": "iv_only_ambiguous-no_feedback-2",
+        "provenance": {
+          "kind": "synthetic_measurement",
+          "source_id": "held-out-factory-261230-r2"
+        },
+        "voltages_V": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5
+        ],
+        "current_A": [
+          -7.154615419753735e-11,
+          -2.4896928428356585e-05,
+          -5.0541698698926437e-05,
+          -7.513829347361737e-05,
+          -9.787464257170904e-05,
+          -0.00011947707776035055
+        ],
+        "sigma_A": [
+          1e-10,
+          2.5186170836931535e-07,
+          4.999150344019835e-07,
+          7.406852828148305e-07,
+          9.711926693999237e-07,
+          1.1891097582037415e-06
+        ],
+        "conditions": {
+          "ambient_K": 300.0,
+          "wavelength_nm": 650.0
+        }
+      },
+      "inferred_properties": {
+        "doping_cm3": 110000000000000.0,
+        "mobility_scale": 0.9141438132138358
+      },
+      "calibration_status": "non_unique",
+      "calibration_non_unique": true,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false,
+      "calibration_flags": {
+        "bound_limited": true,
+        "high_correlation": true,
+        "ill_conditioned": true
+      },
+      "conditional_observation_sigma_A": [
+        1.0000000032884087e-10,
+        1.7983452955135858e-06,
+        3.540662501500235e-06,
+        5.178017144335871e-06,
+        6.6733532626090036e-06,
+        8.006982494383802e-06
+      ],
+      "rollback_reason": "Ambiguous, bounded, incompatible with response model, or poor fit; prior bias model retained",
+      "bias_before_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_before_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_after_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "objective_nrmse": 0.009550899782946553,
+      "zero_bias_residual_A": -7.15228291078764e-11,
+      "zero_bias_residual_instrument_sigma": -0.715228291078764
+    },
+    {
+      "round": 3,
+      "proposal": {
+        "proposal_id": "proposal-003",
+        "round": 3,
+        "nominal_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "expected_material_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "predicted_current_A": [
+          -2.39855775946055e-14,
+          -2.520478370876285e-05,
+          -5.000955472249708e-05,
+          -7.405111621680396e-05,
+          -9.701984509004581e-05,
+          -0.00011867762280803067
+        ],
+        "predictive_sigma_A": [
+          8.116137178288744e-15,
+          1.7820354083628596e-06,
+          3.507976815173049e-06,
+          5.128838488220637e-06,
+          6.607548879171792e-06,
+          7.924482668217483e-06
+        ],
+        "latent_predictive_sigma_A": [
+          8.116137178288744e-15,
+          1.7820354083628596e-06,
+          3.507976815173049e-06,
+          5.128838488220637e-06,
+          6.607548879171792e-06,
+          7.924482668217483e-06
+        ],
+        "predictive_sigma_kind": "latent_device",
+        "predictive_covariance_unit": [
+          [
+            0.063025,
+            0.0
+          ],
+          [
+            0.0,
+            0.063025
+          ]
+        ],
+        "planned_instrument_sigma_A": [
+          1e-10,
+          2.520478370876285e-07,
+          5.000955472249708e-07,
+          7.405111621680397e-07,
+          9.70198450900458e-07,
+          1.1867762280803067e-06
+        ],
+        "observation_predictive_sigma_A": [
+          1.0000000032935842e-10,
+          1.7997717379822185e-06,
+          3.5434442132120395e-06,
+          5.182020939705745e-06,
+          6.678397055040532e-06,
+          8.012856130894638e-06
+        ],
+        "physics_verified_current_A": [
+          -2.332226983949676e-14,
+          -2.5206799019098314e-05,
+          -5.001369807219808e-05,
+          -7.405707350816708e-05,
+          -9.702763895362451e-05,
+          -0.00011868718725013739
+        ],
+        "verification_error": {
+          "rms_relative": 7.384278104879884e-05,
+          "maximum_relative": 8.284429787655362e-05
+        },
+        "expected_nrmse": 8.06543484978853e-05,
+        "bias_used_unit": [
+          0.0,
+          0.0
+        ],
+        "feedback_used": false,
+        "screening_trials": []
+      },
+      "measurement": {
+        "proposal_id": "proposal-003",
+        "experiment_id": "iv_only_ambiguous-no_feedback-3",
+        "provenance": {
+          "kind": "synthetic_measurement",
+          "source_id": "held-out-factory-261230-r3"
+        },
+        "voltages_V": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5
+        ],
+        "current_A": [
+          -2.515667378544308e-11,
+          -2.5648348275719627e-05,
+          -5.0116664500564544e-05,
+          -7.561041534484305e-05,
+          -9.912455622629265e-05,
+          -0.00012201540058968367
+        ],
+        "sigma_A": [
+          1e-10,
+          2.54327508198653e-07,
+          5.047879762252451e-07,
+          7.478540447124008e-07,
+          9.805036865519224e-07,
+          1.2003802872576722e-06
+        ],
+        "conditions": {
+          "ambient_K": 300.0,
+          "wavelength_nm": 650.0
+        }
+      },
+      "inferred_properties": {
+        "doping_cm3": 109999999999999.94,
+        "mobility_scale": 0.9258686169381976
+      },
+      "calibration_status": "non_unique",
+      "calibration_non_unique": true,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false,
+      "calibration_flags": {
+        "bound_limited": true,
+        "high_correlation": true,
+        "ill_conditioned": true
+      },
+      "conditional_observation_sigma_A": [
+        1.0000000032935842e-10,
+        1.8000924082072896e-06,
+        3.5441095125197846e-06,
+        5.18307533327908e-06,
+        6.679901920686134e-06,
+        8.014882306866151e-06
+      ],
+      "rollback_reason": "Ambiguous, bounded, incompatible with response model, or poor fit; prior bias model retained",
+      "bias_before_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_before_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_after_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "objective_nrmse": 0.02381174291929739,
+      "zero_bias_residual_A": -2.5133348695782127e-11,
+      "zero_bias_residual_instrument_sigma": -0.25133348695782126
+    },
+    {
+      "round": 4,
+      "proposal": {
+        "proposal_id": "proposal-004",
+        "round": 4,
+        "nominal_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "expected_material_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "predicted_current_A": [
+          -2.39855775946055e-14,
+          -2.520478370876285e-05,
+          -5.000955472249708e-05,
+          -7.405111621680396e-05,
+          -9.701984509004581e-05,
+          -0.00011867762280803067
+        ],
+        "predictive_sigma_A": [
+          8.122511370008323e-15,
+          1.7834486007633722e-06,
+          3.510758716242763e-06,
+          5.13290576746242e-06,
+          6.612788807667361e-06,
+          7.93076695341915e-06
+        ],
+        "latent_predictive_sigma_A": [
+          8.122511370008323e-15,
+          1.7834486007633722e-06,
+          3.510758716242763e-06,
+          5.13290576746242e-06,
+          6.612788807667361e-06,
+          7.93076695341915e-06
+        ],
+        "predictive_sigma_kind": "latent_device",
+        "predictive_covariance_unit": [
+          [
+            0.063125,
+            0.0
+          ],
+          [
+            0.0,
+            0.063125
+          ]
+        ],
+        "planned_instrument_sigma_A": [
+          1e-10,
+          2.520478370876285e-07,
+          5.000955472249708e-07,
+          7.405111621680397e-07,
+          9.70198450900458e-07,
+          1.1867762280803067e-06
+        ],
+        "observation_predictive_sigma_A": [
+          1.0000000032987596e-10,
+          1.8011710145750686e-06,
+          3.5461982911321777e-06,
+          5.186046509523843e-06,
+          6.683581438790162e-06,
+          8.019071160987522e-06
+        ],
+        "physics_verified_current_A": [
+          -2.332226983949676e-14,
+          -2.5206799019098314e-05,
+          -5.001369807219808e-05,
+          -7.405707350816708e-05,
+          -9.702763895362451e-05,
+          -0.00011868718725013739
+        ],
+        "verification_error": {
+          "rms_relative": 7.384278104879884e-05,
+          "maximum_relative": 8.284429787655362e-05
+        },
+        "expected_nrmse": 8.06543484978853e-05,
+        "bias_used_unit": [
+          0.0,
+          0.0
+        ],
+        "feedback_used": false,
+        "screening_trials": []
+      },
+      "measurement": {
+        "proposal_id": "proposal-004",
+        "experiment_id": "iv_only_ambiguous-no_feedback-4",
+        "provenance": {
+          "kind": "synthetic_measurement",
+          "source_id": "held-out-factory-261230-r4"
+        },
+        "voltages_V": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5
+        ],
+        "current_A": [
+          -3.473250193374918e-11,
+          -2.488012564197954e-05,
+          -5.017786250963632e-05,
+          -7.439102218908903e-05,
+          -9.618740523756903e-05,
+          -0.00011848921438526269
+        ],
+        "sigma_A": [
+          1e-10,
+          2.511844494230459e-07,
+          4.985916351713818e-07,
+          7.387740849783453e-07,
+          9.687726256744943e-07,
+          1.1862722933337102e-06
+        ],
+        "conditions": {
+          "ambient_K": 300.0,
+          "wavelength_nm": 650.0
+        }
+      },
+      "inferred_properties": {
+        "doping_cm3": 102714185207040.31,
+        "mobility_scale": 0.9734852201527946
+      },
+      "calibration_status": "non_unique",
+      "calibration_non_unique": true,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false,
+      "calibration_flags": {
+        "bound_limited": false,
+        "high_correlation": true,
+        "ill_conditioned": true
+      },
+      "conditional_observation_sigma_A": [
+        1.0000000032987596e-10,
+        1.8010503988497348e-06,
+        3.5459865175064335e-06,
+        5.18579875875304e-06,
+        6.683374612803548e-06,
+        8.018996597042331e-06
+      ],
+      "rollback_reason": "Ambiguous, bounded, incompatible with response model, or poor fit; prior bias model retained",
+      "bias_before_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_before_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_after_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "objective_nrmse": 0.005517252182927305,
+      "zero_bias_residual_A": -3.470917684408823e-11,
+      "zero_bias_residual_instrument_sigma": -0.34709176844088224
+    },
+    {
+      "round": 5,
+      "proposal": {
+        "proposal_id": "proposal-005",
+        "round": 5,
+        "nominal_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "expected_material_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "predicted_current_A": [
+          -2.39855775946055e-14,
+          -2.520478370876285e-05,
+          -5.000955472249708e-05,
+          -7.405111621680396e-05,
+          -9.701984509004581e-05,
+          -0.00011867762280803067
+        ],
+        "predictive_sigma_A": [
+          8.12888056346187e-15,
+          1.784860674246222e-06,
+          3.5135384146978413e-06,
+          5.136969826370854e-06,
+          6.618024587365708e-06,
+          7.93704626293757e-06
+        ],
+        "latent_predictive_sigma_A": [
+          8.12888056346187e-15,
+          1.784860674246222e-06,
+          3.5135384146978413e-06,
+          5.136969826370854e-06,
+          6.618024587365708e-06,
+          7.93704626293757e-06
+        ],
+        "predictive_sigma_kind": "latent_device",
+        "predictive_covariance_unit": [
+          [
+            0.063225,
+            0.0
+          ],
+          [
+            0.0,
+            0.063225
+          ]
+        ],
+        "planned_instrument_sigma_A": [
+          1e-10,
+          2.520478370876285e-07,
+          5.000955472249708e-07,
+          7.405111621680397e-07,
+          9.70198450900458e-07,
+          1.1867762280803067e-06
+        ],
+        "observation_predictive_sigma_A": [
+          1.0000000033039349e-10,
+          1.8025692049547584e-06,
+          3.5489502318166793e-06,
+          5.1900689569927736e-06,
+          6.688761804183694e-06,
+          8.02528137796724e-06
+        ],
+        "physics_verified_current_A": [
+          -2.332226983949676e-14,
+          -2.5206799019098314e-05,
+          -5.001369807219808e-05,
+          -7.405707350816708e-05,
+          -9.702763895362451e-05,
+          -0.00011868718725013739
+        ],
+        "verification_error": {
+          "rms_relative": 7.384278104879884e-05,
+          "maximum_relative": 8.284429787655362e-05
+        },
+        "expected_nrmse": 8.06543484978853e-05,
+        "bias_used_unit": [
+          0.0,
+          0.0
+        ],
+        "feedback_used": false,
+        "screening_trials": []
+      },
+      "measurement": {
+        "proposal_id": "proposal-005",
+        "experiment_id": "iv_only_ambiguous-no_feedback-5",
+        "provenance": {
+          "kind": "synthetic_measurement",
+          "source_id": "held-out-factory-261230-r5"
+        },
+        "voltages_V": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5
+        ],
+        "current_A": [
+          8.616273732494675e-11,
+          -2.51918662400218e-05,
+          -4.935989641935584e-05,
+          -7.372899916192051e-05,
+          -9.855310484148337e-05,
+          -0.0001179193934947897
+        ],
+        "sigma_A": [
+          1e-10,
+          2.520774103310594e-07,
+          5.003298047086303e-07,
+          7.412681123135076e-07,
+          9.719019754052765e-07,
+          1.189898029649525e-06
+        ],
+        "conditions": {
+          "ambient_K": 300.0,
+          "wavelength_nm": 650.0
+        }
+      },
+      "inferred_properties": {
+        "doping_cm3": 106877958754350.27,
+        "mobility_scale": 0.9348759171584186
+      },
+      "calibration_status": "non_unique",
+      "calibration_non_unique": true,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false,
+      "calibration_flags": {
+        "bound_limited": false,
+        "high_correlation": true,
+        "ill_conditioned": true
+      },
+      "conditional_observation_sigma_A": [
+        1.0000000033039349e-10,
+        1.8025733403303987e-06,
+        3.5489832494726142e-06,
+        5.190177011564965e-06,
+        6.689009111129519e-06,
+        8.025743622928349e-06
+      ],
+      "rollback_reason": "Ambiguous, bounded, incompatible with response model, or poor fit; prior bias model retained",
+      "bias_before_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_before_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_after_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "objective_nrmse": 0.01036736181898922,
+      "zero_bias_residual_A": 8.61860624146077e-11,
+      "zero_bias_residual_instrument_sigma": 0.861860624146077
+    },
+    {
+      "round": 6,
+      "proposal": {
+        "proposal_id": "proposal-006",
+        "round": 6,
+        "nominal_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "expected_material_config": {
+          "workspace": "one_layer",
+          "thickness_um": 10.0,
+          "doping_cm3": 101107458471598.31,
+          "doping_type": "n",
+          "diameter_um": 20.0,
+          "ambient_K": 300.0,
+          "optical_power_W": 1e-08,
+          "wavelength_nm": 650.0,
+          "absorption_m_inv": 1000000.0,
+          "reflectance": 0.3,
+          "mobility_scale": 0.9930074688861417,
+          "lifetime_scale": 1.0,
+          "mesh_factor": 1,
+          "voltages_V": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "avalanche": false,
+          "isothermal": true,
+          "saturation": true,
+          "material": {},
+          "ionization_scale": 1.0,
+          "ionization_law": "quay_temperature_table",
+          "electron_vsat_m_s": 68000.0,
+          "hole_vsat_m_s": 49000.0,
+          "thermal_option": "both_fixed",
+          "heat_transfer_W_m2K": 100000.0
+        },
+        "predicted_current_A": [
+          -2.39855775946055e-14,
+          -2.520478370876285e-05,
+          -5.000955472249708e-05,
+          -7.405111621680396e-05,
+          -9.701984509004581e-05,
+          -0.00011867762280803067
+        ],
+        "predictive_sigma_A": [
+          8.135244770389019e-15,
+          1.78627163146497e-06,
+          3.5163159157618794e-06,
+          5.141030672583098e-06,
+          6.623256228105884e-06,
+          7.943320608572792e-06
+        ],
+        "latent_predictive_sigma_A": [
+          8.135244770389019e-15,
+          1.78627163146497e-06,
+          3.5163159157618794e-06,
+          5.141030672583098e-06,
+          6.623256228105884e-06,
+          7.943320608572792e-06
+        ],
+        "predictive_sigma_kind": "latent_device",
+        "predictive_covariance_unit": [
+          [
+            0.063325,
+            0.0
+          ],
+          [
+            0.0,
+            0.063325
+          ]
+        ],
+        "planned_instrument_sigma_A": [
+          1e-10,
+          2.520478370876285e-07,
+          5.000955472249708e-07,
+          7.405111621680397e-07,
+          9.70198450900458e-07,
+          1.1867762280803067e-06
+        ],
+        "observation_predictive_sigma_A": [
+          1.0000000033091104e-10,
+          1.8039663116469433e-06,
+          3.5517000402334863e-06,
+          5.194088289366642e-06,
+          6.693938160550412e-06,
+          8.031486792998775e-06
+        ],
+        "physics_verified_current_A": [
+          -2.332226983949676e-14,
+          -2.5206799019098314e-05,
+          -5.001369807219808e-05,
+          -7.405707350816708e-05,
+          -9.702763895362451e-05,
+          -0.00011868718725013739
+        ],
+        "verification_error": {
+          "rms_relative": 7.384278104879884e-05,
+          "maximum_relative": 8.284429787655362e-05
+        },
+        "expected_nrmse": 8.06543484978853e-05,
+        "bias_used_unit": [
+          0.0,
+          0.0
+        ],
+        "feedback_used": false,
+        "screening_trials": []
+      },
+      "measurement": {
+        "proposal_id": "proposal-006",
+        "experiment_id": "iv_only_ambiguous-no_feedback-6",
+        "provenance": {
+          "kind": "synthetic_measurement",
+          "source_id": "held-out-factory-261230-r6"
+        },
+        "voltages_V": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5
+        ],
+        "current_A": [
+          -3.931365171272418e-11,
+          -2.4511519834099844e-05,
+          -5.03118974803866e-05,
+          -7.510071061321738e-05,
+          -9.795158889961718e-05,
+          -0.00011987568042066472
+        ],
+        "sigma_A": [
+          1e-10,
+          2.525971340254966e-07,
+          5.013568744366434e-07,
+          7.427790390440166e-07,
+          9.738643600510388e-07,
+          1.1922733221001367e-06
+        ],
+        "conditions": {
+          "ambient_K": 300.0,
+          "wavelength_nm": 650.0
+        }
+      },
+      "inferred_properties": {
+        "doping_cm3": 110000000000000.0,
+        "mobility_scale": 0.910859954539975
+      },
+      "calibration_status": "non_unique",
+      "calibration_non_unique": true,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false,
+      "calibration_flags": {
+        "bound_limited": true,
+        "high_correlation": true,
+        "ill_conditioned": true
+      },
+      "conditional_observation_sigma_A": [
+        1.0000000033091104e-10,
+        1.804043140696591e-06,
+        3.5518778603698052e-06,
+        5.194412101218325e-06,
+        6.6944704685972735e-06,
+        8.03230091350971e-06
+      ],
+      "rollback_reason": "Ambiguous, bounded, incompatible with response model, or poor fit; prior bias model retained",
+      "bias_before_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_before_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "bias_after_unit": [
+        0.0,
+        0.0
+      ],
+      "covariance_after_unit": [
+        [
+          0.0625,
+          0.0
+        ],
+        [
+          0.0,
+          0.0625
+        ]
+      ],
+      "objective_nrmse": 0.011128036568436384,
+      "zero_bias_residual_A": -3.9290326623063226e-11,
+      "zero_bias_residual_instrument_sigma": -0.39290326623063226
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "current_nrmse": 0.016423832126131396,
+      "best_nrmse": 0.016423832126131396,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false
+    },
+    {
+      "round": 2,
+      "current_nrmse": 0.009550899782946553,
+      "best_nrmse": 0.009550899782946553,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false
+    },
+    {
+      "round": 3,
+      "current_nrmse": 0.02381174291929739,
+      "best_nrmse": 0.009550899782946553,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false
+    },
+    {
+      "round": 4,
+      "current_nrmse": 0.005517252182927305,
+      "best_nrmse": 0.005517252182927305,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false
+    },
+    {
+      "round": 5,
+      "current_nrmse": 0.01036736181898922,
+      "best_nrmse": 0.005517252182927305,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false
+    },
+    {
+      "round": 6,
+      "current_nrmse": 0.011128036568436384,
+      "best_nrmse": 0.005517252182927305,
+      "calibration_accepted": false,
+      "update_accepted": false,
+      "feedback_update_applied": false
+    }
+  ],
+  "bias_mean_unit": [
+    0.0,
+    0.0
+  ],
+  "bias_covariance_unit": [
+    [
+      0.0625,
+      0.0
+    ],
+    [
+      0.0,
+      0.0625
+    ]
+  ],
+  "process_scatter_unit": [
+    0.015,
+    0.015
+  ],
+  "process_drift_unit": [
+    0.01,
+    0.01
+  ],
+  "measurement_plan": {
+    "relative_sigma": 0.01,
+    "absolute_floor_A": 1e-10
+  },
+  "bias_update_round": 0,
+  "calibration_accepted_count": 0,
+  "feedback_update_applied_count": 0,
+  "scope": "Synthetic-capable nominal-material-to-response prototype; not a growth-recipe model or real-wafer validation",
+  "uncertainty_scope": "Latent-device band includes elapsed random-walk drift and process scatter. Observation band additionally needs a declared instrument plan. Both are local heuristic approximations, not certified coverage.",
+  "stopping_rule": "Fixed experiment budget; record first tolerance crossing but retain all observations",
+  "first_success_round": 1
+}

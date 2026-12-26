@@ -1,0 +1,818 @@
+[
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "feedback",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "feedback",
+    "round": 2,
+    "rms_relative": 5.607681817224161e-05,
+    "maximum_relative": 6.27407392441098e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "feedback",
+    "round": 3,
+    "rms_relative": 5.607694600149497e-05,
+    "maximum_relative": 6.274087999648409e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "feedback",
+    "round": 4,
+    "rms_relative": 5.607690333631357e-05,
+    "maximum_relative": 6.274083301477948e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "feedback",
+    "round": 5,
+    "rms_relative": 5.607689586003827e-05,
+    "maximum_relative": 6.274082478579766e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "feedback",
+    "round": 6,
+    "rms_relative": 5.6076827580348695e-05,
+    "maximum_relative": 6.274074956713605e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "no_feedback",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "no_feedback",
+    "round": 2,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "no_feedback",
+    "round": 3,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "no_feedback",
+    "round": 4,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "no_feedback",
+    "round": 5,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "no_feedback",
+    "round": 6,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "random",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "random",
+    "round": 2,
+    "rms_relative": 2.6419323537414093e-05,
+    "maximum_relative": 3.0071003846906274e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "random",
+    "round": 3,
+    "rms_relative": 7.905236461369366e-05,
+    "maximum_relative": 9.077257961515025e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "random",
+    "round": 4,
+    "rms_relative": 5.1371588595403245e-05,
+    "maximum_relative": 5.8389742743056654e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "random",
+    "round": 5,
+    "rms_relative": 3.085408412549884e-05,
+    "maximum_relative": 3.407377780747216e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "principal",
+    "strategy": "random",
+    "round": 6,
+    "rms_relative": 4.328227592209796e-05,
+    "maximum_relative": 4.876752272423484e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "feedback",
+    "round": 1,
+    "rms_relative": 2.2866216015999228e-05,
+    "maximum_relative": 2.7026888719659366e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "feedback",
+    "round": 2,
+    "rms_relative": 2.286621600218591e-05,
+    "maximum_relative": 2.7026888867253254e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "feedback",
+    "round": 3,
+    "rms_relative": 2.286621910738985e-05,
+    "maximum_relative": 2.7026885851404914e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "feedback",
+    "round": 4,
+    "rms_relative": 2.286620618999002e-05,
+    "maximum_relative": 2.7026897757378622e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "feedback",
+    "round": 5,
+    "rms_relative": 2.2866202277720464e-05,
+    "maximum_relative": 2.7026901557624432e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "feedback",
+    "round": 6,
+    "rms_relative": 2.2866203471791734e-05,
+    "maximum_relative": 2.7026900339118955e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "no_feedback",
+    "round": 1,
+    "rms_relative": 2.2866216015999228e-05,
+    "maximum_relative": 2.7026888719659366e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "no_feedback",
+    "round": 2,
+    "rms_relative": 2.2866216015999228e-05,
+    "maximum_relative": 2.7026888719659366e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "no_feedback",
+    "round": 3,
+    "rms_relative": 2.2866216015999228e-05,
+    "maximum_relative": 2.7026888719659366e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "no_feedback",
+    "round": 4,
+    "rms_relative": 2.2866216015999228e-05,
+    "maximum_relative": 2.7026888719659366e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "no_feedback",
+    "round": 5,
+    "rms_relative": 2.2866216015999228e-05,
+    "maximum_relative": 2.7026888719659366e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "no_feedback",
+    "round": 6,
+    "rms_relative": 2.2866216015999228e-05,
+    "maximum_relative": 2.7026888719659366e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "random",
+    "round": 1,
+    "rms_relative": 2.2866216015999228e-05,
+    "maximum_relative": 2.7026888719659366e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "random",
+    "round": 2,
+    "rms_relative": 2.3623481838882284e-05,
+    "maximum_relative": 2.6057944702698693e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "random",
+    "round": 3,
+    "rms_relative": 5.905207707932722e-05,
+    "maximum_relative": 6.601564849980087e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "random",
+    "round": 4,
+    "rms_relative": 3.7324140594499886e-05,
+    "maximum_relative": 4.36840080688639e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "random",
+    "round": 5,
+    "rms_relative": 1.3359669446064559e-05,
+    "maximum_relative": 1.568556989155722e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "opposite_drift",
+    "strategy": "random",
+    "round": 6,
+    "rms_relative": 3.107547915223958e-05,
+    "maximum_relative": 3.693517285952059e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "feedback",
+    "round": 1,
+    "rms_relative": 7.384278104879884e-05,
+    "maximum_relative": 8.284429787655362e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "feedback",
+    "round": 2,
+    "rms_relative": 7.384275450679701e-05,
+    "maximum_relative": 8.284426887783418e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "feedback",
+    "round": 3,
+    "rms_relative": 7.384309966221517e-05,
+    "maximum_relative": 8.284464601673451e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "feedback",
+    "round": 4,
+    "rms_relative": 7.384275684309964e-05,
+    "maximum_relative": 8.284427141282026e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "feedback",
+    "round": 5,
+    "rms_relative": 7.384305086196638e-05,
+    "maximum_relative": 8.284459265256829e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "feedback",
+    "round": 6,
+    "rms_relative": 7.384287612504068e-05,
+    "maximum_relative": 8.284440176999021e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "no_feedback",
+    "round": 1,
+    "rms_relative": 7.384278104879884e-05,
+    "maximum_relative": 8.284429787655362e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "no_feedback",
+    "round": 2,
+    "rms_relative": 7.384278104879884e-05,
+    "maximum_relative": 8.284429787655362e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "no_feedback",
+    "round": 3,
+    "rms_relative": 7.384278104879884e-05,
+    "maximum_relative": 8.284429787655362e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "no_feedback",
+    "round": 4,
+    "rms_relative": 7.384278104879884e-05,
+    "maximum_relative": 8.284429787655362e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "no_feedback",
+    "round": 5,
+    "rms_relative": 7.384278104879884e-05,
+    "maximum_relative": 8.284429787655362e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "no_feedback",
+    "round": 6,
+    "rms_relative": 7.384278104879884e-05,
+    "maximum_relative": 8.284429787655362e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "random",
+    "round": 1,
+    "rms_relative": 7.384278104879884e-05,
+    "maximum_relative": 8.284429787655362e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "random",
+    "round": 2,
+    "rms_relative": 3.552631755885515e-05,
+    "maximum_relative": 3.99036758199433e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "random",
+    "round": 3,
+    "rms_relative": 0.00010684361363771182,
+    "maximum_relative": 0.0001202953039362309
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "random",
+    "round": 4,
+    "rms_relative": 6.374186545910199e-05,
+    "maximum_relative": 7.141936334123326e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "random",
+    "round": 5,
+    "rms_relative": 2.7552195856634282e-05,
+    "maximum_relative": 3.356977605093315e-05
+  },
+  {
+    "campaign": "fabrication",
+    "scenario": "iv_only_ambiguous",
+    "strategy": "random",
+    "round": 6,
+    "rms_relative": 3.772958184155531e-05,
+    "maximum_relative": 4.499579568078723e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "feedback",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "feedback",
+    "round": 2,
+    "rms_relative": 5.607683753535232e-05,
+    "maximum_relative": 6.27407605709523e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "feedback",
+    "round": 3,
+    "rms_relative": 5.6077025155348994e-05,
+    "maximum_relative": 6.274096717144383e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "feedback",
+    "round": 4,
+    "rms_relative": 5.6076600415438115e-05,
+    "maximum_relative": 6.274049947440808e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "feedback",
+    "round": 5,
+    "rms_relative": 5.60769238782459e-05,
+    "maximum_relative": 6.274085565274167e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "feedback",
+    "round": 6,
+    "rms_relative": 5.607699928003333e-05,
+    "maximum_relative": 6.274093867421184e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "no_feedback",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "no_feedback",
+    "round": 2,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "no_feedback",
+    "round": 3,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "no_feedback",
+    "round": 4,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "no_feedback",
+    "round": 5,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "no_feedback",
+    "round": 6,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "random",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "random",
+    "round": 2,
+    "rms_relative": 6.980058400007957e-05,
+    "maximum_relative": 7.981712326741881e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "random",
+    "round": 3,
+    "rms_relative": 2.337841290266561e-05,
+    "maximum_relative": 2.7116045860960587e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "random",
+    "round": 4,
+    "rms_relative": 5.5682834863921884e-05,
+    "maximum_relative": 6.483045855209622e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "random",
+    "round": 5,
+    "rms_relative": 9.792451429694559e-05,
+    "maximum_relative": 0.00010906869204537746
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "random",
+    "round": 6,
+    "rms_relative": 9.935212073715403e-06,
+    "maximum_relative": 2.2683115900162747e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "oracle_bias",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "oracle_bias",
+    "round": 2,
+    "rms_relative": 1.817367222488047e-05,
+    "maximum_relative": 2.22470623714252e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "oracle_bias",
+    "round": 3,
+    "rms_relative": 1.576006338384411e-05,
+    "maximum_relative": 1.9696070073076657e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "oracle_bias",
+    "round": 4,
+    "rms_relative": 1.3356260181580137e-05,
+    "maximum_relative": 1.7151088916938715e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "oracle_bias",
+    "round": 5,
+    "rms_relative": 1.0966158978426731e-05,
+    "maximum_relative": 1.4613500047322674e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261328",
+    "strategy": "oracle_bias",
+    "round": 6,
+    "rms_relative": 8.596407149079491e-06,
+    "maximum_relative": 1.2084622798096896e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "feedback",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "feedback",
+    "round": 2,
+    "rms_relative": 5.607668360228401e-05,
+    "maximum_relative": 6.274059103548974e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "feedback",
+    "round": 3,
+    "rms_relative": 5.607689292870938e-05,
+    "maximum_relative": 6.274082157467126e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "feedback",
+    "round": 4,
+    "rms_relative": 5.6076664185617864e-05,
+    "maximum_relative": 6.274056965347502e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "feedback",
+    "round": 5,
+    "rms_relative": 5.607699599315002e-05,
+    "maximum_relative": 6.274093508391015e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "feedback",
+    "round": 6,
+    "rms_relative": 5.607691436758795e-05,
+    "maximum_relative": 6.274084514333647e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "no_feedback",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "no_feedback",
+    "round": 2,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "no_feedback",
+    "round": 3,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "no_feedback",
+    "round": 4,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "no_feedback",
+    "round": 5,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "no_feedback",
+    "round": 6,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "random",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "random",
+    "round": 2,
+    "rms_relative": 7.421199345384445e-06,
+    "maximum_relative": 1.13382583524799e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "random",
+    "round": 3,
+    "rms_relative": 1.856537885662894e-05,
+    "maximum_relative": 2.1822110483011048e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "random",
+    "round": 4,
+    "rms_relative": 6.578661348734649e-05,
+    "maximum_relative": 7.599828724048601e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "random",
+    "round": 5,
+    "rms_relative": 1.3870000587918158e-05,
+    "maximum_relative": 1.748301022013402e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "random",
+    "round": 6,
+    "rms_relative": 5.993319108229257e-05,
+    "maximum_relative": 6.931248374476872e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "oracle_bias",
+    "round": 1,
+    "rms_relative": 5.6076999706093024e-05,
+    "maximum_relative": 6.274093914412606e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "oracle_bias",
+    "round": 2,
+    "rms_relative": 1.817367222488047e-05,
+    "maximum_relative": 2.22470623714252e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "oracle_bias",
+    "round": 3,
+    "rms_relative": 1.576006338384411e-05,
+    "maximum_relative": 1.9696070073076657e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "oracle_bias",
+    "round": 4,
+    "rms_relative": 1.3356260181580137e-05,
+    "maximum_relative": 1.7151088916938715e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "oracle_bias",
+    "round": 5,
+    "rms_relative": 1.0966158978426731e-05,
+    "maximum_relative": 1.4613500047322674e-05
+  },
+  {
+    "campaign": "fresh_factory",
+    "scenario": "noncanceling_261329",
+    "strategy": "oracle_bias",
+    "round": 6,
+    "rms_relative": 8.596407149079491e-06,
+    "maximum_relative": 1.2084622798096896e-05
+  }
+]

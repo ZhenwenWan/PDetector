@@ -1,0 +1,29 @@
+[
+  {
+    "mesh_factor": 1,
+    "last_converged_V": 0.5339843750000001,
+    "last_converged_peak_K": 447.98821638227093,
+    "max_converged_peak_K": 447.98821638227093,
+    "failed_attempts": 9,
+    "temperature_rejections": 20742,
+    "final_reason": "Newton limit: residual 3.64e-05"
+  },
+  {
+    "mesh_factor": 2,
+    "last_converged_V": 0.5339843750000001,
+    "last_converged_peak_K": 447.988209123293,
+    "max_converged_peak_K": 447.988209123293,
+    "failed_attempts": 9,
+    "temperature_rejections": 19254,
+    "final_reason": "Newton limit: residual 1.66e-05"
+  },
+  {
+    "mesh_factor": 4,
+    "last_converged_V": 0.5339843750000001,
+    "last_converged_peak_K": 447.98820726523303,
+    "max_converged_peak_K": 447.98820726523303,
+    "failed_attempts": 9,
+    "temperature_rejections": 19487,
+    "final_reason": "Newton limit: residual 8.62e-06"
+  }
+]

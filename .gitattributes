@@ -32,3 +32,8 @@ pdetector/results/one_layer/**/*.json -diff
 validation/one_layer/evidence/** -text whitespace=cr-at-eol
 validation/one_layer/evidence/**/*.json -diff
 *.gz binary
+
+# R2 evidence hashes also bind exact Windows-generated JSON/CSV bytes.
+validation/one_layer/r2/evidence/** -text whitespace=cr-at-eol
+validation/one_layer/r2/evidence/**/*.json -diff
+validation/one_layer/r2/*.log -text whitespace=cr-at-eol,-blank-at-eol

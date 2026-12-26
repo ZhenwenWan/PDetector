@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "r1_files_preserved": 667,
+  "frozen_physics_files": 9,
+  "r1_unseen_devices_rechecked": 32,
+  "same_saved_calibration_measurements": 15,
+  "identical_weight_repeats": 3,
+  "independent_conservation_points": 183,
+  "audited_r2_fabrication_observations": 102,
+  "maximum_proposal_verification_rms": 0.00010684361363771182,
+  "maximum_proposal_verification_point": 0.0001202953039362309,
+  "scope": "Hash, saved-output and numerical accounting audit; not real-wafer validation"
+}

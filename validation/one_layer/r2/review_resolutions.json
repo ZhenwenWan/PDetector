@@ -1,0 +1,314 @@
+[
+  {
+    "id": "S-1",
+    "status_en": "Addressed before R2; independently rechecked",
+    "description_en": "R1 strict audit already exists at e7b6a97. R2 independently reconstructs all 183 converged profiles with the unchanged one-particle/s floor.",
+    "status_zh": "R2 前已修复并独立复核",
+    "description_zh": "e7b6a97 已有严格审计。R2 对 183 个收敛场独立重建，保留每秒 1 个粒子的原定分母下限。",
+    "evidence": "evidence/simulator/independent_conservation.json"
+  },
+  {
+    "id": "S-2",
+    "status_en": "Addressed",
+    "description_en": "Complete grouped tables print all distinguishing electrical, optical, thermal, geometry and voltage settings, linked by case ID.",
+    "status_zh": "已处理",
+    "description_zh": "按案例编号关联的完整分组表列出所有区分电学、光学、热学、几何及偏压的设置。",
+    "evidence": "REPORT_R2.md, Chapter 1.2"
+  },
+  {
+    "id": "S-3",
+    "status_en": "Addressed",
+    "description_en": "Method section separates governing equations, FVM/Newton/continuation, row scales and 1e-10 solver tolerance from the 1e-8 acceptance gate.",
+    "status_zh": "已处理",
+    "description_zh": "方法节区分控制方程、有限体积/牛顿/续算、行尺度，以及 1e-10 求解容差与 1e-8 验收阈值。",
+    "evidence": "methods.py:SIMULATOR"
+  },
+  {
+    "id": "S-4",
+    "status_en": "Addressed",
+    "description_en": "New reconstruction derives control-volume widths and Beer-Lambert generation from exported x/config, without native volume/generation arrays.",
+    "status_zh": "已处理",
+    "description_zh": "新重建依据导出坐标/配置计算控制体宽度及 Beer-Lambert 产生率，不用原生体积/产生率数组。",
+    "evidence": "science.py:independent_balance"
+  },
+  {
+    "id": "S-5",
+    "status_en": "Extended with retained failure",
+    "description_en": "Fresh p-type/high-heating T36 and changed-thickness T37 converge; T39 tests unsaturated illuminated transport with different diameter. T38 fails and stays unsupported.",
+    "status_zh": "已扩展并保留失败",
+    "description_zh": "新增 p 型强发热 T36、改变厚度 T37 收敛；T39 测试不同直径的未饱和光照输运。T38 失败，保持不支持。",
+    "evidence": "evidence/simulator/supplementary_cases.json"
+  },
+  {
+    "id": "S-6",
+    "status_en": "Addressed without breaking frozen fingerprint",
+    "description_en": "External validation instrumentation records peak T, iteration residuals and temperature-bound rejections on all three S33 meshes. Last converged peak is 447.988 K; no claim of physical nonexistence.",
+    "status_zh": "在保留冻结指纹前提下处理",
+    "description_zh": "验证层外部追踪记录三种 S33 网格的最高温度、迭代残差及温度越界拒绝。最后收敛最高温度 447.988 K；不宣称物理解不存在。",
+    "evidence": "evidence/simulator/S33_trace_summary.json"
+  },
+  {
+    "id": "S-7",
+    "status_en": "Addressed",
+    "description_en": "Thermal plots use millikelvin/log-rise detail; independent dark errors and mesh figures resolve formerly hidden differences.",
+    "status_zh": "已处理",
+    "description_zh": "热图采用毫开尔文/对数温升细节；独立暗态误差和网格图展示此前被遮蔽的差异。",
+    "evidence": "figures/*/thermal_boundaries.png, dark_reference.png, meshes.png"
+  },
+  {
+    "id": "S-8",
+    "status_en": "Addressed",
+    "description_en": "Observed adjacent-grid ratios are tabulated with grid spacings. Ratios near four are evidence, not proof of asymptotic second order.",
+    "status_zh": "已处理",
+    "description_zh": "列表给出相邻网格观察比值及间距；接近四是证据，不是渐近二阶的证明。",
+    "evidence": "REPORT_R2.md, Chapter 1.3"
+  },
+  {
+    "id": "S-9",
+    "status_en": "Addressed in versioned R2 audit",
+    "description_en": "R1 records stay unchanged. R2 isothermal heat metrics are null and thermal_enforced=False.",
+    "status_zh": "在版本化 R2 审计中处理",
+    "description_zh": "R1 记录不变。R2 等温热指标为空，thermal_enforced=False。",
+    "evidence": "evidence/simulator/independent_conservation.json"
+  },
+  {
+    "id": "S-10",
+    "status_en": "Addressed with interpretation correction",
+    "description_en": "Total current/photon ratio includes dark conduction and is not quantum efficiency. Also report incremental light-minus-independent-dark gain and a heuristic lifetime/transit scale; no new acceptance gate.",
+    "status_zh": "已处理并修正解释",
+    "description_zh": "总电流/光子比包含暗态传导，不是量子效率。另列光照减独立暗态的增量增益和寿命/渡越启发式尺度；不新增验收阈值。",
+    "evidence": "evidence/derived/photo_gain_diagnostics.json"
+  },
+  {
+    "id": "S-11",
+    "status_en": "Partly extended; explicit gap",
+    "description_en": "Dark S06 refinements at meshes 2/4 pass; S33 fine-mesh traces retained. Nonzero external heat is not a one-layer UI input and remains outside this workspace qualification.",
+    "status_zh": "部分扩展；明确缺口",
+    "description_zh": "暗态 S06 的网格 2/4 加密通过，保留 S33 细网格追踪。非零外加热不是单层界面输入，仍不在该工作区认证范围。",
+    "evidence": "evidence/simulator/dark_refinements.json"
+  },
+  {
+    "id": "U-1",
+    "status_en": "Addressed",
+    "description_en": "Actual frozen width 32, 3 members, 22 heads, 16 SVD modes, scaling and 800/200/20 training are documented from bundle/source, including original splits and validation/test results.",
+    "status_zh": "已处理",
+    "description_zh": "依据包与源码记录实际宽度 32、3 成员、22 输出、16 SVD 模式、缩放及 800/200/20 训练，并列原始划分与验证/测试结果。",
+    "evidence": "methods.py:SURROGATE; REPORT_R2.md, Chapter 2"
+  },
+  {
+    "id": "U-2",
+    "status_en": "Added preregistered fresh diagnostic",
+    "description_en": "24 new devices compare released, polynomial-only and an isolated physics_steps=0 clone. Pure-data slightly wins current error in this seed; no PINN advantage or production replacement is claimed.",
+    "status_zh": "增加预注册新诊断",
+    "description_zh": "24 个新器件比较已发布、多项式及隔离的 physics_steps=0 副本。该种子纯数据电流误差略优；不宣称 PINN 优势，也不替换生产包。",
+    "evidence": "evidence/surrogate/metrics.json; evidence/derived/surrogate_field_diagnostics.json"
+  },
+  {
+    "id": "U-3",
+    "status_en": "Addressed",
+    "description_en": "Explain transformed squared mean training loss, target-based row scaling and current scale versus unrescaled maximum residual on new fields. These are not interchangeable convergence quantities.",
+    "status_zh": "已处理",
+    "description_zh": "解释训练变换均方损失、目标场行尺度及电流尺度，与新场未重新缩放最大残差的差别；不可互当收敛指标。",
+    "evidence": "methods.py:SURROGATE; figures/*/surrogate_fields.png"
+  },
+  {
+    "id": "U-4",
+    "status_en": "Addressed",
+    "description_en": "Expanded per-device diagnostics, split benchmarks and seven fallback probes are printed; stored R1 outputs are re-audited with the unchanged model.",
+    "status_zh": "已处理",
+    "description_zh": "打印扩展逐器件诊断、划分基准及七个回退探针；用未改变模型重新审计 R1 保存输出。",
+    "evidence": "REPORT_R2.md, Chapter 2.2-2.3; audit.py"
+  },
+  {
+    "id": "U-5",
+    "status_en": "Addressed by scope and guard tests",
+    "description_en": "2D split map and boundary tests are provided. Domain guards reject extrapolation; broad-domain surrogate accuracy is not claimed or relabelled as a fallback success.",
+    "status_zh": "通过范围及保护测试处理",
+    "description_zh": "提供二维划分图与边界测试。域保护拒绝外推；不宣称宽域代理精度，也不把物理回退算作代理成功。",
+    "evidence": "figures/*/surrogate_domain.png; ../evidence/surrogate/guards.json"
+  },
+  {
+    "id": "U-6",
+    "status_en": "Addressed",
+    "description_en": "2D error map, full bias heatmap, log error/gate plot and resolved field residuals replace aggregate-only visual emphasis.",
+    "status_zh": "已处理",
+    "description_zh": "二维误差图、全偏压热图、对数误差/阈值图及放大的场残差取代仅强调汇总结果的展示。",
+    "evidence": "figures/*/surrogate_domain.png, surrogate_heatmap.png"
+  },
+  {
+    "id": "U-7",
+    "status_en": "Addressed",
+    "description_en": "Separate ZIP-load milliseconds, warm 50-call timings and fresh full-curve solver timing; these are R1 single-machine compute measurements, not productivity.",
+    "status_zh": "已处理",
+    "description_zh": "区分 ZIP 加载毫秒数、50 次预热调用及新完整曲线求解计时；它们是 R1 单机计算测量，不是生产率。",
+    "evidence": "figures/*/surrogate_timing_coverage.png"
+  },
+  {
+    "id": "U-8",
+    "status_en": "Explicit limitation",
+    "description_en": "Empirical counts are reported with correlated biases and uncalibrated ensemble spread. Conformal/jackknife or externally calibrated prediction intervals remain future work.",
+    "status_zh": "明确限制",
+    "description_zh": "经验计数注明偏压相关和集成离散未校准；共形/刀切或外部校准预测区间仍属后续工作。",
+    "evidence": "REPORT_R2.md, Chapter 2.4"
+  },
+  {
+    "id": "C-1",
+    "status_en": "Reproduced, fixed, regression tested",
+    "description_en": "C01 changed-initial weights differed by up to 5.87% before the fix. Validation-fixed error-budget weights are now exactly identical on three same-observation repeats.",
+    "status_zh": "已复现、修复并回归测试",
+    "description_zh": "修复前 C01 更换初值后权重最多差 5.87%；验证集固定误差预算使三组同观测复测的权重完全相同。",
+    "evidence": "evidence/development/before/weighting_defect.json; evidence/calibrator/initial_guess_repeats.json"
+  },
+  {
+    "id": "C-2",
+    "status_en": "Co-flags added; review inference corrected",
+    "description_en": "High correlation and cond>20 warn separately. They do not automatically prove nonidentifiability: C03 can remain locally full-rank with narrow intervals at negligible noise. Global uniqueness is still unproven.",
+    "status_zh": "增加共存标记；修正评审推断",
+    "description_zh": "高相关和条件数>20 分别警告，不能自动证明不可辨识：噪声极小时 C03 仍可局部满秩且区间较窄。全局唯一依然未证明。",
+    "evidence": "pdetector/test_validation_r2.py:CalibrationR2Tests; methods.py:CALIBRATOR"
+  },
+  {
+    "id": "C-3",
+    "status_en": "Original miss preserved; interpretation strengthened",
+    "description_en": "R1 C01 local interval misses truth; R2 covers it under the preregistered budget, without tuning to final truth. C05 raw chi-square is explained by emulator discrepancy relative to the small instrument floor; coverage remains unqualified.",
+    "status_zh": "保留原始漏真值并加强解释",
+    "description_zh": "R1 C01 局部区间漏真值；R2 按预注册预算覆盖，未按最终真值调参。解释 C05 原始卡方来自相对极小仪器下限的代理误差；覆盖率仍未认证。",
+    "evidence": "figures/*/weighting_fix.png; REPORT_R2.md, Chapter 3.3"
+  },
+  {
+    "id": "C-4",
+    "status_en": "Fixed and regression tested",
+    "description_en": "Relative discrepancy conversion uses max(abs(observed),1e-10 A), with absolute validation RMS retained; zero-current weighting no longer drops the floor.",
+    "status_zh": "已修复并回归测试",
+    "description_zh": "相对误差转换采用 max(|观测|,1e-10 A)，并保留验证绝对 RMS；零电流权重不再丢失下限。",
+    "evidence": "pdetector/calibrator.py:emulator_error_budget"
+  },
+  {
+    "id": "C-5",
+    "status_en": "Addressed",
+    "description_en": "Print objective/settings, complete unknown/known/initial/bounds/prior configurations, covariance diagnostics, local intervals, raw/effective residuals, repeats and guards.",
+    "status_zh": "已处理",
+    "description_zh": "打印目标/设置、完整未知/已知/初值/边界/先验配置、协方差诊断、局部区间、原始/有效残差、复测及保护案例。",
+    "evidence": "REPORT_R2.md, Chapter 3"
+  },
+  {
+    "id": "C-6",
+    "status_en": "Fixed and regression tested",
+    "description_en": "C14 simultaneously exposes bound_limited=True and non_unique=True while preserving the original primary status precedence.",
+    "status_zh": "已修复并回归测试",
+    "description_zh": "C14 同时显示 bound_limited=True、non_unique=True，保留原主状态优先顺序。",
+    "evidence": "pdetector/test_validation_r2.py:test_boundary_and_nonunique_flags_coexist"
+  },
+  {
+    "id": "C-7",
+    "status_en": "Added bounded API diagnostics; distinct-condition gap retained",
+    "description_en": "CSV roundtrip, controlled linear/Huber/soft-L1 outlier, duplicated compatible multi-measurement concatenation and poor-fit rejection were run. No new operating-condition model or general robustness/coverage is claimed.",
+    "status_zh": "增加有界接口诊断；保留不同条件缺口",
+    "description_zh": "运行 CSV 往返、线性/Huber/soft-L1 受控异常值、重复兼容多测量拼接及差拟合拒绝。不宣称新工作条件模型或一般稳健性/覆盖率。",
+    "evidence": "evidence/interfaces/summary.json"
+  },
+  {
+    "id": "C-8",
+    "status_en": "Addressed by stratified reporting and scope",
+    "description_en": "Report interval inclusion counts separately for locally identified and nonunique fits. Wide untruncated intervals and the small correlated sample do not validate nominal 95% coverage.",
+    "status_zh": "通过分组报告及范围处理",
+    "description_zh": "分别报告局部可辨识与不唯一拟合的区间包含计数。宽未截断区间及小规模相关样本不能验证名义 95% 覆盖率。",
+    "evidence": "REPORT_R2.md, Chapter 3.3-3.4"
+  },
+  {
+    "id": "C-9",
+    "status_en": "Addressed",
+    "description_en": "All 15×6 bias residuals, selected instrument-error-bar curves and native/effective residual comparisons are visible. Independent fixtures are distinguished from true same-observation repeats.",
+    "status_zh": "已处理",
+    "description_zh": "展示全部 15×6 偏压残差、选定仪器误差棒曲线及原生/有效残差比较；区分独立固定案例与真正同观测复测。",
+    "evidence": "figures/*/calibration_residuals.png, calibration_curves.png"
+  },
+  {
+    "id": "C-10",
+    "status_en": "Documented unchanged rule",
+    "description_en": "Near-equivalent alternatives use delta(2*cost)<=1 and unit distance>0.05. Robust objective and unrobustified chi-square are distinguished.",
+    "status_zh": "记录原定规则",
+    "description_zh": "近等价替代解使用 delta(2*cost)<=1 及单位距离>0.05；区分稳健目标与未稳健化卡方。",
+    "evidence": "methods.py:CALIBRATOR"
+  },
+  {
+    "id": "F-1",
+    "status_en": "Addressed",
+    "description_en": "Full scenario, target, bias/drift/scatter, noise, seed, optimizer, P0/Q/R, bounds and budget tables accompany the Kalman equations.",
+    "status_zh": "已处理",
+    "description_zh": "在卡尔曼方程之外，完整列表给出场景、目标、偏差/漂移/离散、噪声、种子、优化器、P0/Q/R、边界及预算。",
+    "evidence": "methods.py:FABRICATION; REPORT_R2.md, Chapter 4.2"
+  },
+  {
+    "id": "F-2",
+    "status_en": "Fixed and tested",
+    "description_en": "R2 baseline calibration can be eligible without updating the filter. Counts distinguish calibration eligibility, applied updates and later proposals using an applied update.",
+    "status_zh": "已修复并测试",
+    "description_zh": "R2 基线校准可满足资格而不更新滤波器；分别计数校准资格、实际更新及后续使用已应用更新的建议。",
+    "evidence": "pdetector/fabrication.py:ingest; FabricationR2Tests"
+  },
+  {
+    "id": "F-3",
+    "status_en": "Confirmed cancellation; precise equivalence correction",
+    "description_en": "Retain both original canceling cases and add two fresh noncanceling seeds. No learning in ambiguous case. Review byte-identical assertion is not exact: max measured difference is 3.176e-13 A from optimizer numerics, not learned bias.",
+    "status_zh": "确认抵消；精确修正等价性",
+    "description_zh": "保留两个原抵消案例，并增加两个不抵消种子。歧义案例没有学习；评审的字节相同说法并不精确，优化数值导致最大实测差 3.176e-13 A，而非学得偏差。",
+    "evidence": "evidence/derived/ambiguous_strategy_equivalence.json; evidence/fresh_factory"
+  },
+  {
+    "id": "F-4",
+    "status_en": "Fixed semantics and elapsed drift; review comparison qualified",
+    "description_en": "Forecast includes elapsed Q. Latent and prospective/conditional observation bands are distinct. Empirical counts are reported for the correct clean/measured target; latent-versus-noisy coverage alone is not a latent-calibration test.",
+    "status_zh": "修正语义及累计漂移；限定评审比较",
+    "description_zh": "预测计入累计 Q，区分潜在与事前/条件观测区间。按正确无噪/实测对象报告经验计数；潜在对含噪覆盖率本身不是潜在校准检验。",
+    "evidence": "pdetector/fabrication.py:forecast_covariance,propose; figures/*/coverage.png"
+  },
+  {
+    "id": "F-5",
+    "status_en": "Limited fresh benchmark; powered study deferred",
+    "description_en": "Two preregistered noncanceling seeds add a mean-bias oracle and property/bias metrics. A 20-30 seed study remains explicitly deferred; no universal efficiency claim is made.",
+    "status_zh": "有限新基准；延后充分功效研究",
+    "description_zh": "两个预注册不抵消种子加入平均偏差真值基准及属性/偏差指标；20-30 种子的研究明确延后，不宣称普遍效率。",
+    "evidence": "evidence/fresh_factory/factory_protocol.json; PLAN_R2.md"
+  },
+  {
+    "id": "F-6",
+    "status_en": "Addressed",
+    "description_en": "Independently recompute every clean/observed NRMSE, inferred-property error, true-mean-bias error and target-property distance using audit-only truth. These never enter production choices.",
+    "status_zh": "已处理",
+    "description_zh": "用仅供审计真值独立重算每轮无噪/实测 NRMSE、推断属性误差、真实平均偏差误差及目标属性距离；均不进入正式决策。",
+    "evidence": "factory.py:analyze; evidence/*factory*/**/audit_metrics.json"
+  },
+  {
+    "id": "F-7",
+    "status_en": "Addressed",
+    "description_en": "Plots separate N/mobility units, show target differences with instrument error bars, hidden true bias lines, zoomed later-round prediction bands and explicit overlaps.",
+    "status_zh": "已处理",
+    "description_zh": "图中分开掺杂/迁移率单位，展示带仪器误差棒的目标差异、隐藏真实偏差参考线、后期预测区间放大及明确重合说明。",
+    "evidence": "figures/*/principal_responses.png, properties_*.png, bias_*.png, prediction_bands.png"
+  },
+  {
+    "id": "F-8",
+    "status_en": "Added guard regression and retained actual-OOD example",
+    "description_en": "Expected-material out-of-domain rejection leaves state unchanged. Principal random round 3 actual material leaves the surrogate domain; native factory still solves and calibration rejects bounded feedback.",
+    "status_zh": "增加保护回归并保留实际域外示例",
+    "description_zh": "预期材料越界拒绝且不改变状态。主案例随机第 3 轮实际材料越出代理域，原生制造仍求解，校准拒绝受边界限制的反馈。",
+    "evidence": "FabricationR2Tests:test_invalid_assumptions_and_expected_outside_domain_are_rejected; evidence/fabrication/principal/random"
+  },
+  {
+    "id": "F-9",
+    "status_en": "Addressed and independently audited",
+    "description_en": "All 102 R2 proposal agreements are printed and checked against stored native verification outputs; maximum remains far below unchanged 2%/5% gates.",
+    "status_zh": "已处理并独立审计",
+    "description_zh": "打印全部 102 个 R2 建议的一致性，并对保存的原生复核输出检查；最大误差仍远低于原定 2%/5% 阈值。",
+    "evidence": "evidence/proposal_verifications.json; figures/*/proposal_verification.png"
+  },
+  {
+    "id": "F-10",
+    "status_en": "Implemented validated API inputs",
+    "description_en": "create accepts finite two-dimensional process scatter/drift standard deviations and an optional instrument plan. Existing defaults stay intact; dedicated advanced UI editors are not added.",
+    "status_zh": "实现经过校验的接口输入",
+    "description_zh": "create 接受有限二维过程离散/漂移标准差及可选仪器计划，保留原默认值；未另加专用高级界面编辑器。",
+    "evidence": "pdetector/fabrication.py:create; FabricationR2Tests"
+  }
+]

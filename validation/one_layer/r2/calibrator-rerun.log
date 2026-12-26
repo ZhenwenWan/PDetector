@@ -1,0 +1,16 @@
+R2 calibration C01
+R2 calibration C02
+R2 calibration C03
+R2 calibration C04
+R2 calibration C05
+R2 calibration C06
+R2 calibration C07
+R2 calibration C08
+R2 calibration C09
+R2 calibration C10
+R2 calibration C11
+R2 calibration C12
+R2 calibration C13
+R2 calibration C14
+R2 calibration C15
+calibrator {'cases': 15, 'repeats': 3, 'guards': 3, 'status_counts': {'identified': 11, 'non_unique': 4}, 'wall_seconds': 16.914459299999635}

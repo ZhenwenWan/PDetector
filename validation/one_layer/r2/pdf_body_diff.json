@@ -1,0 +1,18 @@
+{
+  "en": {
+    "pages": 89,
+    "changed_page_bodies_since_previous_review": [
+      "page-57.png"
+    ],
+    "changed_pages_full_size_inspected": true,
+    "pdf_sha256": "357f264aaa98092aa0ec648d4b2c34f889bf15d3e4c7e1ecfc9aa77ddcaebe36"
+  },
+  "zh": {
+    "pages": 88,
+    "changed_page_bodies_since_previous_review": [
+      "page-57.png"
+    ],
+    "changed_pages_full_size_inspected": true,
+    "pdf_sha256": "0d2222577ccb1889de0226daf8aa82e3f0221823891366da755998936ef5a4ea"
+  }
+}

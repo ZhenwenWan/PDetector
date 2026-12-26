@@ -1,0 +1,110 @@
+[
+  {
+    "id": "S17",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 3987287.470631554,
+    "terminal_ratio_abs": 5172271.1785503,
+    "incremental_photo_gain_abs": 0.9416728467387611,
+    "lifetime_transit_scale": 146.33417326129484,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S18",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 3113886948.0895596,
+    "terminal_ratio_abs": 94.72914216597079,
+    "incremental_photo_gain_abs": 0.948541545532899,
+    "lifetime_transit_scale": 71.08644660624621,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S19",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 427899908241.1303,
+    "terminal_ratio_abs": 490.1514076684282,
+    "incremental_photo_gain_abs": 0.8701137315772646,
+    "lifetime_transit_scale": 13.576701903057316,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S20",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 174112919.0411277,
+    "terminal_ratio_abs": 2622979.971048902,
+    "incremental_photo_gain_abs": 0.9556298142178048,
+    "lifetime_transit_scale": 163.84979506331064,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S21",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 22905230382.31933,
+    "terminal_ratio_abs": 7122224.206788843,
+    "incremental_photo_gain_abs": 0.25592862408131933,
+    "lifetime_transit_scale": 107.56890328350708,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S22",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 299529935768.7912,
+    "terminal_ratio_abs": 2604.4370530751453,
+    "incremental_photo_gain_abs": 0.02041840996417436,
+    "lifetime_transit_scale": 26.77746416021944,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S23",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 2791101.229442088,
+    "terminal_ratio_abs": 7623054.618510648,
+    "incremental_photo_gain_abs": 0.9608623655337356,
+    "lifetime_transit_scale": 176.84524601274575,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S24",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 2179720863.6626916,
+    "terminal_ratio_abs": 402.15906382856105,
+    "incremental_photo_gain_abs": 0.951810208364655,
+    "lifetime_transit_scale": 124.04107792731504,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S25",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 21394995412.056534,
+    "terminal_ratio_abs": 28291.057160787557,
+    "incremental_photo_gain_abs": 0.9240004268469992,
+    "lifetime_transit_scale": 39.277140792854404,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S26",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 8705645.952056395,
+    "terminal_ratio_abs": 27140891.922896035,
+    "incremental_photo_gain_abs": 0.9454824561090173,
+    "lifetime_transit_scale": 146.33417326129484,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S27",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 1636087884.451382,
+    "terminal_ratio_abs": 66466129.74797719,
+    "incremental_photo_gain_abs": 0.34126815287156137,
+    "lifetime_transit_scale": 71.08644660624621,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  },
+  {
+    "id": "S28",
+    "bias_V": 2.0,
+    "absorbed_photons_s": 21394995412.056534,
+    "terminal_ratio_abs": 18231.11207396138,
+    "incremental_photo_gain_abs": 0.020048688990039615,
+    "lifetime_transit_scale": 13.576701903057316,
+    "scope": "Terminal ratio includes dark conduction and is not quantum efficiency. Incremental response subtracts the independent dark analytic reference; lifetime/transit expression is a heuristic scale, not a gate."
+  }
+]

@@ -1,0 +1,533 @@
+[
+  {
+    "scenario": "principal",
+    "strategy": "feedback",
+    "coverage": {
+      "latent_clean_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "latent_clean_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "legacy_latent_measured_hits_all": {
+        "hits": 28,
+        "points": 36,
+        "fraction": 0.7777777777777778
+      },
+      "legacy_latent_measured_hits_rounds2_6": {
+        "hits": 23,
+        "points": 30,
+        "fraction": 0.7666666666666667
+      },
+      "conditional_observation_hits_all": {
+        "hits": 34,
+        "points": 36,
+        "fraction": 0.9444444444444444
+      },
+      "conditional_observation_hits_rounds2_6": {
+        "hits": 28,
+        "points": 30,
+        "fraction": 0.9333333333333333
+      },
+      "prospective_observation_hits_all": {
+        "hits": 34,
+        "points": 36,
+        "fraction": 0.9444444444444444
+      },
+      "prospective_observation_hits_rounds2_6": {
+        "hits": 28,
+        "points": 30,
+        "fraction": 0.9333333333333333
+      }
+    },
+    "bias_rmse_last": 0.020722907630177114,
+    "observed_best": 0.0046488352076657,
+    "clean_best": 0.0022778001723643424,
+    "observed_last": 0.009243484045995861,
+    "clean_last": 0.00900363064644015,
+    "calibration_accepted": 6,
+    "feedback_updates_applied": 6,
+    "later_proposals_using_applied_updates": 5,
+    "verification_max_rms": 5.6076999706093024e-05,
+    "verification_max_point": 6.274093914412606e-05,
+    "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+    "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+    "legacy": false
+  },
+  {
+    "scenario": "principal",
+    "strategy": "no_feedback",
+    "coverage": {
+      "latent_clean_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "latent_clean_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "legacy_latent_measured_hits_all": {
+        "hits": 30,
+        "points": 36,
+        "fraction": 0.8333333333333334
+      },
+      "legacy_latent_measured_hits_rounds2_6": {
+        "hits": 25,
+        "points": 30,
+        "fraction": 0.8333333333333334
+      },
+      "conditional_observation_hits_all": {
+        "hits": 35,
+        "points": 36,
+        "fraction": 0.9722222222222222
+      },
+      "conditional_observation_hits_rounds2_6": {
+        "hits": 29,
+        "points": 30,
+        "fraction": 0.9666666666666667
+      },
+      "prospective_observation_hits_all": {
+        "hits": 35,
+        "points": 36,
+        "fraction": 0.9722222222222222
+      },
+      "prospective_observation_hits_rounds2_6": {
+        "hits": 29,
+        "points": 30,
+        "fraction": 0.9666666666666667
+      }
+    },
+    "bias_rmse_last": 0.13860916275629115,
+    "observed_best": 0.04840217029663383,
+    "clean_best": 0.045916602761286784,
+    "observed_last": 0.0620650358244348,
+    "clean_last": 0.06224323487052287,
+    "calibration_accepted": 6,
+    "feedback_updates_applied": 0,
+    "later_proposals_using_applied_updates": 0,
+    "verification_max_rms": 5.6076999706093024e-05,
+    "verification_max_point": 6.274093914412606e-05,
+    "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+    "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+    "legacy": false
+  },
+  {
+    "scenario": "principal",
+    "strategy": "random",
+    "coverage": {
+      "latent_clean_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "latent_clean_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "legacy_latent_measured_hits_all": {
+        "hits": 30,
+        "points": 36,
+        "fraction": 0.8333333333333334
+      },
+      "legacy_latent_measured_hits_rounds2_6": {
+        "hits": 25,
+        "points": 30,
+        "fraction": 0.8333333333333334
+      },
+      "conditional_observation_hits_all": {
+        "hits": 35,
+        "points": 36,
+        "fraction": 0.9722222222222222
+      },
+      "conditional_observation_hits_rounds2_6": {
+        "hits": 29,
+        "points": 30,
+        "fraction": 0.9666666666666667
+      },
+      "prospective_observation_hits_all": {
+        "hits": 35,
+        "points": 36,
+        "fraction": 0.9722222222222222
+      },
+      "prospective_observation_hits_rounds2_6": {
+        "hits": 29,
+        "points": 30,
+        "fraction": 0.9666666666666667
+      }
+    },
+    "bias_rmse_last": 0.13860916275629115,
+    "observed_best": 0.0022267745357742092,
+    "clean_best": 0.0005996361635646239,
+    "observed_last": 0.10047437485344224,
+    "clean_last": 0.10069590888657648,
+    "calibration_accepted": 5,
+    "feedback_updates_applied": 0,
+    "later_proposals_using_applied_updates": 0,
+    "verification_max_rms": 7.905236461369366e-05,
+    "verification_max_point": 9.077257961515025e-05,
+    "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+    "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+    "legacy": false
+  },
+  {
+    "scenario": "opposite_drift",
+    "strategy": "feedback",
+    "coverage": {
+      "latent_clean_hits_all": {
+        "hits": 31,
+        "points": 36,
+        "fraction": 0.8611111111111112
+      },
+      "latent_clean_hits_rounds2_6": {
+        "hits": 25,
+        "points": 30,
+        "fraction": 0.8333333333333334
+      },
+      "legacy_latent_measured_hits_all": {
+        "hits": 25,
+        "points": 36,
+        "fraction": 0.6944444444444444
+      },
+      "legacy_latent_measured_hits_rounds2_6": {
+        "hits": 20,
+        "points": 30,
+        "fraction": 0.6666666666666666
+      },
+      "conditional_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "conditional_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      }
+    },
+    "bias_rmse_last": 0.006523998405663436,
+    "observed_best": 0.004977903998630035,
+    "clean_best": 0.0009085002968485571,
+    "observed_last": 0.0062842683097037305,
+    "clean_last": 0.0029837483543361807,
+    "calibration_accepted": 6,
+    "feedback_updates_applied": 6,
+    "later_proposals_using_applied_updates": 5,
+    "verification_max_rms": 2.286621910738985e-05,
+    "verification_max_point": 2.7026901557624432e-05,
+    "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+    "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+    "legacy": false
+  },
+  {
+    "scenario": "opposite_drift",
+    "strategy": "no_feedback",
+    "coverage": {
+      "latent_clean_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "latent_clean_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "legacy_latent_measured_hits_all": {
+        "hits": 30,
+        "points": 36,
+        "fraction": 0.8333333333333334
+      },
+      "legacy_latent_measured_hits_rounds2_6": {
+        "hits": 25,
+        "points": 30,
+        "fraction": 0.8333333333333334
+      },
+      "conditional_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "conditional_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      }
+    },
+    "bias_rmse_last": 0.1237436867076458,
+    "observed_best": 0.004977903998630035,
+    "clean_best": 0.000887787663899988,
+    "observed_last": 0.008227964169205852,
+    "clean_last": 0.007968371742761942,
+    "calibration_accepted": 6,
+    "feedback_updates_applied": 0,
+    "later_proposals_using_applied_updates": 0,
+    "verification_max_rms": 2.2866216015999228e-05,
+    "verification_max_point": 2.7026888719659366e-05,
+    "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+    "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+    "legacy": false
+  },
+  {
+    "scenario": "opposite_drift",
+    "strategy": "random",
+    "coverage": {
+      "latent_clean_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "latent_clean_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "legacy_latent_measured_hits_all": {
+        "hits": 30,
+        "points": 36,
+        "fraction": 0.8333333333333334
+      },
+      "legacy_latent_measured_hits_rounds2_6": {
+        "hits": 25,
+        "points": 30,
+        "fraction": 0.8333333333333334
+      },
+      "conditional_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "conditional_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      }
+    },
+    "bias_rmse_last": 0.1237436867076458,
+    "observed_best": 0.004977903998630035,
+    "clean_best": 0.0013682605298568037,
+    "observed_last": 0.03705147455987161,
+    "clean_last": 0.038070129918934416,
+    "calibration_accepted": 6,
+    "feedback_updates_applied": 0,
+    "later_proposals_using_applied_updates": 0,
+    "verification_max_rms": 5.905207707932722e-05,
+    "verification_max_point": 6.601564849980087e-05,
+    "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+    "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+    "legacy": false
+  },
+  {
+    "scenario": "iv_only_ambiguous",
+    "strategy": "feedback",
+    "coverage": {
+      "latent_clean_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "latent_clean_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "legacy_latent_measured_hits_all": {
+        "hits": 30,
+        "points": 36,
+        "fraction": 0.8333333333333334
+      },
+      "legacy_latent_measured_hits_rounds2_6": {
+        "hits": 25,
+        "points": 30,
+        "fraction": 0.8333333333333334
+      },
+      "conditional_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "conditional_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      }
+    },
+    "bias_rmse_last": 0.11773911839316617,
+    "observed_best": 0.00551725202975636,
+    "clean_best": 0.0008748750855199465,
+    "observed_last": 0.011128036056387292,
+    "clean_last": 0.00397288084350622,
+    "calibration_accepted": 0,
+    "feedback_updates_applied": 0,
+    "later_proposals_using_applied_updates": 0,
+    "verification_max_rms": 7.384309966221517e-05,
+    "verification_max_point": 8.284464601673451e-05,
+    "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+    "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+    "legacy": false
+  },
+  {
+    "scenario": "iv_only_ambiguous",
+    "strategy": "no_feedback",
+    "coverage": {
+      "latent_clean_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "latent_clean_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "legacy_latent_measured_hits_all": {
+        "hits": 30,
+        "points": 36,
+        "fraction": 0.8333333333333334
+      },
+      "legacy_latent_measured_hits_rounds2_6": {
+        "hits": 25,
+        "points": 30,
+        "fraction": 0.8333333333333334
+      },
+      "conditional_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "conditional_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      }
+    },
+    "bias_rmse_last": 0.11773911839316617,
+    "observed_best": 0.005517252182927305,
+    "clean_best": 0.0008748750855199465,
+    "observed_last": 0.011128036568436384,
+    "clean_last": 0.0039728814004253155,
+    "calibration_accepted": 0,
+    "feedback_updates_applied": 0,
+    "later_proposals_using_applied_updates": 0,
+    "verification_max_rms": 7.384278104879884e-05,
+    "verification_max_point": 8.284429787655362e-05,
+    "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+    "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+    "legacy": false
+  },
+  {
+    "scenario": "iv_only_ambiguous",
+    "strategy": "random",
+    "coverage": {
+      "latent_clean_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "latent_clean_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "legacy_latent_measured_hits_all": {
+        "hits": 30,
+        "points": 36,
+        "fraction": 0.8333333333333334
+      },
+      "legacy_latent_measured_hits_rounds2_6": {
+        "hits": 25,
+        "points": 30,
+        "fraction": 0.8333333333333334
+      },
+      "conditional_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "conditional_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_all": {
+        "hits": 36,
+        "points": 36,
+        "fraction": 1.0
+      },
+      "prospective_observation_hits_rounds2_6": {
+        "hits": 30,
+        "points": 30,
+        "fraction": 1.0
+      }
+    },
+    "bias_rmse_last": 0.11773911839316617,
+    "observed_best": 0.005650010447646492,
+    "clean_best": 0.0008748750855199465,
+    "observed_last": 0.08474106614524055,
+    "clean_last": 0.07842564621721841,
+    "calibration_accepted": 0,
+    "feedback_updates_applied": 0,
+    "later_proposals_using_applied_updates": 0,
+    "verification_max_rms": 0.00010684361363771182,
+    "verification_max_point": 0.0001202953039362309,
+    "scope": "Hidden clean responses/material/bias are audit-only; parameter distance is to one chosen target realization, not a unique I-V optimum",
+    "coverage_center": "Saved surrogate predicted_current_A; conditional observation band uses supplied instrument sigma after observation",
+    "legacy": false
+  }
+]

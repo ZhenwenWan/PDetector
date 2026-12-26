@@ -1,0 +1,6 @@
+test_distributed_files_match_release_manifest (pdetector.test_update.ReleaseManifestTests.test_distributed_files_match_release_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.527s
+
+OK

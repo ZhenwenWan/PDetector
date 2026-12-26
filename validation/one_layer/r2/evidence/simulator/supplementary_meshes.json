@@ -1,0 +1,98 @@
+[
+  {
+    "id": "T36",
+    "meshes": [
+      1,
+      2
+    ],
+    "current": {
+      "rms_relative": 4.836192572244414e-08,
+      "maximum_relative": 7.64052915794045e-08
+    },
+    "fields": {
+      "potential_max_V": 8.315598210018038e-10,
+      "carrier_log10_rms": 0.00016069264044750567,
+      "temperature_max_K": 2.8367220465952414e-06
+    }
+  },
+  {
+    "id": "T36",
+    "meshes": [
+      2,
+      4
+    ],
+    "current": {
+      "rms_relative": 1.204779768677722e-08,
+      "maximum_relative": 1.9141418454242332e-08
+    },
+    "fields": {
+      "potential_max_V": 2.0900131625367635e-10,
+      "carrier_log10_rms": 3.97924704778453e-05,
+      "temperature_max_K": 7.002457209637214e-07
+    }
+  },
+  {
+    "id": "T37",
+    "meshes": [
+      1,
+      2
+    ],
+    "current": {
+      "rms_relative": 2.4004386286295084e-06,
+      "maximum_relative": 4.788397074842142e-06
+    },
+    "fields": {
+      "potential_max_V": 1.1200857508164574e-07,
+      "carrier_log10_rms": 0.00034319422017761237,
+      "temperature_max_K": 1.5597219146457064e-05
+    }
+  },
+  {
+    "id": "T37",
+    "meshes": [
+      2,
+      4
+    ],
+    "current": {
+      "rms_relative": 6.181317319676029e-07,
+      "maximum_relative": 1.2334444232662468e-06
+    },
+    "fields": {
+      "potential_max_V": 2.756015493599051e-08,
+      "carrier_log10_rms": 8.522469241135758e-05,
+      "temperature_max_K": 3.855680688502616e-06
+    }
+  },
+  {
+    "id": "T39",
+    "meshes": [
+      1,
+      2
+    ],
+    "current": {
+      "rms_relative": 9.419170287791085e-07,
+      "maximum_relative": 2.102701228673786e-06
+    },
+    "fields": {
+      "potential_max_V": 1.8810165869354023e-08,
+      "carrier_log10_rms": 0.0007212595570495713,
+      "temperature_max_K": 0.0
+    }
+  },
+  {
+    "id": "T39",
+    "meshes": [
+      2,
+      4
+    ],
+    "current": {
+      "rms_relative": 2.3284883404478576e-07,
+      "maximum_relative": 5.197116102143181e-07
+    },
+    "fields": {
+      "potential_max_V": 4.275827025779222e-09,
+      "carrier_log10_rms": 0.00018117087162877895,
+      "temperature_max_K": 0.0
+    }
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "provider": "ChatGPT in-app browser, desktop viewport",
+  "implementation_revision": "b9d1253",
+  "launcher": ".\\run_PDetector.ps1 --offline serve --no-browser --port 8783",
+  "http_status": 200,
+  "language_modes": [
+    "en",
+    "zh-CN"
+  ],
+  "workspace": "one_layer",
+  "cases": {
+    "native": "f05e37b1c2b04f269793d3b4b8284149",
+    "verification": "85e3166a04f5435c98cb9ecae9476213",
+    "single_fit": "0aa17decf99e4d3593d0aa793c914d38",
+    "ambiguous_fit": "93634189a468415f93afce8214455396",
+    "campaign_create": "d121ae5f9a7643fe8008cd7fcd3037ba",
+    "proposal_1": "7a33bc7c919048a29c5b48ec71cfb8a1",
+    "ingest": "725b3c681e7b4c5da6d1853a9c2759fc",
+    "proposal_2": "f523c7dbb45844569fa000138463335e"
+  },
+  "checks": [
+    "native 6 biases / 0 nonconverged",
+    "PINN case verification completed",
+    "single-unknown identified fit",
+    "two-unknown nonunique fit with separate high-correlation/conditioning warnings",
+    "measured campaign created with custom bounds",
+    "first proposal independently verified",
+    "synthetic observation ingested with independent mobility information",
+    "calibration accepted count 1 / applied feedback count 1",
+    "changed second nominal proposal independently verified",
+    "Chinese count and uncertainty notes displayed",
+    "custom [0.92e14,1.08e14] / [0.92,1.08] bounds retained across catalog refresh"
+  ],
+  "scope": "Delivered synthetic curve reused as target/observation to exercise UI only; no target-improvement or independent scientific sample claim. No comprehensive mobile study. Original installed checkout was not used."
+}
