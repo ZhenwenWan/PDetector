@@ -1,0 +1,311 @@
+{
+  "framework": "PDetector",
+  "engine": "trained_PINN_calibration",
+  "status": "identified",
+  "non_unique": false,
+  "candidate_only": false,
+  "loss": "linear",
+  "parameters": {
+    "mobility_scale": {
+      "value": 1.0021862162527517,
+      "bounds": [
+        0.9,
+        1.1
+      ],
+      "local_1sigma": 2.0972681733377658e-05,
+      "ci95": [
+        1.0021451097965544,
+        1.002227322708949
+      ]
+    }
+  },
+  "locked_inputs": {
+    "workspace": "one_layer",
+    "thickness_um": 10.0,
+    "doping_cm3": 95773364850428.92,
+    "doping_type": "n",
+    "diameter_um": 20.0,
+    "ambient_K": 300.0,
+    "optical_power_W": 1e-08,
+    "wavelength_nm": 650.0,
+    "absorption_m_inv": 1000000.0,
+    "reflectance": 0.3,
+    "lifetime_scale": 1.0,
+    "mesh_factor": 1,
+    "voltages_V": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "avalanche": false,
+    "isothermal": true,
+    "saturation": true,
+    "material": {},
+    "ionization_scale": 1.0,
+    "ionization_law": "quay_temperature_table",
+    "electron_vsat_m_s": 68000.0,
+    "hole_vsat_m_s": 49000.0,
+    "thermal_option": "both_fixed",
+    "heat_transfer_W_m2K": 100000.0
+  },
+  "selected_unknowns": [
+    "mobility_scale"
+  ],
+  "conditions": {
+    "ambient_K": 300.0,
+    "wavelength_nm": 650.0
+  },
+  "voltage_V": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "measured_current_A": [
+    -2.525320090036987e-14,
+    -2.4097386319461362e-05,
+    -4.7805365030499975e-05,
+    -7.077056252157873e-05,
+    -9.26933292263529e-05,
+    -0.00011334412833968929
+  ],
+  "sigma_A": [
+    1e-10,
+    1e-10,
+    1e-10,
+    1e-10,
+    1e-10,
+    1e-10
+  ],
+  "effective_sigma_A": [
+    1.0000000000323644e-10,
+    1.0861225123821892e-09,
+    2.1046563489225105e-09,
+    3.1660315895500923e-09,
+    4.00841832484136e-09,
+    5.089062814794166e-09
+  ],
+  "emulator_sigma_A": [
+    8.045402276352392e-16,
+    1.0815091825330928e-09,
+    2.1022793218456564e-09,
+    3.1644519313822865e-09,
+    4.007170755897984e-09,
+    5.088080220763104e-09
+  ],
+  "fitted_current_A": [
+    -2.489171094338712e-14,
+    -2.409733007250509e-05,
+    -4.780526867888455e-05,
+    -7.077050491168175e-05,
+    -9.269358682038557e-05,
+    -0.00011334443469646198
+  ],
+  "physics_current_A": [
+    -2.5253599197078623e-14,
+    -2.4096769318940856e-05,
+    -4.780416049085826e-05,
+    -7.076882545710241e-05,
+    -9.269113360209858e-05,
+    -0.00011334155905995208
+  ],
+  "residual_A": [
+    3.614899569827501e-16,
+    5.624695627066013e-11,
+    9.635161542725186e-11,
+    5.760989698255694e-11,
+    -2.5759403266575713e-10,
+    -3.0635677268674513e-10
+  ],
+  "weighted_residual": [
+    3.6148995697105073e-06,
+    0.051786935294522024,
+    0.04578021275377311,
+    0.018196248316885422,
+    -0.0642632609150024,
+    -0.06019905507869746
+  ],
+  "model_vs_physics": {
+    "rms_relative": 2.2358461939339894e-05,
+    "maximum_relative": 2.6466590618240306e-05
+  },
+  "physics_vs_measurement": {
+    "rms_relative": 2.2240469488748236e-05,
+    "maximum_relative": 2.560445819005633e-05
+  },
+  "measurement_diagnostics": {
+    "absolute_rms_A": 1.6467626129192724e-09,
+    "global_nrmse": 2.3559882770387862e-05,
+    "zero_bias": [
+      {
+        "voltage_V": 0.0,
+        "residual_A": -3.9829670875326133e-19,
+        "instrument_sigma_residual": -3.982967087532613e-09,
+        "effective_sigma_residual": -3.982967087403707e-09
+      }
+    ],
+    "point_relative_scope": "Legacy floored point-relative metric can be dominated by noisy zero current; use absolute and uncertainty-normalized residuals for measurement fit assessment"
+  },
+  "condition_results": [
+    {
+      "conditions": {
+        "ambient_K": 300.0,
+        "wavelength_nm": 650.0
+      },
+      "voltage_V": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "measured_current_A": [
+        -2.525320090036987e-14,
+        -2.4097386319461362e-05,
+        -4.7805365030499975e-05,
+        -7.077056252157873e-05,
+        -9.26933292263529e-05,
+        -0.00011334412833968929
+      ],
+      "sigma_A": [
+        1e-10,
+        1e-10,
+        1e-10,
+        1e-10,
+        1e-10,
+        1e-10
+      ],
+      "effective_sigma_A": [
+        1.0000000000323644e-10,
+        1.0861225123821892e-09,
+        2.1046563489225105e-09,
+        3.1660315895500923e-09,
+        4.00841832484136e-09,
+        5.089062814794166e-09
+      ],
+      "emulator_sigma_A": [
+        8.045402276352392e-16,
+        1.0815091825330928e-09,
+        2.1022793218456564e-09,
+        3.1644519313822865e-09,
+        4.007170755897984e-09,
+        5.088080220763104e-09
+      ],
+      "fitted_current_A": [
+        -2.489171094338712e-14,
+        -2.409733007250509e-05,
+        -4.780526867888455e-05,
+        -7.077050491168175e-05,
+        -9.269358682038557e-05,
+        -0.00011334443469646198
+      ],
+      "physics_current_A": [
+        -2.5253599197078623e-14,
+        -2.4096769318940856e-05,
+        -4.780416049085826e-05,
+        -7.076882545710241e-05,
+        -9.269113360209858e-05,
+        -0.00011334155905995208
+      ],
+      "residual_A": [
+        3.614899569827501e-16,
+        5.624695627066013e-11,
+        9.635161542725186e-11,
+        5.760989698255694e-11,
+        -2.5759403266575713e-10,
+        -3.0635677268674513e-10
+      ],
+      "weighted_residual": [
+        3.6148995697105073e-06,
+        0.051786935294522024,
+        0.04578021275377311,
+        0.018196248316885422,
+        -0.0642632609150024,
+        -0.06019905507869746
+      ],
+      "model_vs_physics": {
+        "rms_relative": 2.2358461939339894e-05,
+        "maximum_relative": 2.6466590618240306e-05
+      },
+      "physics_vs_measurement": {
+        "rms_relative": 2.2240469488748236e-05,
+        "maximum_relative": 2.560445819005633e-05
+      },
+      "measurement_diagnostics": {
+        "absolute_rms_A": 1.6467626129192724e-09,
+        "global_nrmse": 2.3559882770387862e-05,
+        "zero_bias": [
+          {
+            "voltage_V": 0.0,
+            "residual_A": -3.9829670875326133e-19,
+            "instrument_sigma_residual": -3.982967087532613e-09,
+            "effective_sigma_residual": -3.982967087403707e-09
+          }
+        ],
+        "point_relative_scope": "Legacy floored point-relative metric can be dominated by noisy zero current; use absolute and uncertainty-normalized residuals for measurement fit assessment"
+      }
+    }
+  ],
+  "chi_squared": 0.012862510948654721,
+  "chi2_raw": 17.597541195167125,
+  "chi2_effective": 0.012862510948654721,
+  "chi2_prior": 0.0,
+  "reduced_chi2_raw": 3.519508239033425,
+  "reduced_chi2_effective": 0.0025725021897309444,
+  "degrees_of_freedom": 5,
+  "scaled_jacobian_rank": 1,
+  "singular_values": [
+    9536.21489815027
+  ],
+  "condition_number": 1.0,
+  "parameter_correlation": [
+    [
+      0.9999999999999999
+    ]
+  ],
+  "covariance_physical": [
+    [
+      4.3985337908955285e-10
+    ]
+  ],
+  "confidence_region_area95": null,
+  "alternatives": [
+    {
+      "values": {
+        "mobility_scale": 1.0021862162527517
+      },
+      "cost": 0.006431255474327361
+    },
+    {
+      "values": {
+        "mobility_scale": 1.0021862162527402
+      },
+      "cost": 0.006431255474868939
+    },
+    {
+      "values": {
+        "mobility_scale": 1.0021862162527422
+      },
+      "cost": 0.006431255474662615
+    },
+    {
+      "values": {
+        "mobility_scale": 1.0021862162527364
+      },
+      "cost": 0.006431255474356157
+    }
+  ],
+  "physics_rechecked": true,
+  "model_version": 1,
+  "solver_fingerprint": "03d28779b1bd4cb81a24e2e00319b0c2201fa7edd6dceaf2f284aeab0d3e8846",
+  "priors": {},
+  "second_measurement": null,
+  "uncertainty_scope": "Local Gaussian sensitivity including per-bias validation error and ensemble variance; robust-loss intervals approximate; no experimental or global uniqueness claim.",
+  "seconds": 2.0139937000058126
+}

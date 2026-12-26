@@ -1,0 +1,42 @@
+{
+  "proposal_id": "proposal-003",
+  "experiment_id": "opposite_drift-feedback-3",
+  "provenance": {
+    "kind": "synthetic_measurement",
+    "source_id": "held-out-factory-261228-s1-r3"
+  },
+  "voltages_V": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "current_A": [
+    -1.2826194529404884e-10,
+    -2.514089963731423e-05,
+    -5.110399070168466e-05,
+    -7.611934688998194e-05,
+    -9.797060012944107e-05,
+    -0.00011933686284370478
+  ],
+  "sigma_A": [
+    1e-10,
+    2.5556385355110536e-07,
+    5.067183642417955e-07,
+    7.494792304670653e-07,
+    9.805095665321933e-07,
+    1.1973074203974556e-06
+  ],
+  "conditions": {
+    "ambient_K": 300.0,
+    "wavelength_nm": 650.0
+  },
+  "material_measurements": {
+    "mobility_scale": {
+      "value": 1.0393743906234763,
+      "sigma": 0.002
+    }
+  }
+}

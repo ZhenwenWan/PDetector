@@ -156,7 +156,15 @@ def fit(spec,model_path,output,starts=5,progress=print,loss=None,profile=False):
             'emulator_sigma_A':emulator[i].tolist(),'fitted_current_A':predicted.tolist(),
             'physics_current_A':physical.tolist(),'residual_A':(predicted-data[1]).tolist(),
             'weighted_residual':((predicted-data[1])/effective[i]).tolist(),
-            'model_vs_physics':errors(physical,predicted),'physics_vs_measurement':errors(data[1],physical)})
+            'model_vs_physics':errors(physical,predicted),'physics_vs_measurement':errors(data[1],physical),
+            'measurement_diagnostics':{
+                'absolute_rms_A':float(np.sqrt(np.mean((physical-data[1])**2))),
+                'global_nrmse':float(np.sqrt(np.mean((physical-data[1])**2))/max(np.sqrt(np.mean(data[1]**2)),1e-10)),
+                'zero_bias':[{'voltage_V':float(v),'residual_A':float(physical[j]-data[1][j]),
+                    'instrument_sigma_residual':float((physical[j]-data[1][j])/data[2][j]),
+                    'effective_sigma_residual':float((physical[j]-data[1][j])/effective[i][j])}
+                    for j,v in enumerate(data[0]['voltages_V']) if abs(v)<1e-12],
+                'point_relative_scope':'Legacy floored point-relative metric can be dominated by noisy zero current; use absolute and uncertainty-normalized residuals for measurement fit assessment'}})
     if any(r['model_vs_physics']['rms_relative']>.02 or r['model_vs_physics']['maximum_relative']>.05 for r in conditions):status='model_reference_mismatch'
     dof=npoints-len(names)
     if chi2/max(1,dof)>9:status='non_unique_and_poor_fit' if nonunique else 'poor_fit'

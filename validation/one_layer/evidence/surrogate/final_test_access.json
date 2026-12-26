@@ -1,0 +1,12 @@
+{
+  "model_sha256": "a717fd538dda0bc01d7e45d38709a51141d87eeced11c87102094249d3e799f2",
+  "configs_sha256": "60ca377e8ebd5c80cb9488403956b2493dc786b502e65e589b8b3d5463de10c0",
+  "frozen_model_version": 1,
+  "disjoint_from": [
+    "train_x",
+    "val_x",
+    "test_x"
+  ],
+  "purpose": "final evaluation only; no tuning, training or campaign assimilation",
+  "labels_opened_after_this_record": true
+}

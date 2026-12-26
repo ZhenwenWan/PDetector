@@ -1,0 +1,713 @@
+[
+  {
+    "id": "C01",
+    "unknowns": [
+      "doping_cm3"
+    ],
+    "noise": 0,
+    "initial_fraction": 0.25,
+    "prior": false,
+    "truth": {
+      "doping_cm3": 98742835710243.45
+    },
+    "recovered": {
+      "doping_cm3": 98738901847572.9
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": -3.983947435022652e-05
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 1,
+    "correlation": [
+      [
+        0.9999999999999998
+      ]
+    ],
+    "chi2_raw": 2.7148007753115366,
+    "chi2_effective": 0.002094561236755313,
+    "zero_bias_absolute_A": 1.560690146338277e-18,
+    "zero_bias_instrument_sigma": -1.5606901463382768e-08,
+    "zero_bias_effective_sigma": -1.5606901462867712e-08,
+    "absolute_rms_A": 2.718383705577547e-09,
+    "global_nrmse": 3.983507347449668e-05,
+    "legacy_point_relative": {
+      "rms_relative": 3.6362845676184416e-05,
+      "maximum_relative": 3.9835979751242125e-05
+    },
+    "seconds": 1.916559299977962,
+    "model_vs_physics": {
+      "rms_relative": 3.673504566222988e-05,
+      "maximum_relative": 4.13696100146796e-05
+    }
+  },
+  {
+    "id": "C02",
+    "unknowns": [
+      "mobility_scale"
+    ],
+    "noise": 0,
+    "initial_fraction": 0.25,
+    "prior": false,
+    "truth": {
+      "mobility_scale": 1.0022120208575902
+    },
+    "recovered": {
+      "mobility_scale": 1.0021862162527517
+    },
+    "relative_parameter_errors": {
+      "mobility_scale": -2.574765049853853e-05
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 1,
+    "correlation": [
+      [
+        0.9999999999999999
+      ]
+    ],
+    "chi2_raw": 17.597541195167125,
+    "chi2_effective": 0.012862510948654721,
+    "zero_bias_absolute_A": 3.9829670875326133e-19,
+    "zero_bias_instrument_sigma": -3.982967087532613e-09,
+    "zero_bias_effective_sigma": -3.982967087403707e-09,
+    "absolute_rms_A": 1.6467626129192724e-09,
+    "global_nrmse": 2.3559882770387862e-05,
+    "legacy_point_relative": {
+      "rms_relative": 2.2240469488748236e-05,
+      "maximum_relative": 2.560445819005633e-05
+    },
+    "seconds": 2.0139937000058126,
+    "model_vs_physics": {
+      "rms_relative": 2.2358461939339894e-05,
+      "maximum_relative": 2.6466590618240306e-05
+    }
+  },
+  {
+    "id": "C03",
+    "unknowns": [
+      "doping_cm3",
+      "mobility_scale"
+    ],
+    "noise": 0,
+    "initial_fraction": 0.12,
+    "prior": false,
+    "truth": {
+      "doping_cm3": 101575236953242.12,
+      "mobility_scale": 1.0565593992952795
+    },
+    "recovered": {
+      "doping_cm3": 101576915610073.97,
+      "mobility_scale": 1.0565807292620508
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": 1.6526240865344787e-05,
+      "mobility_scale": 2.0188137823122395e-05
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 2,
+    "correlation": [
+      [
+        0.9999999999999999,
+        -0.998853349953713
+      ],
+      [
+        -0.9988533499537131,
+        1.0
+      ]
+    ],
+    "chi2_raw": 4.394971434885669,
+    "chi2_effective": 0.0037412060961969054,
+    "zero_bias_absolute_A": 8.629934049800785e-19,
+    "zero_bias_instrument_sigma": 8.629934049800785e-09,
+    "zero_bias_effective_sigma": 8.629934044503254e-09,
+    "absolute_rms_A": 2.7086905946765243e-09,
+    "global_nrmse": 3.4824515017551986e-05,
+    "legacy_point_relative": {
+      "rms_relative": 3.241565421541271e-05,
+      "maximum_relative": 3.658685766774791e-05
+    },
+    "seconds": 2.8771959000150673,
+    "model_vs_physics": {
+      "rms_relative": 3.3263491216395186e-05,
+      "maximum_relative": 3.799363347782251e-05
+    }
+  },
+  {
+    "id": "C04",
+    "unknowns": [
+      "doping_cm3",
+      "mobility_scale"
+    ],
+    "noise": 0,
+    "initial_fraction": 0.88,
+    "prior": false,
+    "truth": {
+      "doping_cm3": 95022515200385.55,
+      "mobility_scale": 0.9873954586280824
+    },
+    "recovered": {
+      "doping_cm3": 95024670490052.08,
+      "mobility_scale": 0.9874107918108231
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": 2.268188399334756e-05,
+      "mobility_scale": 1.5528917625388013e-05
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 2,
+    "correlation": [
+      [
+        1.0,
+        -0.9990911784401094
+      ],
+      [
+        -0.9990911784401094,
+        1.0000000000000002
+      ]
+    ],
+    "chi2_raw": 3.2385050533799626,
+    "chi2_effective": 0.002030532270654936,
+    "zero_bias_absolute_A": 1.1603127449181837e-18,
+    "zero_bias_instrument_sigma": 1.1603127449181837e-08,
+    "zero_bias_effective_sigma": 1.1603127447981477e-08,
+    "absolute_rms_A": 2.525490502253182e-09,
+    "global_nrmse": 3.6917090906001455e-05,
+    "legacy_point_relative": {
+      "rms_relative": 3.412927128174497e-05,
+      "maximum_relative": 3.812152150452707e-05
+    },
+    "seconds": 3.0747795999923255,
+    "model_vs_physics": {
+      "rms_relative": 3.435713558640873e-05,
+      "maximum_relative": 3.8726112479340507e-05
+    }
+  },
+  {
+    "id": "C05",
+    "unknowns": [
+      "doping_cm3",
+      "mobility_scale"
+    ],
+    "noise": 0,
+    "initial_fraction": 0.65,
+    "prior": true,
+    "truth": {
+      "doping_cm3": 99341110920973.7,
+      "mobility_scale": 1.0354756473346427
+    },
+    "recovered": {
+      "doping_cm3": 99328557009811.98,
+      "mobility_scale": 1.0356162404952127
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": -0.00012637176135170706,
+      "mobility_scale": 0.00013577640471981793
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 2,
+    "correlation": [
+      [
+        1.0,
+        -0.9988256399301465
+      ],
+      [
+        -0.9988256399301461,
+        0.9999999999999999
+      ]
+    ],
+    "chi2_raw": 119.87859241962076,
+    "chi2_effective": 0.04694701254725442,
+    "zero_bias_absolute_A": 2.6849711397850564e-18,
+    "zero_bias_instrument_sigma": -2.6849711397850564e-08,
+    "zero_bias_effective_sigma": -2.6849711394674346e-08,
+    "absolute_rms_A": 4.3391455923021016e-10,
+    "global_nrmse": 5.809430015506901e-06,
+    "legacy_point_relative": {
+      "rms_relative": 5.5754252690099375e-06,
+      "maximum_relative": 8.613543156402498e-06
+    },
+    "seconds": 2.591852099983953,
+    "model_vs_physics": {
+      "rms_relative": 7.723638187296219e-06,
+      "maximum_relative": 1.8486466997483726e-05
+    }
+  },
+  {
+    "id": "C06",
+    "unknowns": [
+      "doping_cm3"
+    ],
+    "noise": 0.005,
+    "initial_fraction": 0.25,
+    "prior": false,
+    "truth": {
+      "doping_cm3": 101525037437123.75
+    },
+    "recovered": {
+      "doping_cm3": 101312421332487.23
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": -0.002094223356166626
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 1,
+    "correlation": [
+      [
+        1.0
+      ]
+    ],
+    "chi2_raw": 2.525237698056199,
+    "chi2_effective": 2.5250482449744167,
+    "zero_bias_absolute_A": 3.6803694325765844e-11,
+    "zero_bias_instrument_sigma": -0.3680369432576584,
+    "zero_bias_effective_sigma": -0.3680369432543512,
+    "absolute_rms_A": 2.6137936950614275e-07,
+    "global_nrmse": 0.0033863139560417563,
+    "legacy_point_relative": {
+      "rms_relative": 0.15028370755742856,
+      "maximum_relative": 0.3680369432576584
+    },
+    "seconds": 2.4232303999888245,
+    "model_vs_physics": {
+      "rms_relative": 4.285954695164065e-05,
+      "maximum_relative": 4.817241637475159e-05
+    }
+  },
+  {
+    "id": "C07",
+    "unknowns": [
+      "mobility_scale"
+    ],
+    "noise": 0.005,
+    "initial_fraction": 0.25,
+    "prior": false,
+    "truth": {
+      "mobility_scale": 0.9752748730762343
+    },
+    "recovered": {
+      "mobility_scale": 0.9729784525217559
+    },
+    "relative_parameter_errors": {
+      "mobility_scale": -0.0023546393102849114
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 1,
+    "correlation": [
+      [
+        1.0
+      ]
+    ],
+    "chi2_raw": 0.7651617068356114,
+    "chi2_effective": 0.76510097061875,
+    "zero_bias_absolute_A": 5.092379202559486e-12,
+    "zero_bias_instrument_sigma": -0.05092379202559486,
+    "zero_bias_effective_sigma": -0.0509237920227039,
+    "absolute_rms_A": 1.1063611652043968e-07,
+    "global_nrmse": 0.001570963128006238,
+    "legacy_point_relative": {
+      "rms_relative": 0.02086610554846665,
+      "maximum_relative": 0.05092379202559486
+    },
+    "seconds": 2.0853751999966335,
+    "model_vs_physics": {
+      "rms_relative": 3.663745356747098e-05,
+      "maximum_relative": 4.254030924102645e-05
+    }
+  },
+  {
+    "id": "C08",
+    "unknowns": [
+      "doping_cm3",
+      "mobility_scale"
+    ],
+    "noise": 0.005,
+    "initial_fraction": 0.12,
+    "prior": false,
+    "truth": {
+      "doping_cm3": 104590675024713.53,
+      "mobility_scale": 0.9858451372474958
+    },
+    "recovered": {
+      "doping_cm3": 104605259049013.86,
+      "mobility_scale": 0.9801427610572282
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": 0.00013943904938831396,
+      "mobility_scale": -0.00578425147603686
+    },
+    "status": "non_unique",
+    "non_unique": true,
+    "rank": 2,
+    "correlation": [
+      [
+        1.0,
+        -0.9991210214858439
+      ],
+      [
+        -0.9991210214858437,
+        1.0
+      ]
+    ],
+    "chi2_raw": 6.257668721814334,
+    "chi2_effective": 6.257142469525529,
+    "zero_bias_absolute_A": 8.322511742475384e-11,
+    "zero_bias_instrument_sigma": 0.8322511742475384,
+    "zero_bias_effective_sigma": 0.8322511737141858,
+    "absolute_rms_A": 3.5086066717431503e-07,
+    "global_nrmse": 0.0046907237964273416,
+    "legacy_point_relative": {
+      "rms_relative": 0.3397994813875012,
+      "maximum_relative": 0.8322511742475384
+    },
+    "seconds": 3.2558180000050925,
+    "model_vs_physics": {
+      "rms_relative": 3.9920778621661053e-05,
+      "maximum_relative": 4.3366400686384637e-05
+    }
+  },
+  {
+    "id": "C09",
+    "unknowns": [
+      "doping_cm3",
+      "mobility_scale"
+    ],
+    "noise": 0.005,
+    "initial_fraction": 0.88,
+    "prior": false,
+    "truth": {
+      "doping_cm3": 94477918774933.33,
+      "mobility_scale": 0.9641556350809576
+    },
+    "recovered": {
+      "doping_cm3": 96242107762301.9,
+      "mobility_scale": 0.948665479707573
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": 0.01867302974329118,
+      "mobility_scale": -0.016066032090435212
+    },
+    "status": "non_unique",
+    "non_unique": true,
+    "rank": 2,
+    "correlation": [
+      [
+        1.0000000000000002,
+        -0.9992322768431011
+      ],
+      [
+        -0.9992322768431011,
+        1.0000000000000002
+      ]
+    ],
+    "chi2_raw": 2.532323663705795,
+    "chi2_effective": 2.5322257986069063,
+    "zero_bias_absolute_A": 1.2175774421769653e-10,
+    "zero_bias_instrument_sigma": 1.2175774421769652,
+    "zero_bias_effective_sigma": 1.2175774419806504,
+    "absolute_rms_A": 1.3532173150118289e-07,
+    "global_nrmse": 0.0020261843222344734,
+    "legacy_point_relative": {
+      "rms_relative": 0.40816673866532543,
+      "maximum_relative": 0.9997872360698288
+    },
+    "seconds": 2.7759324999933597,
+    "model_vs_physics": {
+      "rms_relative": 2.345670414813971e-05,
+      "maximum_relative": 2.7335547771107504e-05
+    }
+  },
+  {
+    "id": "C10",
+    "unknowns": [
+      "doping_cm3",
+      "mobility_scale"
+    ],
+    "noise": 0.005,
+    "initial_fraction": 0.65,
+    "prior": true,
+    "truth": {
+      "doping_cm3": 101443129955788.17,
+      "mobility_scale": 1.0395228101735783
+    },
+    "recovered": {
+      "doping_cm3": 101127752698630.88,
+      "mobility_scale": 1.0404810495670507
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": -0.003108907003310597,
+      "mobility_scale": 0.0009218069907599118
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 2,
+    "correlation": [
+      [
+        1.0000000000000002,
+        -0.6291848011538365
+      ],
+      [
+        -0.6291848011538366,
+        1.0
+      ]
+    ],
+    "chi2_raw": 2.211210879124146,
+    "chi2_effective": 2.2109596241280975,
+    "zero_bias_absolute_A": 1.7281557336797317e-12,
+    "zero_bias_instrument_sigma": -0.017281557336797315,
+    "zero_bias_effective_sigma": -0.01728155733475278,
+    "absolute_rms_A": 2.167157754455095e-07,
+    "global_nrmse": 0.002837852954301462,
+    "legacy_point_relative": {
+      "rms_relative": 0.00768400067919154,
+      "maximum_relative": 0.017281557336797315
+    },
+    "seconds": 1.85498230002122,
+    "model_vs_physics": {
+      "rms_relative": 7.20530289941958e-05,
+      "maximum_relative": 7.995243406237123e-05
+    }
+  },
+  {
+    "id": "C11",
+    "unknowns": [
+      "doping_cm3"
+    ],
+    "noise": 0.01,
+    "initial_fraction": 0.25,
+    "prior": false,
+    "truth": {
+      "doping_cm3": 97078642634030.98
+    },
+    "recovered": {
+      "doping_cm3": 96665410668658.64
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": -0.004256672262406407
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 1,
+    "correlation": [
+      [
+        1.0
+      ]
+    ],
+    "chi2_raw": 0.9020124912237575,
+    "chi2_effective": 0.9019947379679546,
+    "zero_bias_absolute_A": 3.915650839354801e-11,
+    "zero_bias_instrument_sigma": -0.39156508393548006,
+    "zero_bias_effective_sigma": -0.39156508392802064,
+    "absolute_rms_A": 1.6866113662264933e-07,
+    "global_nrmse": 0.002414310360785192,
+    "legacy_point_relative": {
+      "rms_relative": 0.15989473036213492,
+      "maximum_relative": 0.39156508393548006
+    },
+    "seconds": 1.6840154000092298,
+    "model_vs_physics": {
+      "rms_relative": 1.6469163737041708e-05,
+      "maximum_relative": 2.0522879069093608e-05
+    }
+  },
+  {
+    "id": "C12",
+    "unknowns": [
+      "mobility_scale"
+    ],
+    "noise": 0.01,
+    "initial_fraction": 0.25,
+    "prior": false,
+    "truth": {
+      "mobility_scale": 1.0271505651340807
+    },
+    "recovered": {
+      "mobility_scale": 1.0247636240791183
+    },
+    "relative_parameter_errors": {
+      "mobility_scale": -0.0023238472878129766
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 1,
+    "correlation": [
+      [
+        1.0000000000000002
+      ]
+    ],
+    "chi2_raw": 0.34983421862666536,
+    "chi2_effective": 0.34982722307532144,
+    "zero_bias_absolute_A": 3.166833262606553e-12,
+    "zero_bias_instrument_sigma": 0.031668332626065526,
+    "zero_bias_effective_sigma": 0.031668332621372385,
+    "absolute_rms_A": 1.7673298010871377e-07,
+    "global_nrmse": 0.0024425773926007232,
+    "legacy_point_relative": {
+      "rms_relative": 0.013152702503519681,
+      "maximum_relative": 0.031668332626065526
+    },
+    "seconds": 1.6550447000190616,
+    "model_vs_physics": {
+      "rms_relative": 1.880091389043619e-05,
+      "maximum_relative": 2.1456388143466108e-05
+    }
+  },
+  {
+    "id": "C13",
+    "unknowns": [
+      "doping_cm3",
+      "mobility_scale"
+    ],
+    "noise": 0.01,
+    "initial_fraction": 0.12,
+    "prior": false,
+    "truth": {
+      "doping_cm3": 94989526558726.0,
+      "mobility_scale": 0.9735298169867727
+    },
+    "recovered": {
+      "doping_cm3": 94661691607960.53,
+      "mobility_scale": 0.9816620816681851
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": -0.0034512747104049326,
+      "mobility_scale": 0.00835338018365284
+    },
+    "status": "non_unique",
+    "non_unique": true,
+    "rank": 2,
+    "correlation": [
+      [
+        1.0,
+        -0.9991187858565932
+      ],
+      [
+        -0.9991187858565928,
+        0.9999999999999998
+      ]
+    ],
+    "chi2_raw": 5.089577364086558,
+    "chi2_effective": 5.089492773945846,
+    "zero_bias_absolute_A": 1.3079729494851284e-10,
+    "zero_bias_instrument_sigma": 1.3079729494851284,
+    "zero_bias_effective_sigma": 1.3079729485950073,
+    "absolute_rms_A": 3.284678101404326e-07,
+    "global_nrmse": 0.004845749011186034,
+    "legacy_point_relative": {
+      "rms_relative": 0.4082351755232227,
+      "maximum_relative": 0.9998009031795184
+    },
+    "seconds": 2.6911755000182893,
+    "model_vs_physics": {
+      "rms_relative": 4.246086420220395e-05,
+      "maximum_relative": 4.772900973317764e-05
+    }
+  },
+  {
+    "id": "C14",
+    "unknowns": [
+      "doping_cm3",
+      "mobility_scale"
+    ],
+    "noise": 0.01,
+    "initial_fraction": 0.88,
+    "prior": false,
+    "truth": {
+      "doping_cm3": 99300751179777.88,
+      "mobility_scale": 1.0230070628148014
+    },
+    "recovered": {
+      "doping_cm3": 109999999999999.94,
+      "mobility_scale": 0.9167336207476129
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": 0.1077459001377717,
+      "mobility_scale": -0.103883390379317
+    },
+    "status": "non_unique",
+    "non_unique": true,
+    "rank": 2,
+    "correlation": [
+      [
+        1.0,
+        -0.9993164296974242
+      ],
+      [
+        -0.9993164296974245,
+        0.9999999999999999
+      ]
+    ],
+    "chi2_raw": 1.4759574421210162,
+    "chi2_effective": 1.475931199916112,
+    "zero_bias_absolute_A": 5.3135561651586744e-11,
+    "zero_bias_instrument_sigma": 0.5313556165158674,
+    "zero_bias_effective_sigma": 0.5313556164550484,
+    "absolute_rms_A": 1.829637649625028e-07,
+    "global_nrmse": 0.0024725455669748434,
+    "legacy_point_relative": {
+      "rms_relative": 0.21697143039049108,
+      "maximum_relative": 0.5313556165158674
+    },
+    "seconds": 4.129474300018046,
+    "model_vs_physics": {
+      "rms_relative": 5.3697590102199816e-05,
+      "maximum_relative": 6.197630726405744e-05
+    }
+  },
+  {
+    "id": "C15",
+    "unknowns": [
+      "doping_cm3",
+      "mobility_scale"
+    ],
+    "noise": 0.01,
+    "initial_fraction": 0.65,
+    "prior": true,
+    "truth": {
+      "doping_cm3": 102002796056776.03,
+      "mobility_scale": 1.0559073836535036
+    },
+    "recovered": {
+      "doping_cm3": 101994277960831.81,
+      "mobility_scale": 1.0536931570365913
+    },
+    "relative_parameter_errors": {
+      "doping_cm3": -8.350845539055098e-05,
+      "mobility_scale": -0.0020969894246320414
+    },
+    "status": "identified",
+    "non_unique": false,
+    "rank": 2,
+    "correlation": [
+      [
+        0.9999999999999998,
+        -0.37098098531543877
+      ],
+      [
+        -0.37098098531543894,
+        0.9999999999999999
+      ]
+    ],
+    "chi2_raw": 3.474963542032368,
+    "chi2_effective": 3.4748703358661066,
+    "zero_bias_absolute_A": 3.42341419584961e-11,
+    "zero_bias_instrument_sigma": -0.34234141958496095,
+    "zero_bias_effective_sigma": -0.3423414195429022,
+    "absolute_rms_A": 7.968748130746971e-07,
+    "global_nrmse": 0.010214278709230704,
+    "legacy_point_relative": {
+      "rms_relative": 0.13996073186763053,
+      "maximum_relative": 0.34234141958496095
+    },
+    "seconds": 3.135674699995434,
+    "model_vs_physics": {
+      "rms_relative": 4.246984284493891e-05,
+      "maximum_relative": 4.7782218530614514e-05
+    }
+  }
+]

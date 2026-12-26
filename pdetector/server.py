@@ -121,6 +121,20 @@ def make_server(port=8766,store=None):
                 from .exports import report
                 result=fit(payload['measurement'],store.get('models',payload['model_id'])['path'],out,payload.get('starts',5),progress)
                 report('calibration',result,out);result_job(jobid,result,out/'fit.json')
+            elif action in ('fabrication_create','fabrication_propose','fabrication_ingest'):
+                from . import fabrication
+                if payload.get('workspace')!='one_layer':raise ValueError('Fabrication feedback requires the one-layer workspace')
+                if action=='fabrication_create':
+                    result=fabrication.create(payload['spec'],store.get('models',payload['model_id'])['path'],out)
+                    path=out/'campaign.json'
+                    key=store.add('campaigns',{'name':payload.get('name','Measured fabrication feedback'),'path':str(path),'workspace':'one_layer','kind':result['kind']})
+                else:
+                    key=payload['campaign_id'];path=Path(store.get('campaigns',key)['path'])
+                    if fabrication.read(path).get('kind')!='measured_fabrication_feedback':raise ValueError('Select a measured fabrication campaign')
+                    result=fabrication.propose(path) if action=='fabrication_propose' else fabrication.ingest(path,payload['measurement'])
+                result['campaign_id']=key;fabrication.save(path,result)
+                store.update('campaigns',key,status=result['status'],iterations=len(result['history']))
+                write_json(out/'result.json',result);result_job(jobid,result,out/'result.json')
             elif action=='campaign_create':
                 from .inverse import create
                 from .exports import report
@@ -132,6 +146,8 @@ def make_server(port=8766,store=None):
                 from .inverse import step,ingest,resolve_model
                 from .exports import report
                 entry=store.get('campaigns',payload['campaign_id']);path=Path(entry['path'])
+                if json.loads(path.read_text(encoding='utf-8')).get('kind')=='measured_fabrication_feedback':
+                    raise ValueError('Measured campaigns use propose/measure/calibrate; simulator assimilation cannot consume them')
                 if action=='campaign_ingest':
                     if 'experiment' in payload:curve=payload['experiment']
                     else:
@@ -245,11 +261,11 @@ def make_server(port=8766,store=None):
                     register_model(out/'model.zip',str(data.get('name','Imported PINN'))[:120],key)
                     return self.reply({'id':key},201)
                 if self.path=='/api/jobs':
-                    allowed={'solve','predict','dataset','train','verify','calibrate','campaign_create','campaign_step','campaign_ingest'}
+                    allowed={'solve','predict','dataset','train','verify','calibrate','campaign_create','campaign_step','campaign_ingest','fabrication_create','fabrication_propose','fabrication_ingest'}
                     if data.get('action') not in allowed:raise ValueError('Unknown workflow action')
                     name=data.get('workspace','five_layer');schema(name)
                     configurations=[data[k] for k in ('config',) if k in data]
-                    if 'measurement' in data:
+                    if 'measurement' in data and data.get('action')!='fabrication_ingest':
                         configurations.extend(item['config'] for item in data['measurement'].get('measurements',[data['measurement']]))
                     if 'spec' in data and 'config' in data['spec']:configurations.append(data['spec']['config'])
                     for c in configurations:
@@ -258,6 +274,7 @@ def make_server(port=8766,store=None):
                     for field,group in [('model_id','models'),('dataset_id','datasets'),('campaign_id','campaigns'),('experiment_job_id','jobs')]:
                         if field in data and store.get(group,data[field]).get('workspace','five_layer')!=name:
                             raise ValueError('Selected artifact belongs to another workspace')
+                    if data['action'].startswith('fabrication_') and name!='one_layer':raise ValueError('Fabrication feedback requires the one-layer workspace')
                     key=store.add('jobs',{'action':data['action'],'workspace':name,'status':'queued','created_utc':datetime.now(timezone.utc).isoformat(),'log':[]})
                     executor.submit(run,key,data);return self.reply({'id':key},202)
                 return self.reply({'error':'Not found'},404)

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "S18",
+    "comparisons": [
+      {
+        "meshes": [
+          1,
+          2
+        ],
+        "current": {
+          "rms_relative": 1.1093225472552786e-05,
+          "maximum_relative": 1.2723197734394471e-05
+        },
+        "fields": {
+          "potential_max_V": 7.834843762655197e-08,
+          "carrier_log10_rms": 1.9078924183405032e-05,
+          "temperature_max_K": 0.0
+        }
+      },
+      {
+        "meshes": [
+          2,
+          4
+        ],
+        "current": {
+          "rms_relative": 2.7426849043230333e-06,
+          "maximum_relative": 3.1655137124651644e-06
+        },
+        "fields": {
+          "potential_max_V": 1.938061022777049e-08,
+          "carrier_log10_rms": 5.184570498305902e-06,
+          "temperature_max_K": 0.0
+        }
+      }
+    ],
+    "passed": true
+  },
+  {
+    "id": "S21",
+    "comparisons": [
+      {
+        "meshes": [
+          1,
+          2
+        ],
+        "current": {
+          "rms_relative": 1.8650796087154122e-08,
+          "maximum_relative": 3.634861986225516e-08
+        },
+        "fields": {
+          "potential_max_V": 6.32478969198047e-09,
+          "carrier_log10_rms": 0.010248816627799324,
+          "temperature_max_K": 0.0
+        }
+      },
+      {
+        "meshes": [
+          2,
+          4
+        ],
+        "current": {
+          "rms_relative": 6.063357249752098e-09,
+          "maximum_relative": 1.254157579970234e-08
+        },
+        "fields": {
+          "potential_max_V": 1.2718566755332006e-09,
+          "carrier_log10_rms": 0.002568915637598766,
+          "temperature_max_K": 0.0
+        }
+      }
+    ],
+    "passed": true
+  },
+  {
+    "id": "S29",
+    "comparisons": [
+      {
+        "meshes": [
+          1,
+          2
+        ],
+        "current": {
+          "rms_relative": 1.2527073989192572e-06,
+          "maximum_relative": 2.4991116693423794e-06
+        },
+        "fields": {
+          "potential_max_V": 5.1651843413491605e-08,
+          "carrier_log10_rms": 0.00047106765840227783,
+          "temperature_max_K": 4.582829546961875e-07
+        }
+      },
+      {
+        "meshes": [
+          2,
+          4
+        ],
+        "current": {
+          "rms_relative": 3.1221086004682584e-07,
+          "maximum_relative": 6.228107581306838e-07
+        },
+        "fields": {
+          "potential_max_V": 1.2230941925928107e-08,
+          "carrier_log10_rms": 0.00011732481404270506,
+          "temperature_max_K": 1.1388567600079114e-07
+        }
+      }
+    ],
+    "passed": true
+  },
+  {
+    "id": "S33",
+    "comparisons": [
+      {
+        "failure": "A curve with nonconverged points cannot be used as experimental truth"
+      },
+      {
+        "failure": "A curve with nonconverged points cannot be used as experimental truth"
+      }
+    ],
+    "passed": false
+  },
+  {
+    "id": "S35",
+    "comparisons": [
+      {
+        "meshes": [
+          1,
+          2
+        ],
+        "current": {
+          "rms_relative": 1.2509529706936413e-06,
+          "maximum_relative": 2.499110750997877e-06
+        },
+        "fields": {
+          "potential_max_V": 5.516351458956237e-08,
+          "carrier_log10_rms": 0.00011698823396895151,
+          "temperature_max_K": 5.988481234453502e-06
+        }
+      },
+      {
+        "meshes": [
+          2,
+          4
+        ],
+        "current": {
+          "rms_relative": 3.1174784459297837e-07,
+          "maximum_relative": 6.228106951361963e-07
+        },
+        "fields": {
+          "potential_max_V": 1.3522436392854331e-08,
+          "carrier_log10_rms": 2.9132525753974527e-05,
+          "temperature_max_K": 1.536386378120369e-06
+        }
+      }
+    ],
+    "passed": true
+  }
+]

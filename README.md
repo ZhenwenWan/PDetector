@@ -8,6 +8,34 @@ PDetector connects a **simulator**, **physics-informed neural surrogate**, **cal
 
 ![Closed-loop PDetector workflow](docs/assets/overview.svg)
 
+## Reproducible one-layer validation
+
+The [four-chapter scientific report](validation/one_layer/REPORT.md) retains a
+35-configuration simulator matrix, 32 unseen frozen-surrogate tests, 15 independent
+calibration cases plus three initial-guess repeats, and three matched six-round
+synthetic fabrication comparisons. See the [protocol](validation/one_layer/PLAN.md),
+[development log](validation/one_layer/DEVELOPMENT.md) and
+[release checks](validation/one_layer/RELEASE.md). A failed weak-cooling thermal
+case and non-unique calibrations remain visible. This is synthetic validation,
+not real-wafer validation or a demonstrated manufacturing productivity gain.
+
+In **One-layer wafer → Inverse designer**, the separate **One-layer measured
+feedback** panel proposes a nominal specification, independently verifies it,
+then accepts observed I–V and optional independent material measurements.
+It updates an uncertain manufacturing-bias model while keeping the response
+surrogate frozen. The existing simulator-assimilation workflow remains separate.
+For a reproducible browser example, import the target from
+`validation/one_layer/evidence/fabrication/principal/observable_spec.json`, set
+the bounds from its `options`, create a measured campaign and propose its first
+design. Import the corresponding saved `feedback/proposal-001/measurement.json`
+as **synthetic** observed data, calibrate, then propose again. Later measurements
+must match the pending proposal and have unique experiment IDs. Never submit
+predictions as measured observations.
+
+On a validation branch, launch with `./run_PDetector.ps1 --offline serve` to keep
+the main-branch updater from replacing branch work. Do not merge or deploy this
+validation branch automatically.
+
 ## English / 中文 interface
 
 Use **Language** directly below the PDetector name in the sidebar for **English / 中文**. Navigation, titles,

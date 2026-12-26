@@ -1,0 +1,15 @@
+test_changed_requirements_are_installed_before_launch (pdetector.test_launcher.LauncherTests.test_changed_requirements_are_installed_before_launch) ... ok
+test_default_checks_updates_and_offline_skips_the_check (pdetector.test_launcher.LauncherTests.test_default_checks_updates_and_offline_skips_the_check) ... ok
+test_failed_install_is_actionable_and_setup_can_retry (pdetector.test_launcher.LauncherTests.test_failed_install_is_actionable_and_setup_can_retry) ... ok
+test_first_run_creates_environment_and_preserves_arguments (pdetector.test_launcher.LauncherTests.test_first_run_creates_environment_and_preserves_arguments) ... ok
+test_missing_python_prints_installation_instructions (pdetector.test_launcher.LauncherTests.test_missing_python_prints_installation_instructions) ... ok
+test_running_installation_cannot_be_updated_or_started_twice (pdetector.test_launcher.LauncherTests.test_running_installation_cannot_be_updated_or_started_twice) ... ok
+test_setup_only_does_not_start_the_application (pdetector.test_launcher.LauncherTests.test_setup_only_does_not_start_the_application) ... ok
+test_update_only_is_strict_and_does_not_start_the_app (pdetector.test_launcher.LauncherTests.test_update_only_is_strict_and_does_not_start_the_app) ... ok
+test_updated_launcher_restarts_once_and_keeps_arguments (pdetector.test_launcher.LauncherTests.test_updated_launcher_restarts_once_and_keeps_arguments) ... ok
+test_fast_forward_preserves_work_and_rejects_edits_or_feature_branch (pdetector.test_update.GitUpdateTests.test_fast_forward_preserves_work_and_rejects_edits_or_feature_branch) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 186.007s
+
+OK

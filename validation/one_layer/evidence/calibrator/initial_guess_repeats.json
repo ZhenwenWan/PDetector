@@ -1,0 +1,161 @@
+[
+  {
+    "source": "C01",
+    "initial_fraction": 0.85,
+    "status_before": "identified",
+    "status_after": "identified",
+    "parameters_before": {
+      "doping_cm3": {
+        "value": 98738901847572.9,
+        "bounds": [
+          90000000000000.0,
+          110000000000000.0
+        ],
+        "local_1sigma": 1971431071.3159888,
+        "ci95": [
+          98735037842673.12,
+          98742765852472.69
+        ]
+      }
+    },
+    "parameters_after": {
+      "doping_cm3": {
+        "value": 98738904598993.61,
+        "bounds": [
+          90000000000000.0,
+          110000000000000.0
+        ],
+        "local_1sigma": 2028303752.6949315,
+        "ci95": [
+          98734929123638.33,
+          98742880074348.89
+        ]
+      }
+    },
+    "fitted_curve_change_absolute_A": 3.0829690607055496e-12,
+    "chi2_effective_before": 0.002094561236755313,
+    "chi2_effective_after": 0.0019204038245486804
+  },
+  {
+    "source": "C13",
+    "initial_fraction": 0.88,
+    "status_before": "non_unique",
+    "status_after": "non_unique",
+    "parameters_before": {
+      "doping_cm3": {
+        "value": 94661691607960.53,
+        "bounds": [
+          90000000000000.0,
+          110000000000000.0
+        ],
+        "local_1sigma": 10027862655691.15,
+        "ci95": [
+          75007080802805.88,
+          114316302413115.19
+        ]
+      },
+      "mobility_scale": {
+        "value": 0.9816620816681851,
+        "bounds": [
+          0.9,
+          1.1
+        ],
+        "local_1sigma": 0.10997670320481227,
+        "ci95": [
+          0.7661077433867531,
+          1.1972164199496171
+        ]
+      }
+    },
+    "parameters_after": {
+      "doping_cm3": {
+        "value": 94661674237708.14,
+        "bounds": [
+          90000000000000.0,
+          110000000000000.0
+        ],
+        "local_1sigma": 10027845529685.883,
+        "ci95": [
+          75007096999523.81,
+          114316251475892.47
+        ]
+      },
+      "mobility_scale": {
+        "value": 0.9816622764385078,
+        "bounds": [
+          0.9,
+          1.1
+        ],
+        "local_1sigma": 0.10997654384073849,
+        "ci95": [
+          0.7661082505106603,
+          1.1972163023663551
+        ]
+      }
+    },
+    "fitted_curve_change_absolute_A": 9.349363866645657e-13,
+    "chi2_effective_before": 5.089492773945846,
+    "chi2_effective_after": 5.089500733431657
+  },
+  {
+    "source": "C15",
+    "initial_fraction": 0.12,
+    "status_before": "identified",
+    "status_after": "identified",
+    "parameters_before": {
+      "doping_cm3": {
+        "value": 101994277960831.81,
+        "bounds": [
+          90000000000000.0,
+          110000000000000.0
+        ],
+        "local_1sigma": 492182713352.4054,
+        "ci95": [
+          101029599842661.1,
+          102958956079002.53
+        ]
+      },
+      "mobility_scale": {
+        "value": 1.0536931570365913,
+        "bounds": [
+          0.9,
+          1.1
+        ],
+        "local_1sigma": 0.0019996392217748677,
+        "ci95": [
+          1.0497738641619125,
+          1.05761244991127
+        ]
+      }
+    },
+    "parameters_after": {
+      "doping_cm3": {
+        "value": 101994277051853.5,
+        "bounds": [
+          90000000000000.0,
+          110000000000000.0
+        ],
+        "local_1sigma": 492181725859.3743,
+        "ci95": [
+          101029600869169.12,
+          102958953234537.88
+        ]
+      },
+      "mobility_scale": {
+        "value": 1.0536931570304124,
+        "bounds": [
+          0.9,
+          1.1
+        ],
+        "local_1sigma": 0.001999639220197,
+        "ci95": [
+          1.0497738641588263,
+          1.0576124499019985
+        ]
+      }
+    },
+    "fitted_curve_change_absolute_A": 1.1246574689333794e-12,
+    "chi2_effective_before": 3.4748703358661066,
+    "chi2_effective_after": 3.474887234399481
+  }
+]

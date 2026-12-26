@@ -1,0 +1,6 @@
+test_catalog_refresh_preserves_manufacturing_bounds_and_new_model_resets_incompatible_bounds (pdetector.test_localization.LocalizationTests.test_catalog_refresh_preserves_manufacturing_bounds_and_new_model_resets_incompatible_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.159s
+
+OK

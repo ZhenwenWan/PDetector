@@ -27,3 +27,8 @@ pdetector/workspaces.py -text
 pdetector/one_layer.py -text
 pdetector/results/one_layer/** -text whitespace=cr-at-eol
 pdetector/results/one_layer/**/*.json -diff
+
+# Reproducible validation hashes bind exact evidence bytes on every platform.
+validation/one_layer/evidence/** -text whitespace=cr-at-eol
+validation/one_layer/evidence/**/*.json -diff
+*.gz binary

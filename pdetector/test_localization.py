@@ -22,6 +22,24 @@ def messages():
 
 
 class LocalizationTests(unittest.TestCase):
+    @unittest.skipUnless(shutil.which('node'),'Node is optional for browser-runtime unit checks')
+    def test_catalog_refresh_preserves_manufacturing_bounds_and_new_model_resets_incompatible_bounds(self):
+        script=r"""
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const source=fs.readFileSync('./pdetector/app.js','utf8');
+const fields={'#active-model':{value:'wafer'},'#measurement':{value:''},'#inverse-domain':{value:'{"doping_cm3":[9.2e13,1.08e14],"mobility_scale":[0.92,1.08]}'}};
+const original=fields['#inverse-domain'].value;
+let meta={domain:{doping_cm3:[9e13,1.1e14],mobility_scale:[0.9,1.1]}};
+const context={$:s=>fields[s],activeWorkspace:'one_layer',modelMeta:null,api:async()=>meta,updateModelSummary:()=>{},renderUnknowns:()=>{}};
+vm.createContext(context);vm.runInContext(source.slice(source.indexOf('function compatibleInverseBounds('),source.indexOf('function renderUnknowns(')),context);
+(async()=>{await context.selectModel();assert.equal(fields['#inverse-domain'].value,original);
+await context.selectModel();assert.equal(fields['#inverse-domain'].value,original);
+meta={domain:{doping_cm3:[9.5e13,1.05e14]}};await context.selectModel();assert.deepEqual(JSON.parse(fields['#inverse-domain'].value),meta.domain);
+console.log('Manufacturing bounds survive refresh; incompatible model bounds reset');})().catch(e=>{console.error(e);process.exitCode=1});
+"""
+        result=subprocess.run(['node','-e',script],cwd=ROOT.parent,capture_output=True,text=True,encoding='utf-8')
+        self.assertEqual(result.returncode,0,result.stderr)
+
     def test_static_labels_and_accessible_names_have_reviewed_translations(self):
         catalog=messages();found=[]
         class Labels(HTMLParser):

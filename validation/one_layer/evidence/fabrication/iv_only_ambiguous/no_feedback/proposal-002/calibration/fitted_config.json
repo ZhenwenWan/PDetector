@@ -1,0 +1,33 @@
+{
+  "workspace": "one_layer",
+  "thickness_um": 10.0,
+  "doping_cm3": 110000000000000.0,
+  "doping_type": "n",
+  "diameter_um": 20.0,
+  "ambient_K": 300.0,
+  "optical_power_W": 1e-08,
+  "wavelength_nm": 650.0,
+  "absorption_m_inv": 1000000.0,
+  "reflectance": 0.3,
+  "mobility_scale": 0.9141438109223001,
+  "lifetime_scale": 1.0,
+  "mesh_factor": 1,
+  "voltages_V": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "avalanche": false,
+  "isothermal": true,
+  "saturation": true,
+  "material": {},
+  "ionization_scale": 1.0,
+  "ionization_law": "quay_temperature_table",
+  "electron_vsat_m_s": 68000.0,
+  "hole_vsat_m_s": 49000.0,
+  "thermal_option": "both_fixed",
+  "heat_transfer_W_m2K": 100000.0
+}

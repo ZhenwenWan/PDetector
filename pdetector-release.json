@@ -1,8 +1,8 @@
 {
   "files": {
     ".gitattributes": {
-      "sha256": "e78f1b6cc4b2978b8ebacaf7a73e8f3a6b00d8758c846f99ddba11fe9d62d55a",
-      "text_sha256": "e78f1b6cc4b2978b8ebacaf7a73e8f3a6b00d8758c846f99ddba11fe9d62d55a"
+      "sha256": "40e12cc0bf10df8715fac43245b9b3c75eaf8402d50a09c01aa57e2e7e6fafda",
+      "text_sha256": "40e12cc0bf10df8715fac43245b9b3c75eaf8402d50a09c01aa57e2e7e6fafda"
     },
     ".github/workflows/tests.yml": {
       "sha256": "d0f00d8a8038c7deef528068c4037e37256c79302e78a8c56a07c5363b9b8920",
@@ -13,8 +13,8 @@
       "text_sha256": "f550b8bf620b8e1375e35afe9cad29015515e00edd5071b3c59b3ddce008cc4a"
     },
     "README.md": {
-      "sha256": "7798c7baaced8cf488dfcca053dd45d5ab18afe1c98f0ce1ad973a843e8c0d94",
-      "text_sha256": "7798c7baaced8cf488dfcca053dd45d5ab18afe1c98f0ce1ad973a843e8c0d94"
+      "sha256": "e9503ceca91557b67f24cff58e38de5c0d97f96c0e0b72138734aca7264ce835",
+      "text_sha256": "e9503ceca91557b67f24cff58e38de5c0d97f96c0e0b72138734aca7264ce835"
     },
     "apd1dsolver/README.md": {
       "sha256": "f4e397265f5484193beeda0fd21163f16f4a3638772059bc5d1e8e810b6a3b2f",
@@ -203,16 +203,16 @@
       "text_sha256": "1781c88c221be9827c38c377d1cc7f324a51696f40933b73af2602bc7f185e3a"
     },
     "pdetector/app.js": {
-      "sha256": "1bd09a4c796e44cc370dced583bf38e67820c35138300538591b703e3d8cbb38",
-      "text_sha256": "1bd09a4c796e44cc370dced583bf38e67820c35138300538591b703e3d8cbb38"
+      "sha256": "657e4f2329ef4b49350d38f2b6b03810a8989682d40a49b1e50673b033075f8f",
+      "text_sha256": "657e4f2329ef4b49350d38f2b6b03810a8989682d40a49b1e50673b033075f8f"
     },
     "pdetector/benchmarks.py": {
       "sha256": "e781e3181b37f0cf18a1305a320b72d6a437c7f25bfc317aa27712294d5103cf",
       "text_sha256": "e781e3181b37f0cf18a1305a320b72d6a437c7f25bfc317aa27712294d5103cf"
     },
     "pdetector/calibrator.py": {
-      "sha256": "6ee6d52c05f8480b906b76f0d10b02439a4fe40b95c19093394a6b3f764ceecb",
-      "text_sha256": "6ee6d52c05f8480b906b76f0d10b02439a4fe40b95c19093394a6b3f764ceecb"
+      "sha256": "68874cb68558f84fd8376b6b33783fbd6cf54a2062e52573b401420deca06459",
+      "text_sha256": "68874cb68558f84fd8376b6b33783fbd6cf54a2062e52573b401420deca06459"
     },
     "pdetector/config.py": {
       "sha256": "a6ec3ba97d34b3c93627e3e39f7571ae16ba3458c39e0f8cf54f9306586f103b",
@@ -266,9 +266,13 @@
       "sha256": "2c0fd9a3018856702c36d5d0f09429df11946f8163c7bb78057f17a1659ec7e6",
       "text_sha256": "2c0fd9a3018856702c36d5d0f09429df11946f8163c7bb78057f17a1659ec7e6"
     },
+    "pdetector/fabrication.py": {
+      "sha256": "9fe360248b71b66d9ca7a61a50735761566acb5af71ce90b490867eb39609ed7",
+      "text_sha256": "9fe360248b71b66d9ca7a61a50735761566acb5af71ce90b490867eb39609ed7"
+    },
     "pdetector/i18n.js": {
-      "sha256": "0e2b6877156feee232ce12dcd011fb15ceb9616c8884ed92e922bc0fef8b5275",
-      "text_sha256": "0e2b6877156feee232ce12dcd011fb15ceb9616c8884ed92e922bc0fef8b5275"
+      "sha256": "e9f753a91be613e865554e2d53c42b41cb762603e437c90789df72572d827c6b",
+      "text_sha256": "e9f753a91be613e865554e2d53c42b41cb762603e437c90789df72572d827c6b"
     },
     "pdetector/inverse.py": {
       "sha256": "b374c24062e08fafe3a2adeb4d7d74363d2ee5766dfd9e90ca45c1227af12ac6",
@@ -2618,12 +2622,16 @@
       "text_sha256": "e727d936466ed5b42621ad2e2bfc67ed7c9d294e825014c069503bac84285b6c"
     },
     "pdetector/server.py": {
-      "sha256": "ff4360bc25f00bc309efbaad345c51c89c279add41d5c35f169d952918001838",
-      "text_sha256": "ff4360bc25f00bc309efbaad345c51c89c279add41d5c35f169d952918001838"
+      "sha256": "de6a5941f09713061c3b1c01fd810f6101cab116e06f1ad010f48d1fd6a7f0e4",
+      "text_sha256": "de6a5941f09713061c3b1c01fd810f6101cab116e06f1ad010f48d1fd6a7f0e4"
     },
     "pdetector/store.py": {
       "sha256": "609561eaa90d8230ba92c52ad71920dac70a8c5fac9c600c993b544a44d086fc",
       "text_sha256": "609561eaa90d8230ba92c52ad71920dac70a8c5fac9c600c993b544a44d086fc"
+    },
+    "pdetector/test_fabrication.py": {
+      "sha256": "68e5001a7e6d4a5c1c2146cfda1da12f6354a18f7d9dafa4066080e2ac1d5157",
+      "text_sha256": "68e5001a7e6d4a5c1c2146cfda1da12f6354a18f7d9dafa4066080e2ac1d5157"
     },
     "pdetector/test_framework.py": {
       "sha256": "4906fcd69c2345036e3ec14152d7b2828536c82a67802d41b07353cc3e27f641",
@@ -2634,8 +2642,8 @@
       "text_sha256": "4be61b0e418210ee53e0b0c2c8e9bda9f89b9ac3e46ad83f80661bde8d5b9399"
     },
     "pdetector/test_localization.py": {
-      "sha256": "10dba8ddff54d6e66adf74ec22b918354eccb33c72cb0f034f86f751c3a268c2",
-      "text_sha256": "10dba8ddff54d6e66adf74ec22b918354eccb33c72cb0f034f86f751c3a268c2"
+      "sha256": "e5e2b066fbc9f7693148f6696be805b403862556260ace7030e5b60c21e5459d",
+      "text_sha256": "e5e2b066fbc9f7693148f6696be805b403862556260ace7030e5b60c21e5459d"
     },
     "pdetector/test_one_layer.py": {
       "sha256": "363d700bbe8e397bae53bcba041d3afc61f3fee33161270da32b30a05ac1839d",
@@ -2650,8 +2658,8 @@
       "text_sha256": "8c09c7ef290ee397a80f6afed4aafe9bcb56302e69056a0bc70a77667fdbb7ec"
     },
     "pdetector/testing.py": {
-      "sha256": "808a7146503414317641f1e87903cac5ca54fbb16af4a0bfbd962dbdad05055c",
-      "text_sha256": "808a7146503414317641f1e87903cac5ca54fbb16af4a0bfbd962dbdad05055c"
+      "sha256": "b28d9ac7dc8fa648c5b0dbc68df90ba0eab5a8c03b798bd1ed0809bd35da5f72",
+      "text_sha256": "b28d9ac7dc8fa648c5b0dbc68df90ba0eab5a8c03b798bd1ed0809bd35da5f72"
     },
     "pdetector/validation.py": {
       "sha256": "7bc9711abf5e940a0e2ef29cbdd0f2997a0daa243cd2c7715a39fbdde7f8df89",
@@ -2662,8 +2670,8 @@
       "text_sha256": "eca513dc24a7107b2028df406e1dbe6ac759a196a42bc07fcbbc952dea76ac5a"
     },
     "pdetector/web.html": {
-      "sha256": "5f5b90985a7f8f8ee9acadba4cda97ccccd19d5912a913d4ae150708a7782409",
-      "text_sha256": "5f5b90985a7f8f8ee9acadba4cda97ccccd19d5912a913d4ae150708a7782409"
+      "sha256": "013612769f661778f24d23c2546150895f41b8baf701731d5f862ec2815a70f0",
+      "text_sha256": "013612769f661778f24d23c2546150895f41b8baf701731d5f862ec2815a70f0"
     },
     "pdetector/workspaces.py": {
       "sha256": "c55ef3a075392c5f1ed3f02e97a8f464cc8d071d89f3dbeb79240f52d5216537",
@@ -2839,6 +2847,2431 @@
     "validation-publication.json": {
       "sha256": "cdbf82fd75b1a147a7bd7ac76a729ec21da1f8686f4570119ed5180a71ab5556",
       "text_sha256": "cdbf82fd75b1a147a7bd7ac76a729ec21da1f8686f4570119ed5180a71ab5556"
+    },
+    "validation/__init__.py": {
+      "sha256": "e478ecf03d5164b3b81b288165c6851d21ba2773da016ce85a7012250e230786",
+      "text_sha256": "e478ecf03d5164b3b81b288165c6851d21ba2773da016ce85a7012250e230786"
+    },
+    "validation/one_layer/DEVELOPMENT.md": {
+      "sha256": "dc4cae01fb6b4c93ae98023f8fdc7b5462c00ae4306f94071253814ecdddbaf9",
+      "text_sha256": "dc4cae01fb6b4c93ae98023f8fdc7b5462c00ae4306f94071253814ecdddbaf9"
+    },
+    "validation/one_layer/PLAN.md": {
+      "sha256": "8e5677dd142d0d96ecfddca5809383da18d2c426311f379d44806fcfc66a6520",
+      "text_sha256": "8e5677dd142d0d96ecfddca5809383da18d2c426311f379d44806fcfc66a6520"
+    },
+    "validation/one_layer/RELEASE.md": {
+      "sha256": "f0d04ea1d37c166f188a360b6f6efab781ac9cdaa9d6163a69faaf1667648f0a",
+      "text_sha256": "f0d04ea1d37c166f188a360b6f6efab781ac9cdaa9d6163a69faaf1667648f0a"
+    },
+    "validation/one_layer/REPORT.md": {
+      "sha256": "ab9ea4b6f93d54537206656df2be855c7a97c5017fe9412afd86c16dea53d3ce",
+      "text_sha256": "ab9ea4b6f93d54537206656df2be855c7a97c5017fe9412afd86c16dea53d3ce"
+    },
+    "validation/one_layer/__init__.py": {
+      "sha256": "932bbda6120c9bc4ce496fd35232679389e539536823c409b883c64ae30d6f8e",
+      "text_sha256": "932bbda6120c9bc4ce496fd35232679389e539536823c409b883c64ae30d6f8e"
+    },
+    "validation/one_layer/audit.py": {
+      "sha256": "3aefbb2e1ac742e55982db8db0ad155f36ac1c3eed7d0760929cbf5ee017f4cb",
+      "text_sha256": "3aefbb2e1ac742e55982db8db0ad155f36ac1c3eed7d0760929cbf5ee017f4cb"
+    },
+    "validation/one_layer/evidence/artifact_manifest.json": {
+      "sha256": "0f14428c28f7fe415b917b1e855cedea2a5a419632b0133ebae3c210daa9437f",
+      "text_sha256": "0f14428c28f7fe415b917b1e855cedea2a5a419632b0133ebae3c210daa9437f"
+    },
+    "validation/one_layer/evidence/calibrator/C01/fit.json": {
+      "sha256": "e3e18f262f2fb6b02c63510dd9d6889856eb4a4d1402b83fd51ee557feb07546",
+      "text_sha256": "a6818203fc55a6b6f23f928379315303acfac558924a86e79b02650273d0a5c3"
+    },
+    "validation/one_layer/evidence/calibrator/C01/fitted_config.json": {
+      "sha256": "c9a72d13610c753f81c346abae628842a1b221f152883b456329e0e43582a012",
+      "text_sha256": "fedf9336d5a8a92d25d0191b3c9c71c9e98f46e17c9ebd4423442c9a3df6b200"
+    },
+    "validation/one_layer/evidence/calibrator/C01/hidden_truth.json.gz": {
+      "sha256": "56686c178ccdb4a0edf1c6ac0bd27cf7b3ad9b59cfe71d52cc0b88f209f2ab21"
+    },
+    "validation/one_layer/evidence/calibrator/C01/measurement.json": {
+      "sha256": "a94181f81617c6781be57a6653b4aae0d5e066c624a0a461621f0219b0f171e0",
+      "text_sha256": "76e7ea69dd0205d534f1a1ff49b3a05ffaeae99bb64b4d2d3241d4d1e176ecc3"
+    },
+    "validation/one_layer/evidence/calibrator/C01/physics_recheck.json.gz": {
+      "sha256": "44b38195a14ee5923fa8bc62224014aec2d112416b6c5b696d4541505207dc2b"
+    },
+    "validation/one_layer/evidence/calibrator/C01/residuals.csv": {
+      "sha256": "df2717abff65fbd45d6253152e6d908e0cc5dcc99f2b0eb2e9424e576272f3ac",
+      "text_sha256": "428a093c6ab8be5b6d237fed7ea728030270ef634b282ce95d72d8d4abe91550"
+    },
+    "validation/one_layer/evidence/calibrator/C01_repeat/fit.json": {
+      "sha256": "9147562932f495cd0c1a2026a1c4bccfa547821b622fe6991ef5ac422cc26c50",
+      "text_sha256": "a76c295971ca6171c0c34c79b7bd8399c5a467ef2170d5a8e78f59ddee83ba13"
+    },
+    "validation/one_layer/evidence/calibrator/C01_repeat/fitted_config.json": {
+      "sha256": "08a45c9a28a196808cad563f39c2d7e7ae12c4ed303e6bc3520a4a809cd3ba5f",
+      "text_sha256": "3d41ca44b4018f796ff8746af9b6811a4c21c35113ca9ceb7cf70c654c82a480"
+    },
+    "validation/one_layer/evidence/calibrator/C01_repeat/measurement.json": {
+      "sha256": "05daa2c2c90315f4fc9b7ec074b503378932ba7b6d86ff2b0e9025e9c975cf75",
+      "text_sha256": "ade0dd46b02c20d74c76057ad04db84cab18153209fe567d0a7d247de880917b"
+    },
+    "validation/one_layer/evidence/calibrator/C01_repeat/physics_recheck.json.gz": {
+      "sha256": "143a5903bc6ec32480f666ed1493a668a6ee3c6a40b970b36e3795a9ca1297f8"
+    },
+    "validation/one_layer/evidence/calibrator/C01_repeat/residuals.csv": {
+      "sha256": "29b8248df2c20e4d429f213c590cfb22e171345a0cb48eeee35dff5220c225c9",
+      "text_sha256": "f69080bbc969a08232f75072f6c1216659f4d6afa85a9470a35c488ffc7ed18c"
+    },
+    "validation/one_layer/evidence/calibrator/C02/fit.json": {
+      "sha256": "98f18f63ee2b09a3ec65a0f4acb7232356934ffe556027c9f77497664b523158",
+      "text_sha256": "f50bc3552abbcd621dd3f97d981db2f994f22aceb843b718a3f4afc8c87eafbd"
+    },
+    "validation/one_layer/evidence/calibrator/C02/fitted_config.json": {
+      "sha256": "0ef97db3a0cca34251f4970d5f3b3d910d43480e79fcb5bbbb584cc61d3cd377",
+      "text_sha256": "efdc72ba9b19f1ee1ce275f501bef6babba7fe08d625b3a2daa2b0c978f7af74"
+    },
+    "validation/one_layer/evidence/calibrator/C02/hidden_truth.json.gz": {
+      "sha256": "1eb2457fa443f62e01218b45c72f026b57f30675ecf323fb9f3286449d6b404f"
+    },
+    "validation/one_layer/evidence/calibrator/C02/measurement.json": {
+      "sha256": "97b5c9212b164dfdf5d4bc1af640c95cf894a17ca811821e6d1da00af518f477",
+      "text_sha256": "ed06cd28494b50bf70ca13fb38b401fc644352411ad14068eaf2c43cdaff9b7e"
+    },
+    "validation/one_layer/evidence/calibrator/C02/physics_recheck.json.gz": {
+      "sha256": "ba3d22ccf6e5936e2cfdce892b79b10413ed84bc5cb82d45597e096230d3b955"
+    },
+    "validation/one_layer/evidence/calibrator/C02/residuals.csv": {
+      "sha256": "71de681bec52a93bbd2a1711918348499abd0e581d8ea9102765c2dff7cdc437",
+      "text_sha256": "738410cf9568a95404d7c1c2ce0c85241407f6b80da0390b3ff54e5f99b2caff"
+    },
+    "validation/one_layer/evidence/calibrator/C03/fit.json": {
+      "sha256": "46fad114c290ff70c3acfb2448f5945ba326cc098766a3d03fa1ec727eaf3a8f",
+      "text_sha256": "70a3552314cc7611dec3e946266bb304e5ee7ea7a6abf7133d7d9fb3f87a7335"
+    },
+    "validation/one_layer/evidence/calibrator/C03/fitted_config.json": {
+      "sha256": "d5817441c417b0afb76afff7491ef696da537312b61c80027421bd1b22a59888",
+      "text_sha256": "2624a4fe789353e14a28fcd29b85b27bfec692512d77f6d4bee61a504cea35de"
+    },
+    "validation/one_layer/evidence/calibrator/C03/hidden_truth.json.gz": {
+      "sha256": "2f22ce4ac37c4b1ff3648907fec99597e1efc803a57e009c9f83c957ccfb6d2e"
+    },
+    "validation/one_layer/evidence/calibrator/C03/measurement.json": {
+      "sha256": "e1ef3c821417bdc92fd9e0736dcb4a545f079afc2b02e509c70ec7d2b563f4d4",
+      "text_sha256": "6e4589f12bb76bb2b8bef4deb5eb60d4e0a8a456b160d8148170b186a9a2cd29"
+    },
+    "validation/one_layer/evidence/calibrator/C03/physics_recheck.json.gz": {
+      "sha256": "8db6b1a34a2722a9fd9dfdabe527ef1d3418b30bf653a0bd1d8398795b1d2cf1"
+    },
+    "validation/one_layer/evidence/calibrator/C03/residuals.csv": {
+      "sha256": "dbdd5850d05f305f41e54ab5869a0232d626ecbecc00a57e3499487f99615ec8",
+      "text_sha256": "171768b6f0d4d54922d33fb9ee22b4e17b1d469922ee3cb877993ee46ff764a2"
+    },
+    "validation/one_layer/evidence/calibrator/C04/fit.json": {
+      "sha256": "d1d064a5178f6f565bdd6a273bbb61d6413421ccb66a94943dc35c8840288e9b",
+      "text_sha256": "ea40a674c5d6f9f17e94250cec8fcb5ba99f0aa5151d82cd0cfbd34d6bc825c2"
+    },
+    "validation/one_layer/evidence/calibrator/C04/fitted_config.json": {
+      "sha256": "417feb0e9e82f9ab8b530d62d1509d584bc05b6045d817c73cb3d6a2d1b2709a",
+      "text_sha256": "91304d068d9fb79bb1da756ab15e0c220b22f786e117f02f906e6cfccac3ff0b"
+    },
+    "validation/one_layer/evidence/calibrator/C04/hidden_truth.json.gz": {
+      "sha256": "2133e46ac7fc1572c08402f7dc2122be9ad666d5307fee423b0ef5de5fd8a2a4"
+    },
+    "validation/one_layer/evidence/calibrator/C04/identifiability.png": {
+      "sha256": "c38e7c309e8c1aede81118c0f5ab17d97df76de2080bc212643b9d218011c55f"
+    },
+    "validation/one_layer/evidence/calibrator/C04/likelihood_surface.csv": {
+      "sha256": "ad57f3a3ad143404f82fc75e8a008e2a5280cc5b4a5cf1577e997faaeaf316a1",
+      "text_sha256": "eddf787f2c87d304e2ea6007cc2ec626d1cb835466814e35c11a837c9dfd87cf"
+    },
+    "validation/one_layer/evidence/calibrator/C04/measurement.json": {
+      "sha256": "fcd2756a1b546f80eb91c7191d059f28d9c6402290344fd48b4bd5390667b90c",
+      "text_sha256": "0f17bbe1ce851fc791394ec62c1b561aa37c57685a507e399a348e38009bf6ec"
+    },
+    "validation/one_layer/evidence/calibrator/C04/physics_recheck.json.gz": {
+      "sha256": "77ddd9465818eb1851934531cc1bccaf23583ff777c46bfb6928d6629e60fee1"
+    },
+    "validation/one_layer/evidence/calibrator/C04/residuals.csv": {
+      "sha256": "06d93d1fb95322e1dac5c5eac3045a423ad5806162e609c6bee023b2bba89f36",
+      "text_sha256": "4d113e617c1c3a6900bdf27b9ce44d938a4632d7cfb49ee5c650bb150c61a9b8"
+    },
+    "validation/one_layer/evidence/calibrator/C05/fit.json": {
+      "sha256": "9d1d4c2b7a28ac75f1a8b37085d0431c463712554de32997750ddfdfd403cbef",
+      "text_sha256": "8bd98181b581f5e41ad0f637b6e2f38ccc13908fb12af05d72d1a1db770a25e7"
+    },
+    "validation/one_layer/evidence/calibrator/C05/fitted_config.json": {
+      "sha256": "eed8937a97101dcbf3675b5cf5c5de1df4c37f5c396d67e9fb4dfd91e7b70dbf",
+      "text_sha256": "4a04ec90e7803f8c63d305b6de1be944f7d3ea46a7d929b875bb39bd11b52a2b"
+    },
+    "validation/one_layer/evidence/calibrator/C05/hidden_truth.json.gz": {
+      "sha256": "4c93469a836767c8cb321a5ea5c6bac0c51c514c98339e314c9cf288dfd348cf"
+    },
+    "validation/one_layer/evidence/calibrator/C05/identifiability.png": {
+      "sha256": "cbd7b46c8aba1e7e239352596c9ed612098ff7cab5ca3e3745e0cdf3c38c41c9"
+    },
+    "validation/one_layer/evidence/calibrator/C05/likelihood_surface.csv": {
+      "sha256": "4199c92bc5bb460e168a2e8b2f8e6e28dfada5df91a7e778b9b0304f40c81cf5",
+      "text_sha256": "5de379a2bc5f7273efeb43e6ea1b4a8939f5bc122271d3860226658036410e76"
+    },
+    "validation/one_layer/evidence/calibrator/C05/measurement.json": {
+      "sha256": "9803707c20c61b74167f986d108165c42c0a47c3172ff1394945a33973e1e98a",
+      "text_sha256": "cb01a8b2ba83db2ac087b14654eb641522c06aa343a8aa39db8b0b4cdbff84ac"
+    },
+    "validation/one_layer/evidence/calibrator/C05/physics_recheck.json.gz": {
+      "sha256": "3700a9c9eb38c2c5361d7f286f77f366d9d7e70bc6d0aef67618f5e335a928df"
+    },
+    "validation/one_layer/evidence/calibrator/C05/residuals.csv": {
+      "sha256": "c6d066d2e35671836acec72623aee9728c1b1617f417a4d78ba4bda263002192",
+      "text_sha256": "4f474c00fe83830edb2f460971a04bcf8cc5256032838367f4961ca0d723183e"
+    },
+    "validation/one_layer/evidence/calibrator/C06/fit.json": {
+      "sha256": "dc1ccfc14e1044dabbfcb38f3a0d9953cc99d0be19771a1f5e19bd0a51f7c61f",
+      "text_sha256": "c81c3bea85195c50991a11fb85335d025759d9a34f6a987d4257d92bc44ec729"
+    },
+    "validation/one_layer/evidence/calibrator/C06/fitted_config.json": {
+      "sha256": "28983dddf2c6ed856804bd15a93ab07011c674faa84ccb85db323a282eb66395",
+      "text_sha256": "97c0b9e22bf6a011bb9458fbd85f5f4bfa1940bddd51557784a7848a700c8eca"
+    },
+    "validation/one_layer/evidence/calibrator/C06/hidden_truth.json.gz": {
+      "sha256": "cb4edb1f5418a7d7dbce9e641fc6565cf820e990a96eaf0715cbe617b2d1b423"
+    },
+    "validation/one_layer/evidence/calibrator/C06/measurement.json": {
+      "sha256": "d65be102e220728cf7809e79bb061aff8dacfdd1f55a11201070c26abe290bfb",
+      "text_sha256": "b03581d8801770ff7fb3cf1d9e858b02814ea459310fc18039e6b6953b2ab62a"
+    },
+    "validation/one_layer/evidence/calibrator/C06/physics_recheck.json.gz": {
+      "sha256": "3e7fdc6ea79614cb8741b960ee50dcf45c3cc6db7cb1fcb8b34529f4ed302cb9"
+    },
+    "validation/one_layer/evidence/calibrator/C06/residuals.csv": {
+      "sha256": "3046932bc5fcaaf2bd7435ceee0e0d1d493861f6a309d08f3b8fb7f6e83d1eb7",
+      "text_sha256": "59eabc63b5ddd1816b14c41da6ee1f3e568a30f204730c2d4d0b6c20decd1aff"
+    },
+    "validation/one_layer/evidence/calibrator/C07/fit.json": {
+      "sha256": "d4a0549a096a07f51a8a1eeb06d6e5782f54a6b82ae32a4f2feca64401505504",
+      "text_sha256": "4581ce98ba29243a44c14945f808ccb222b2fe99525f9ecdea21de6bf04b2bde"
+    },
+    "validation/one_layer/evidence/calibrator/C07/fitted_config.json": {
+      "sha256": "a551a44758198645307540f0fe581e1a38873a2a5272e0d2d19238398b286914",
+      "text_sha256": "7a59c59d1e75aa923080f82988b0b3f595e42ef66d799a4fb79602f84e6e5f71"
+    },
+    "validation/one_layer/evidence/calibrator/C07/hidden_truth.json.gz": {
+      "sha256": "4cfc7770439b7d520d29b458b189bb9c6eb5c778626dd03cb450aaa521406fe6"
+    },
+    "validation/one_layer/evidence/calibrator/C07/measurement.json": {
+      "sha256": "cacec8dc48cfa11fc31e5021d60a2635962dac19e8e30df875d901597bbfcdac",
+      "text_sha256": "ac490c17f742802ac38cbe0b0b3840e692b7592ffd3878d442ec90bb1123c9bd"
+    },
+    "validation/one_layer/evidence/calibrator/C07/physics_recheck.json.gz": {
+      "sha256": "cfd7bab5e7f9f8aec618c25e6e5de4f0148060336b0e432e8eb53abcc30111f0"
+    },
+    "validation/one_layer/evidence/calibrator/C07/residuals.csv": {
+      "sha256": "c187bbe571f1a45c4ddea209d9ed9a48da762688215837d14f9f6bd41ae6bfa7",
+      "text_sha256": "66c8024815a16c14a5a5d6d4db766055e49265580d66fd4e9d37256dd94bc49e"
+    },
+    "validation/one_layer/evidence/calibrator/C08/fit.json": {
+      "sha256": "570f677648fcc4342673efb197fc9715127f5f24b40fff3dd6cf1a1d9f6a1bb0",
+      "text_sha256": "3b24246f07e6a0de822e6a9d5ddd28366a4a2715e33674f27711ffa7cf6a32a0"
+    },
+    "validation/one_layer/evidence/calibrator/C08/fitted_config.json": {
+      "sha256": "eee2b1ddc36e6ffa02adf7c29032dddaaffc46907000b60da7c79265763aa6ac",
+      "text_sha256": "91f78db1529b0de38eef9bb179aa622c2538da9cc17271f99944362389d98657"
+    },
+    "validation/one_layer/evidence/calibrator/C08/hidden_truth.json.gz": {
+      "sha256": "2515035671cf350875face6a3d3b97b6e9bff9aae2c7b572bc0a08639da4d0b9"
+    },
+    "validation/one_layer/evidence/calibrator/C08/measurement.json": {
+      "sha256": "3974f7e6bf1b3cfcc02a5b681e7b74618a741b603720484d971f2d1bb64ae2c7",
+      "text_sha256": "c8f0a9bcf51606b607ea28f4ecc6045d76c95b1128c1badb8e1b199fe712c3d2"
+    },
+    "validation/one_layer/evidence/calibrator/C08/physics_recheck.json.gz": {
+      "sha256": "f79ebeb71933c9fb57e88bb7790f49435f109ba03217b50cd8dfbbafebf2c5be"
+    },
+    "validation/one_layer/evidence/calibrator/C08/residuals.csv": {
+      "sha256": "c51472165bcb000e313b16eaca46c3ac3117f9952d133db52cd5fb13b503f955",
+      "text_sha256": "49637507d94ee8bfcf07fb2ae58a6646e69b6c10e965d9ece6dd077608ec68af"
+    },
+    "validation/one_layer/evidence/calibrator/C09/fit.json": {
+      "sha256": "e194db996313f9abd68671f944e6a5de8bcb5718386ca8ccd9bdd4c719e96f37",
+      "text_sha256": "69f48d13dbd8ca14d166821e940ef127444ada8e1478ad45d805874c5fc5aefe"
+    },
+    "validation/one_layer/evidence/calibrator/C09/fitted_config.json": {
+      "sha256": "348a8a0fb88b0285759496bea4ecd5088fbe3bf542e737724216651dc41418af",
+      "text_sha256": "cadfede2582a12ff63913c72357ea2264e8e3490eb1269e905528f7b2f59ea6d"
+    },
+    "validation/one_layer/evidence/calibrator/C09/hidden_truth.json.gz": {
+      "sha256": "1e872076c9888e6d549083591462aeeb3135edbcb701ae1a0e73e7d247e0a5f3"
+    },
+    "validation/one_layer/evidence/calibrator/C09/measurement.json": {
+      "sha256": "62f11039b09530150270da5aec037b248a132ca14bc9c497650331ca84b1c55d",
+      "text_sha256": "7fcc03f6a66af9206021226994f2a0eedd541c9f0b66b7ffd7d880c98ced10e0"
+    },
+    "validation/one_layer/evidence/calibrator/C09/physics_recheck.json.gz": {
+      "sha256": "4f4e644347c738166a8f6425a7ad93889fa413e6f305f5062dee348f8328e6a2"
+    },
+    "validation/one_layer/evidence/calibrator/C09/residuals.csv": {
+      "sha256": "4cfe272d71541b0e5690a8f6620db77a602e0149aed8f5b926ff0f26f49c05ce",
+      "text_sha256": "e7ab7cc56bca22ad3375f93413983e0d12da082ef8539067cdc2ccd230fb2f48"
+    },
+    "validation/one_layer/evidence/calibrator/C10/fit.json": {
+      "sha256": "a57be0eaafe577315239d567d36d0bd4374d9f781e776ec83b19ec08547ffa5c",
+      "text_sha256": "31467179386a7c31b7980d706cda57f1ce0ed54a5a695cddd456ef37df71ac37"
+    },
+    "validation/one_layer/evidence/calibrator/C10/fitted_config.json": {
+      "sha256": "87436d25b9c06b50361731e4a7520760cca13861d3767e4c64f28ad56a4a8046",
+      "text_sha256": "434a051bc85859ebc2b846f7895bf0b3966baacd39055a8ca4283ea9bf79f26c"
+    },
+    "validation/one_layer/evidence/calibrator/C10/hidden_truth.json.gz": {
+      "sha256": "c62fd2e0a0f4441e7957ed28f5a6a97394a861a0e3b96109adc7bb9695a71282"
+    },
+    "validation/one_layer/evidence/calibrator/C10/measurement.json": {
+      "sha256": "3a96fb074bd5216ad5a77bd2a8c2b46eea222431052655435f746247a95e94cc",
+      "text_sha256": "bd2870a3f05e05632a90bc472df0b8c4f03239cf2b2dd7bdfe23c3958b4d840c"
+    },
+    "validation/one_layer/evidence/calibrator/C10/physics_recheck.json.gz": {
+      "sha256": "9ed2ad3a01de803bcd98bf07d1cda445bafeb02e1748f40b736112ab22aa7965"
+    },
+    "validation/one_layer/evidence/calibrator/C10/residuals.csv": {
+      "sha256": "fa8b291df02c29960abe54ca57993357f434d0c8f0b758c0a30d03b783da7fe5",
+      "text_sha256": "7a32c6c75f96bb967d7dbf80db091691920556c0b89594f3435285dffcf77dd5"
+    },
+    "validation/one_layer/evidence/calibrator/C11/fit.json": {
+      "sha256": "39a2b9061c195ec9bdcef76fa1cd7faafd69704bbe663b6cbdebe0281404ac41",
+      "text_sha256": "b45851cb38f495d7537d8ae257d6cc5e2fd5aa0a97c41473b02a52d9274cea2f"
+    },
+    "validation/one_layer/evidence/calibrator/C11/fitted_config.json": {
+      "sha256": "02bff18435e52b2a06fc042b194b73ad959ca4cc84b8efb61703256d159459a8",
+      "text_sha256": "be8fe656fa0cd0560acf701fee75ff178761fcb75b54673aa7edd16676ea8b9e"
+    },
+    "validation/one_layer/evidence/calibrator/C11/hidden_truth.json.gz": {
+      "sha256": "c0bdc69037869373950693dc1d20cc0136115187700bb487666b8de0854f906d"
+    },
+    "validation/one_layer/evidence/calibrator/C11/measurement.json": {
+      "sha256": "8b4aaf793ed02cec749ef1408ff9793fae8e8ea5d8c60c24fe0886c2e816b049",
+      "text_sha256": "e74571a79941a14e3915c82ef4897d3875b23e743c340d728a7f7d33b8c40def"
+    },
+    "validation/one_layer/evidence/calibrator/C11/physics_recheck.json.gz": {
+      "sha256": "83782359526cbac4963e3abd1a648c0b22c47bcbb53dac66ee6d94c5a8d2ba34"
+    },
+    "validation/one_layer/evidence/calibrator/C11/residuals.csv": {
+      "sha256": "4bbff5167234528451be351e5c5d8dcce392231e53a61f80898df490f2897040",
+      "text_sha256": "c2a3d38d392cb46be09b16df70bdde0cfeeaa8a16eeb73fb1fa0644759095177"
+    },
+    "validation/one_layer/evidence/calibrator/C12/fit.json": {
+      "sha256": "b09a20c2e39fc6c7584650f7a2d33990d933de35dc14a706a80b0f52a26581ef",
+      "text_sha256": "d7a1e87297504f74c1deb8ee4b5c751726e1c60a4b66b9493b8980e3918e5b84"
+    },
+    "validation/one_layer/evidence/calibrator/C12/fitted_config.json": {
+      "sha256": "4efb6829c9659974401ee550673d3def9b8532e2bacb08cbcc57eec25255f6f2",
+      "text_sha256": "2dabee3c630133ae21b54cf4e579b98aa196a3103a08936dd77169ddf37a0586"
+    },
+    "validation/one_layer/evidence/calibrator/C12/hidden_truth.json.gz": {
+      "sha256": "c03d3b3e28389611d3348d0d8ba77adb0d695c7f58ef0ef78b9101d8f2553004"
+    },
+    "validation/one_layer/evidence/calibrator/C12/measurement.json": {
+      "sha256": "2fb006df847ef0e6281e464188695ffc6da212ea716339046958710a4a3b9035",
+      "text_sha256": "5c12a35cd12e3cd475ed16bd468313026faac12b2327aaca8d8635874b8045c3"
+    },
+    "validation/one_layer/evidence/calibrator/C12/physics_recheck.json.gz": {
+      "sha256": "b80cdb578e4c7ee82bfdea70fb3d71371d75b6097d152b4f8b5018e8f4955e98"
+    },
+    "validation/one_layer/evidence/calibrator/C12/residuals.csv": {
+      "sha256": "1d47259f68267d51773fa2107158518661d12e6c12f41733c6bd94707bf9b9dc",
+      "text_sha256": "8858e7b77cfc97b21eb601467977112f80f8b637e9dad20eaec66f3ae60fa866"
+    },
+    "validation/one_layer/evidence/calibrator/C13/fit.json": {
+      "sha256": "f540ef8c32e9ced9bc5f360fb34971aba1b9a175e1eda8bf49b933889fcce142",
+      "text_sha256": "5fbac8fbf9cc663878b228c4fec4ead9fc3499ed50adaffd4dab825ecf48a0d5"
+    },
+    "validation/one_layer/evidence/calibrator/C13/fitted_config.json": {
+      "sha256": "efa15d41578ce360eee1e629d1e804a74e512e3957a4b0c198abb16cf8140447",
+      "text_sha256": "8b1f1b558342aa289dec86b7e6017d25d63f110ad5c74a1acd202db6d530d6f9"
+    },
+    "validation/one_layer/evidence/calibrator/C13/hidden_truth.json.gz": {
+      "sha256": "3d8d7f34dd269be62ba88b7ac862433ff0fe2c228d544eaffcb0265b190ae01b"
+    },
+    "validation/one_layer/evidence/calibrator/C13/measurement.json": {
+      "sha256": "23e3e1c5e7369c49ed6992f15d731f5da0ad4537f263739f6e4168a4fcf81ff3",
+      "text_sha256": "5e46e1b3fd6bcff0960bc261f15c0db9a6e8a15acfb03bfd79930da7e9a4b6d6"
+    },
+    "validation/one_layer/evidence/calibrator/C13/physics_recheck.json.gz": {
+      "sha256": "dab46d6fc3017ce96bce65a0823eb7c99d11eac233c02e4f528e888a7ecd6c5f"
+    },
+    "validation/one_layer/evidence/calibrator/C13/residuals.csv": {
+      "sha256": "b193e28f50f651d67f794f93f280f7a6a1c38264f321e36c8dbb298fcd59c379",
+      "text_sha256": "bb4be1d3ea8f24c3b91090b81953ad5bea105a90ca726d9bb39f13b87d367f38"
+    },
+    "validation/one_layer/evidence/calibrator/C13_repeat/fit.json": {
+      "sha256": "ec630b165a9ce53df5192e66b5ef889c5bcd2b2121e66409a6b56f899a3e34ee",
+      "text_sha256": "4611b1e762496f8a460f29268af09ada99a02d0fa7328ecaf274bfb2a403dd0c"
+    },
+    "validation/one_layer/evidence/calibrator/C13_repeat/fitted_config.json": {
+      "sha256": "d27909f514e9712a8ea9220540a7d1d81411bbc01fb68d1af9b34eaa99218a06",
+      "text_sha256": "4ed7ff70d419013b55619eef790d4cc2cb3577d55a8ae03445659cdd133bcd27"
+    },
+    "validation/one_layer/evidence/calibrator/C13_repeat/measurement.json": {
+      "sha256": "8db02caf93b51b231ef376e5c30977a9ea77335b3dd99af1cde3043c537d9835",
+      "text_sha256": "d0f70208a2d79d11596eb35c812afe6dcbe1804f121d7eff2256e104181adc41"
+    },
+    "validation/one_layer/evidence/calibrator/C13_repeat/physics_recheck.json.gz": {
+      "sha256": "825276145a48728e859f181adac18965de7fbe354e4b48b10f36913db3a3d7f5"
+    },
+    "validation/one_layer/evidence/calibrator/C13_repeat/residuals.csv": {
+      "sha256": "86d10cbea45fcabdf0bacb391a8c5fb87329bfb56d87f264f5d598639704d3da",
+      "text_sha256": "ed5f3e831dd5bad3eb52e57978e7debb2b0a55b21bd8be82f92067aa758ddd00"
+    },
+    "validation/one_layer/evidence/calibrator/C14/fit.json": {
+      "sha256": "0e467a02d09e80350222287938759d42eeccd01717d97763c99f63e7e1f7a4aa",
+      "text_sha256": "4a926fa64cbdd62955dbd99f740139af96ff222c0d250db336be7ab4640faf10"
+    },
+    "validation/one_layer/evidence/calibrator/C14/fitted_config.json": {
+      "sha256": "d7bbafd7c03618a1ba009093eef0f89340edfcf056c9911adf1814ddf1d3f90f",
+      "text_sha256": "49b5a62a8377455fe37794bd5ca950b249ad085b06fc035f49823f0916c3f8f1"
+    },
+    "validation/one_layer/evidence/calibrator/C14/hidden_truth.json.gz": {
+      "sha256": "0bd6be28e55751b3ebd55c6965449f602c438057e7c0ed7ac62ecba990f27086"
+    },
+    "validation/one_layer/evidence/calibrator/C14/measurement.json": {
+      "sha256": "70b1c604d7f4e5891d393a309c7c923e0a85347f6f8c6ee0ee1245fd5702a552",
+      "text_sha256": "1491f1ade350cc89d61d04c5cb33116c5ceb4a44464cfe6398eca88f77839ef0"
+    },
+    "validation/one_layer/evidence/calibrator/C14/physics_recheck.json.gz": {
+      "sha256": "c0cf9701e588d3d61e5396eb6b656fddce02ce5d7b892a4ca5afacd7d3ef7926"
+    },
+    "validation/one_layer/evidence/calibrator/C14/residuals.csv": {
+      "sha256": "4759ec91b81dd19224950fd29697da8da42d25ff744206bc848c7e66d908454d",
+      "text_sha256": "1c5f9ef90b0a7474d8072b7a99d6869eac19ba6a877ff200eaa6500d940b8758"
+    },
+    "validation/one_layer/evidence/calibrator/C15/fit.json": {
+      "sha256": "988bf30b0a6696c4572c4b5c0d70d98a3ca3bac203c770312e8951a83198d6c8",
+      "text_sha256": "e3ca8b4b410e8ff58180a4163e48c19dae2df904b39d354610f686593a3620a8"
+    },
+    "validation/one_layer/evidence/calibrator/C15/fitted_config.json": {
+      "sha256": "c0a851800fe317287c40bae064ed73e4f8279dc74f9e8bbad960a35d12fc0bea",
+      "text_sha256": "df25c1d30e63f1c0bd593512b5cac597d747a4cf375e3da53525aa7b2c2b294a"
+    },
+    "validation/one_layer/evidence/calibrator/C15/hidden_truth.json.gz": {
+      "sha256": "fdaded43cec35da52b9c34d3e637ecf5865c83bba7f6860763ab044a35ce8db2"
+    },
+    "validation/one_layer/evidence/calibrator/C15/measurement.json": {
+      "sha256": "6188f89e13b2a5524f08cb53ffcac2ebeb6866234e0996aa6f112043edf69844",
+      "text_sha256": "454129402117f33826a135acae2ab67b1cc7e16d88d59c1263a6e53adae5af36"
+    },
+    "validation/one_layer/evidence/calibrator/C15/physics_recheck.json.gz": {
+      "sha256": "75d07e78579e8dd3819161e68a07646b7c0523df55881a2c15835aab8956a8be"
+    },
+    "validation/one_layer/evidence/calibrator/C15/residuals.csv": {
+      "sha256": "6f34f3ee2919f64975038cbd6e3d22de5df5451660a32c9b9eff81f8653a6279",
+      "text_sha256": "23d0c412fc9e1236df5d0b2d5058e022f36db0a339a7576b0c10d751e136e6d7"
+    },
+    "validation/one_layer/evidence/calibrator/C15_repeat/fit.json": {
+      "sha256": "2085940401f846f5679166518f72dbb8ba35ff194cfec0c3bc0c58025fc3050c",
+      "text_sha256": "bf01ef0432ea9241eb89b4cb584530474fe52bfc4ae6c5297bb061cc2539f234"
+    },
+    "validation/one_layer/evidence/calibrator/C15_repeat/fitted_config.json": {
+      "sha256": "233546bff26615b7b9848ee8bd7637549534f498a5cba99f24d198011c115dfa",
+      "text_sha256": "3b3718d75b94b7dc196d5eb11e801bcf8f753e78cb1b5416c4212fed5f9f75c2"
+    },
+    "validation/one_layer/evidence/calibrator/C15_repeat/measurement.json": {
+      "sha256": "950fd5e4644b017840471e58ceae47aabfa3d0966f774e9b9428a61e6e7b55b8",
+      "text_sha256": "ac71e045bfd16127e3bfe546fc6ca8a5c80cf504ec83d58e4089f7eaa40d8a6c"
+    },
+    "validation/one_layer/evidence/calibrator/C15_repeat/physics_recheck.json.gz": {
+      "sha256": "8835b13c340afe0a994c15c626c0f92f7c4b6726036dc3f53fd27bbeeaec0772"
+    },
+    "validation/one_layer/evidence/calibrator/C15_repeat/residuals.csv": {
+      "sha256": "b0a0e0dc965851c32b7febdcf24be70c2056ba8640e52bc60ea47028af1b8dd6",
+      "text_sha256": "425d0b93eb31d42a045ebba3e270d2904a5716411574760787947e06d63ff01a"
+    },
+    "validation/one_layer/evidence/calibrator/guards.json": {
+      "sha256": "002f2802d870d5caa9f02b62206e1ad8eff4c46a17c1db6254cd8ec282ab0fcd",
+      "text_sha256": "002f2802d870d5caa9f02b62206e1ad8eff4c46a17c1db6254cd8ec282ab0fcd"
+    },
+    "validation/one_layer/evidence/calibrator/initial_guess_repeats.json": {
+      "sha256": "ea2298c07badde61537552f36b4e9ca2c2b0e4fc8d9e0d6ef0d12e56a9c73a80",
+      "text_sha256": "ea2298c07badde61537552f36b4e9ca2c2b0e4fc8d9e0d6ef0d12e56a9c73a80"
+    },
+    "validation/one_layer/evidence/calibrator/metrics.json": {
+      "sha256": "88381d38c3515d3f055c7ead432fdc2a98eb9d63c67c94d54d34dc8139b9c637",
+      "text_sha256": "88381d38c3515d3f055c7ead432fdc2a98eb9d63c67c94d54d34dc8139b9c637"
+    },
+    "validation/one_layer/evidence/development/atomic-regression.log": {
+      "sha256": "525250e2e28727ceba636e67aae298057beb0fbbe7f88ec5a4a6726a263cd670",
+      "text_sha256": "525250e2e28727ceba636e67aae298057beb0fbbe7f88ec5a4a6726a263cd670"
+    },
+    "validation/one_layer/evidence/development/bounds-before-after.json": {
+      "sha256": "79e483680041861eb914847456fa382999ff7a9664cbb1b00e58c4fc35363775",
+      "text_sha256": "79e483680041861eb914847456fa382999ff7a9664cbb1b00e58c4fc35363775"
+    },
+    "validation/one_layer/evidence/development/bounds-regression.log": {
+      "sha256": "9f1e443a8b56da2ee84c59a2dd6be40e2ee0a03f3cb5a7513e57fb3c747ab842",
+      "text_sha256": "9f1e443a8b56da2ee84c59a2dd6be40e2ee0a03f3cb5a7513e57fb3c747ab842"
+    },
+    "validation/one_layer/evidence/development/calibration-initial-repeat.log": {
+      "sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2",
+      "text_sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2"
+    },
+    "validation/one_layer/evidence/development/feedback-regression-first.log": {
+      "sha256": "d4fec7341cf894fee631248e61b714e20d55eafda73114b35557244e0dab1729",
+      "text_sha256": "d4fec7341cf894fee631248e61b714e20d55eafda73114b35557244e0dab1729"
+    },
+    "validation/one_layer/evidence/development/full-regression-final.log": {
+      "sha256": "6fc7f889e7bbee5838a51df0370527ba94d1fba0130d8147bf51678457b5a76f",
+      "text_sha256": "6fc7f889e7bbee5838a51df0370527ba94d1fba0130d8147bf51678457b5a76f"
+    },
+    "validation/one_layer/evidence/development/full-regression-first.log": {
+      "sha256": "ba42fc51c863bb2eb702b17faf273648056992bfa2820c86e75af645d7469d91",
+      "text_sha256": "ba42fc51c863bb2eb702b17faf273648056992bfa2820c86e75af645d7469d91"
+    },
+    "validation/one_layer/evidence/development/launcher-host.log": {
+      "sha256": "f1cfe6906185ef1c7a7dff43f877a2338f5822f8e27c2d79c3c07987cc173e21",
+      "text_sha256": "f1cfe6906185ef1c7a7dff43f877a2338f5822f8e27c2d79c3c07987cc173e21"
+    },
+    "validation/one_layer/evidence/development/launcher-smoke-first.log": {
+      "sha256": "873954a833353dc49972ded9f2e128afae47a826cc443ee668d6aa9417a4cf64",
+      "text_sha256": "873954a833353dc49972ded9f2e128afae47a826cc443ee668d6aa9417a4cf64"
+    },
+    "validation/one_layer/evidence/development/scientific-final.log": {
+      "sha256": "59c98fca4f748a6c71169f3530f0a4c72cc84ebc7da302862b9efd6c08fea2fd",
+      "text_sha256": "59c98fca4f748a6c71169f3530f0a4c72cc84ebc7da302862b9efd6c08fea2fd"
+    },
+    "validation/one_layer/evidence/development/windows-release-fixtures.log": {
+      "sha256": "e21b4914adc8ebe83231725059b71ce5ea3ec4bb4e6e64cbb6a537e9a456143c",
+      "text_sha256": "e21b4914adc8ebe83231725059b71ce5ea3ec4bb4e6e64cbb6a537e9a456143c"
+    },
+    "validation/one_layer/evidence/fabrication/factory_protocol.json": {
+      "sha256": "0e94a276297ef15443cdb8c99b4cafc479f0e8100da0798ed073f372dfed82e0",
+      "text_sha256": "0e94a276297ef15443cdb8c99b4cafc479f0e8100da0798ed073f372dfed82e0"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/campaign.json": {
+      "sha256": "29634ad46201a27880270d8ab3b5543af110871629cfa403abb8f98c0a8b63e7",
+      "text_sha256": "be02cb69d8306d265f3ec79a294841d7bfc1d230df1f18557c490278502d4045"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-001/calibration/fit.json": {
+      "sha256": "238ba301bc784d4df66bd2576222c5bbb066e1b077c8146fd668e709058717c0",
+      "text_sha256": "b33edbfb2fe00fbfc78f38ae8e41de96717a7e515132184103ce26d376afeaaf"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-001/calibration/fitted_config.json": {
+      "sha256": "40fdd710137c63e4ae09d4088ae6aa0b4235c61b20f69d6241d736a6a90062c9",
+      "text_sha256": "66df3dd4748f4ea3541bc35f580da793f3c5d77095d55af067d56b97715a8e04"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-001/calibration/measurement.json": {
+      "sha256": "69bd498c04ff6aab977b67cb360f86a29ed2f5fba8f7b35acaa69e8e9e13b65c",
+      "text_sha256": "358403acbfc3564c6fc30886ffe8c8c29d9d2d3263677fa516b8ed9cfb00fd85"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-001/calibration/physics_recheck.json.gz": {
+      "sha256": "d95aae5745b869efb44075c30b8478d950ced523b7f8fd5a7e220383249b7b2c"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-001/calibration/residuals.csv": {
+      "sha256": "3503ead0c0f30897c521f4c39b2a9cf1e16b1be63506917d4af2734b3d1a4d5b",
+      "text_sha256": "3f9a8819a242af26b8620ee4fe02adb12ae8de77bf1a6299246e5c4bac29b5bd"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-001/measurement.json": {
+      "sha256": "90c5ea23098c4bb75135c2844834d947792432aabf72ddf22b81fcc178eded3c",
+      "text_sha256": "52abe96f3bd8453199e8ef1f408effff97f2034cc571f395b40bc8427b32559d"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-001/physics_verification.json.gz": {
+      "sha256": "2920cf76e045d056602d3630ebc75398e0dfda2d2e07c4187142c3d410a51112"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-002/calibration/fit.json": {
+      "sha256": "4768d830476640549df3db051f8a47879599e64c368313722aff36a98efe1a88",
+      "text_sha256": "fe7d1c5700265a619441bc49213cb983aee7ef1b6a53205f14423ca926ee3962"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-002/calibration/fitted_config.json": {
+      "sha256": "ed5b03ddcb60421ba2cf6a3c9ccbd9a4a419ff9b516b3abd802376a4811e7eb5",
+      "text_sha256": "a4864dd8f53b9e280b93f40674b5fd7b92596d55d849254b1f9afd2422a22164"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-002/calibration/measurement.json": {
+      "sha256": "b038e3cf07b842f1695772c6ca8de1a4bfd1995c79cf7781b8c714bb4938c750",
+      "text_sha256": "3fb7896b0c1f665cb69987ec060d721ce19294b45e3a314cdc3f71bcc9e25cb3"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-002/calibration/physics_recheck.json.gz": {
+      "sha256": "befc4752462729d34da0d026e0d2dbdcd54f02b12e41f63cd9bf3a2ac1c68668"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-002/calibration/residuals.csv": {
+      "sha256": "bbf2d0ec63999326e74dda482b299a17f47cc323a5ea05dd0fa15d113e1dc425",
+      "text_sha256": "8c482c51a5377807a1487f2492f3ae7f0186a241a42a1f708c0d53d866742dd5"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-002/measurement.json": {
+      "sha256": "7bd8c903eaaf5797200ddb8d263ee6c6d94b4f9778441649b8df943fcf1860f6",
+      "text_sha256": "74f360802ca8c9038c48a7bd0475892a0693204bba2b86bef4f7c819259d67a0"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-002/physics_verification.json.gz": {
+      "sha256": "dcd9f70ac7ca09732effa863631f82a3a1ab87fe1b2d95681097d5aeb2b6ffc4"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-003/calibration/fit.json": {
+      "sha256": "369c449b1e38e2e5a9e72a0c168a50f7bde074e12702755f666c434372f4060a",
+      "text_sha256": "4be404c5ed725d61fc827ebf85e200d852db62873c8d2fc55c14e5d067cd33af"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-003/calibration/fitted_config.json": {
+      "sha256": "694b2d857a58b5eae57dcd954df7f8766d2586ebb75cb7abeb67233a1379d94e",
+      "text_sha256": "9be3fe9ee378849c10f98eaab41d0640d66616f29a0bb02d391b3dbf5ad831ee"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-003/calibration/measurement.json": {
+      "sha256": "f36ccb94027acf43faf7b661f8896c16605c01fe4c57e7d53a387420cd404f28",
+      "text_sha256": "5a8651a60dcfba9fd9f3565646b8389e60967054544bf04c6079d14957a163ef"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-003/calibration/physics_recheck.json.gz": {
+      "sha256": "3f0f6fc1d8eeb189b38b203a41dae966877c2d4163cc823764971e982e8b7f1e"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-003/calibration/residuals.csv": {
+      "sha256": "ea901e626356b3c32d19a1801fdab10d2ae1fd6c95d28721580a18cabd51a1c1",
+      "text_sha256": "2e2ee3c005a9a29341349a640211edc175f28d8fb2f91fa98cecb16642756ff7"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-003/measurement.json": {
+      "sha256": "4f77e8b376829e7a0b24d62d37c3ba39a493166e32a4a6396dcd122fe11f6848",
+      "text_sha256": "e5b980e8da48e5c2b0e0348c6335edc60c8425b7d25e56788a8b9e1a4e892e0d"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-003/physics_verification.json.gz": {
+      "sha256": "d5efd87f4eb766742ef77f3b735d335bb243ee0a9cb219df86e26d7a2e441bd0"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-004/calibration/fit.json": {
+      "sha256": "f50e8dc1d1535d14d9ee843a476b638a53f0c7d570bf6cef3603490182c5d7e5",
+      "text_sha256": "5ee29dded42cd41fac62dfed4d2cef76aeb2a149ca9b1c5abf618b72f0d6317c"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-004/calibration/fitted_config.json": {
+      "sha256": "59d2bb8761946eb3b8f3f8ea59b779f6b8ef0492ae554d82dafabec9818fbd6f",
+      "text_sha256": "095b2f5348e9f4257acf762e3cc003a162c5a462ff0baf3f6212a67ddcbcaa8e"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-004/calibration/measurement.json": {
+      "sha256": "b67113fb84bdbe69b6e0a4453e5dd77e9f9c52d5f88391c7232b8f904c81ce82",
+      "text_sha256": "e376fec2a8cbe30b15d0b321eea7f3e8d01925e7e7124fa159159c4cb7da7024"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-004/calibration/physics_recheck.json.gz": {
+      "sha256": "db0fb326388875a4056ca580d22a8bce1775055a357bbb2ba8c0ca6d7266fabc"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-004/calibration/residuals.csv": {
+      "sha256": "130d4c3b265a83338067203e1d4618d6eeb33c286147fc585dbca673a8bf5a1a",
+      "text_sha256": "e748d7fe58d87a0220e3520a754cc645b7736e1c9f39c669dc810205de1547c4"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-004/measurement.json": {
+      "sha256": "6b33e47355e3053231d1fe49556dc1c2fba96ff0fd4652b7079c6700e4b7aa9d",
+      "text_sha256": "d31dca2c954dbf9f7c81d061b668cb983e3dfe46c1a2e7c4ea1c5c25c06aec73"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-004/physics_verification.json.gz": {
+      "sha256": "fff03e3b7b0cf8fa8b93512a5b362e8c9f4e5ddb3c96ea1567bdecc837305b40"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-005/calibration/fit.json": {
+      "sha256": "e154ad318c6f798bb0a79c147c4bb44dcf53cd60a1aa0c193b9c0bb598923f85",
+      "text_sha256": "cdda09216aa543b7439d05da5b4c4bc9f4a2d6eb12933534128bf9abab2b1d90"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-005/calibration/fitted_config.json": {
+      "sha256": "ba905e2a70dcd7378aacb95f3785ef4cfc43a3b27f2b77775eb96e4b3f1f390f",
+      "text_sha256": "b17831aa8f524fa97780c8fe160ba785fabf7335ee671da15daa0ca2ebfa0781"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-005/calibration/measurement.json": {
+      "sha256": "752eb634908c72796c7b09971f1fbe83742c77dec83cb812ada584c554348d09",
+      "text_sha256": "32ae44cc887daa76d3a71cf85136c9ed812722d9bf7cbdef730730b1d449d33a"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-005/calibration/physics_recheck.json.gz": {
+      "sha256": "fec981dc4c566c64d39c88f96aca8c07f1beb3b17949af977aa9403004614fdf"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-005/calibration/residuals.csv": {
+      "sha256": "1b9e3355edc3b5cdc92fb98f4e79f002943946e18f2973dbb1a72fe6a8bc6d59",
+      "text_sha256": "a3f79b4e8154ee91e48aea1db9ec5962ec8de3a6a7451f4ccf7e439f625b16c3"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-005/measurement.json": {
+      "sha256": "a7b12d7de917cc24af0bb9a00cfdb5202aa3be2f599a84a8f6f184da8fb6a335",
+      "text_sha256": "d1a9df64b5b5e4e6eb49750823610bd23c54d1d5e7a42385885f17f4e585212c"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-005/physics_verification.json.gz": {
+      "sha256": "9d482c3a141612e0ebe16a6bc0b374571666e507252660a9afe49735c284ff42"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-006/calibration/fit.json": {
+      "sha256": "4ab8f9405af3ed5e1019e779a538ea1249cec90799fa357ae5f05456f61aa77d",
+      "text_sha256": "667082b9f308f05cc5ab348a0ad23f7dae3c6720098b574fe0641fc791e6e7c2"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-006/calibration/fitted_config.json": {
+      "sha256": "f0aaa8a39c197cd1ce110479294bcfd600d5352059aaabf06226372ce47e79b5",
+      "text_sha256": "7cb43e94d705a94dbee545d5b55d5a34dbbc1ac8822711ab190fdb37dde3654b"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-006/calibration/measurement.json": {
+      "sha256": "2715e0a0b77b7599ee5509dfbf4003fe53a1e9b34ff4e2db9e3eff7bb434bd7d",
+      "text_sha256": "1425d72affaa798fbfe77d342bcc11b778ce200445c76a6726e4cfa9d920dfd6"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-006/calibration/physics_recheck.json.gz": {
+      "sha256": "1ecc652dbfc8782d0a57e0c82ebc5cb7e2e38a32648e1e6ec21c82fcdacb4638"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-006/calibration/residuals.csv": {
+      "sha256": "e6e243355320a011e295c099e5bad0b8af74017d5070caa0442f7ebcc32f1b46",
+      "text_sha256": "f0d56fc338dca6a9c54853961f0d040c1f418b83da3c24e57d289e40d83355a1"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-006/measurement.json": {
+      "sha256": "e5101099af68cad0f5a0c173f200524d57e76254be5ee9cc9774bb28b4e88493",
+      "text_sha256": "4105a73df3c2d2962aecec45944da45fe741fedd71fd25c130c079507633df4a"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/proposal-006/physics_verification.json.gz": {
+      "sha256": "3d35d1cbf8d9bd296966313b343f8cefb1460af11aff5bb689412867ff9532e9"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/round_01_hidden_truth.json.gz": {
+      "sha256": "9eaf5a82acce4ac1e099b469f256b9f1668343b67e0252dbf365a3e45880845d"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/round_02_hidden_truth.json.gz": {
+      "sha256": "df1bec4d697abcf8e5c96c08f5712100d57d1461674513ddd8ad999c608a1a82"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/round_03_hidden_truth.json.gz": {
+      "sha256": "25c2f9a7a68f90b914311759585d4349ade3a17ba62ea4fe80e92f3e28e6a535"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/round_04_hidden_truth.json.gz": {
+      "sha256": "ff700a80519fcb215b3476ce9c7726e9034e3ec7e1dacea5b9aad51bbf4fbf87"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/round_05_hidden_truth.json.gz": {
+      "sha256": "26353a876b9bc972ec0dfec1b13c9e22db534d01b5dbdd0ea5097ee538ff463d"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/feedback/round_06_hidden_truth.json.gz": {
+      "sha256": "6af351ed35f44a8390c0185b69b6ad550e5a671673e464af146ef8b93d5e5a90"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/campaign.json": {
+      "sha256": "20ee107669d2b72491f583add962e2f6fa3499ddbaff00d2a1aea2ca76c2fa48",
+      "text_sha256": "5d71741765de9f143dc85d8fc99eb284d4224d166acde2667d7a4a5dbe47e601"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-001/calibration/fit.json": {
+      "sha256": "5b363980640e813a6fd02bde45e1388e69154f676ef45d7d8f9dadef937d2c15",
+      "text_sha256": "7a5d98e90c6cd71206df3d1b3ba04eb929de0f1a6eb6f8104d036d5e2b0f7b6b"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-001/calibration/fitted_config.json": {
+      "sha256": "40fdd710137c63e4ae09d4088ae6aa0b4235c61b20f69d6241d736a6a90062c9",
+      "text_sha256": "66df3dd4748f4ea3541bc35f580da793f3c5d77095d55af067d56b97715a8e04"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-001/calibration/measurement.json": {
+      "sha256": "69bd498c04ff6aab977b67cb360f86a29ed2f5fba8f7b35acaa69e8e9e13b65c",
+      "text_sha256": "358403acbfc3564c6fc30886ffe8c8c29d9d2d3263677fa516b8ed9cfb00fd85"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-001/calibration/physics_recheck.json.gz": {
+      "sha256": "d95aae5745b869efb44075c30b8478d950ced523b7f8fd5a7e220383249b7b2c"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-001/calibration/residuals.csv": {
+      "sha256": "3503ead0c0f30897c521f4c39b2a9cf1e16b1be63506917d4af2734b3d1a4d5b",
+      "text_sha256": "3f9a8819a242af26b8620ee4fe02adb12ae8de77bf1a6299246e5c4bac29b5bd"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-001/measurement.json": {
+      "sha256": "647dbc5815c80ad7ae27f39221b11741044d3bc941bbd2338d3b0c4a228f7748",
+      "text_sha256": "32fa3082337ca3bb64b85c40a8cedf24ec1a239917dc262ba973d25bdd4e3507"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-001/physics_verification.json.gz": {
+      "sha256": "2920cf76e045d056602d3630ebc75398e0dfda2d2e07c4187142c3d410a51112"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-002/calibration/fit.json": {
+      "sha256": "62d0a37918c77638346ea6200a31102d097836a42f57acb00c59af09a080934a",
+      "text_sha256": "63ef1687fac10bda98a0953e05b168d9ca77c365335fea0123a72552974da3eb"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-002/calibration/fitted_config.json": {
+      "sha256": "0a4288730df6ff561587a5ea0a687578a62c4f02df64a13dd787b21332e019b9",
+      "text_sha256": "3111a012099f076fa3188b48740870262e76eae23ad49926134128f85e17e7f7"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-002/calibration/measurement.json": {
+      "sha256": "b898733d3a07bcd9f7a1c85ef7f3ae81c893b94347fbe692ddb588b3250fef22",
+      "text_sha256": "cd20d281ab07e54813a240592b7805eef2cd60c7f27c81cd09adac9812f3baac"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-002/calibration/physics_recheck.json.gz": {
+      "sha256": "a111187b85cb3141ac7ccdeafd3cb0d44dc6766a5cf35444d0ee9ba90fd5fed0"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-002/calibration/residuals.csv": {
+      "sha256": "838263cc54f5b8175d6e38d64c981b843fe07dcdd4588644b82b72cf08ae8e85",
+      "text_sha256": "bb8ce38ce179236dde6fe4abd88ff78c44bbf078ccd9a6d0cee8b7d669835ae9"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-002/measurement.json": {
+      "sha256": "6794f79ce03de23a186d1e5155dd42f80c1c63471c4adf98844f756ac8597c75",
+      "text_sha256": "30741d53b8c2c311170b950e98f75d29cc7cd5b31d411201a9b8efaaa21d00a1"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-002/physics_verification.json.gz": {
+      "sha256": "2920cf76e045d056602d3630ebc75398e0dfda2d2e07c4187142c3d410a51112"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-003/calibration/fit.json": {
+      "sha256": "fda96aa5fc8a4dc0cfada0a7926da96855522631efc04d5da112e014649f6585",
+      "text_sha256": "7aeb22c2cdde131d7b6309f828cab716afa6764a73597ac40cb57cc759796ca0"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-003/calibration/fitted_config.json": {
+      "sha256": "6afc479e5a83face109e8f0bdee86e9bfe5887e97a55b3a77017cddccc0b246b",
+      "text_sha256": "6abc18a9fa76395bcc03cd7b1df7fe08beab7f13e3e438307a708d84d5f21b92"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-003/calibration/measurement.json": {
+      "sha256": "ab0ee4d65a73378ce54b4a495ef8bbf92a2a524d35c9369b5811f0291ea9df0a",
+      "text_sha256": "8537ab38a3d538a48b491e2259483237dd32d9db34d888f1ee9953b1bd0efb05"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-003/calibration/physics_recheck.json.gz": {
+      "sha256": "8a9f372a206787e20cec91c7265708473b949a32fbe568448641a46e267446cf"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-003/calibration/residuals.csv": {
+      "sha256": "b2a15a55292c369dfcc74f67d0d3e5310aaba6105bca3c377ea830125034937c",
+      "text_sha256": "3ae6e78f5aacdbaab33d151069fcda790015cdb195c915a4a56b0e90e299cb61"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-003/measurement.json": {
+      "sha256": "e6de07bde7db0c4b8f1a6f05567e7bb09a4edd6f6256c03e39b32aa653bbe5bf",
+      "text_sha256": "2b912130f8a67b02c2a700eec78cb0a2e4bfd9a8e6d342a541cd2be16ec148b2"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-003/physics_verification.json.gz": {
+      "sha256": "2920cf76e045d056602d3630ebc75398e0dfda2d2e07c4187142c3d410a51112"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-004/calibration/fit.json": {
+      "sha256": "93a5bb4d82a8da2410327019382f0e7f341de4ac2cf4921267db9907fd7387af",
+      "text_sha256": "475ba69e0938e9cf154f0e26c3b7980e388153792c094d653effef6fd79252f6"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-004/calibration/fitted_config.json": {
+      "sha256": "50d517fbc2df8a8fd63168ea2f8fed33e18d4f72aff410998dec80c56876e07b",
+      "text_sha256": "624cf5c396836a41f39bf0383e7615a988f0f03bfd22d2c79ffd79d2ed3e1a61"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-004/calibration/measurement.json": {
+      "sha256": "aa10692b46f5da3c043a6b20dd58dee4ff3b4c4dfec2dd81faff4a2a1e0ae946",
+      "text_sha256": "1f5ff85fd456b267435280be4abea2d3917d5d276cd49b5b6eef3d621f09adc4"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-004/calibration/physics_recheck.json.gz": {
+      "sha256": "378a147265ee37ddba9a2b877cfa67976e85d4b840173e2887e223c82d4ded24"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-004/calibration/residuals.csv": {
+      "sha256": "119dc15ab83b82895a25b10bcb39328e58822c6c9c2266b713c93c994424768a",
+      "text_sha256": "807d773d4d2a61e154de50ceb18b22177c03b6ff6b637f4a66b837132407abda"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-004/measurement.json": {
+      "sha256": "cad2867c082a312dd23bbeef6844bbfe47028648f6c1ef7637c5a5cb4637ce0b",
+      "text_sha256": "ab0d05436d3df3fd3981e981bf832358aa2f3d0d2c0fe7e1485313c694803b34"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-004/physics_verification.json.gz": {
+      "sha256": "2920cf76e045d056602d3630ebc75398e0dfda2d2e07c4187142c3d410a51112"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-005/calibration/fit.json": {
+      "sha256": "772e3507443eab7d0005202a58828b59db21a8c5118ce4195007a2b835b2eac0",
+      "text_sha256": "06320577555d8d1a22b63bb8a5ae37f1e7f124569692e327b2523f10db6669c7"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-005/calibration/fitted_config.json": {
+      "sha256": "9eefe344a94d0979578dddeea7fc914d6f21135decc716e088dabb5b782b8682",
+      "text_sha256": "fbfe10bc505021c3eac7aa36b0f1c77d72c20a01aafbca337fe6a02b99f15831"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-005/calibration/measurement.json": {
+      "sha256": "b53d75cf0f4d04b29eafd6022db2df405a99254f41a8a63b1a5352225a312271",
+      "text_sha256": "25159bcecf35592299e5b2bde5904836edc66748f8e080605f84012b118db288"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-005/calibration/physics_recheck.json.gz": {
+      "sha256": "f2eb11a12888472d814f7ab42d1834f2de3ad5dcac56ac4d39616aa2e0447035"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-005/calibration/residuals.csv": {
+      "sha256": "ee7cc7365e0c377984b36d9d31d85fdf107d2c1dab78a2d65079ef1a99dab48a",
+      "text_sha256": "ff67e60b384b1f45366eb8add32cd982550efbcaeb7fc0d2123abf1595284932"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-005/measurement.json": {
+      "sha256": "1e911b061fa919f42a09cbe5b61b23b84123b38b19729a8821e59201370d868e",
+      "text_sha256": "9f8aa51f49eff69ecdcb499f58d620d8c89f64f55d2e929ffd6c010e8301b8cc"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-005/physics_verification.json.gz": {
+      "sha256": "2920cf76e045d056602d3630ebc75398e0dfda2d2e07c4187142c3d410a51112"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-006/calibration/fit.json": {
+      "sha256": "c33a13e462a54b1a364e704e72700ee4b11fd6cd69fb1cd7ebe9e448126387b3",
+      "text_sha256": "78645b4742fd92c9f330d2b73dd2aecd83cb6ca948ccc2f0d839ae7b13c7dfd6"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-006/calibration/fitted_config.json": {
+      "sha256": "4306a614488b5c0c88701d313c64255a2fafddba5af4c78dbd1dee09c0a91040",
+      "text_sha256": "0a016a45515ad7bcb5974e7736fead24fd1de3cbde6c0846e410d1932f85aa59"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-006/calibration/measurement.json": {
+      "sha256": "fb231b64e34e346bd950309002747eaeecb3be15e71bb6e29d5e4ea8dd3d1f8b",
+      "text_sha256": "b577c3cbdb4aea762244c9f9f9ca344ffe25d3bda540e62a7e32c227c059c848"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-006/calibration/physics_recheck.json.gz": {
+      "sha256": "2d363d8ef3e0b246b4c066931c29fd0f3419e73d611a30de071348a3770eba39"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-006/calibration/residuals.csv": {
+      "sha256": "a877f9a32b7e650e8b3c1fe5840d4f7f882fe9593b8a009dcf5756f025a54e73",
+      "text_sha256": "560d909a2a5e4b305f553c45117351625f3a542b0e944ee5b81be4e64671b856"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-006/measurement.json": {
+      "sha256": "cc861f1f125d3606e8a7d6fb2a82acffb303b0e6af66d689bf672f6b03a63d59",
+      "text_sha256": "3a1736e1253418e1ab1bd3047c55a0375dfbb96eb02ffc494200d954ccaa9472"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/proposal-006/physics_verification.json.gz": {
+      "sha256": "2920cf76e045d056602d3630ebc75398e0dfda2d2e07c4187142c3d410a51112"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/round_01_hidden_truth.json.gz": {
+      "sha256": "9eaf5a82acce4ac1e099b469f256b9f1668343b67e0252dbf365a3e45880845d"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/round_02_hidden_truth.json.gz": {
+      "sha256": "517ed9aa5dc4eb6a08785290d7a54c1e84a4e27202c05b3c5023001eedfcee50"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/round_03_hidden_truth.json.gz": {
+      "sha256": "44bf5bccd7d7aabc5761867e686a57cc160f9d59767545928a2a2f3d4871897c"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/round_04_hidden_truth.json.gz": {
+      "sha256": "651ce29d4d2ebd67f46189ad478fb836cf0d2b02880d1e3eb4c8fdfcb7c142ec"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/round_05_hidden_truth.json.gz": {
+      "sha256": "fbfb21c317cc738d9b240333ed94ddeeaedaf344f1348c9210fc8a7f67b7d3d3"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/no_feedback/round_06_hidden_truth.json.gz": {
+      "sha256": "a4b07bc39dda160d7c13d2e54a2d2ae705bbd4740ccc8fb4a0b44e2946eb6033"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/observable_spec.json": {
+      "sha256": "24130de501f30bb287d641d6858d933ec63dd6a24d0b66219233ea2bbe921ce2",
+      "text_sha256": "24130de501f30bb287d641d6858d933ec63dd6a24d0b66219233ea2bbe921ce2"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/campaign.json": {
+      "sha256": "4288d8251d48e3881a900794d7d92eedfde5c83abecf86925821a601fbce5a7e",
+      "text_sha256": "353aa28850e366cf9639e1a75ccd81bdaf377e70261a4caba836505230725bc0"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-001/calibration/fit.json": {
+      "sha256": "517adc5f0b99b54da91e7282bd931c68e6e366eab09f5940a239b0a40cd18c82",
+      "text_sha256": "fcbe55ef336146184e25ea2898be667581f9231c060cdc65e99c5d3276d8f034"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-001/calibration/fitted_config.json": {
+      "sha256": "40fdd710137c63e4ae09d4088ae6aa0b4235c61b20f69d6241d736a6a90062c9",
+      "text_sha256": "66df3dd4748f4ea3541bc35f580da793f3c5d77095d55af067d56b97715a8e04"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-001/calibration/measurement.json": {
+      "sha256": "69bd498c04ff6aab977b67cb360f86a29ed2f5fba8f7b35acaa69e8e9e13b65c",
+      "text_sha256": "358403acbfc3564c6fc30886ffe8c8c29d9d2d3263677fa516b8ed9cfb00fd85"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-001/calibration/physics_recheck.json.gz": {
+      "sha256": "d95aae5745b869efb44075c30b8478d950ced523b7f8fd5a7e220383249b7b2c"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-001/calibration/residuals.csv": {
+      "sha256": "3503ead0c0f30897c521f4c39b2a9cf1e16b1be63506917d4af2734b3d1a4d5b",
+      "text_sha256": "3f9a8819a242af26b8620ee4fe02adb12ae8de77bf1a6299246e5c4bac29b5bd"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-001/measurement.json": {
+      "sha256": "59e8419a6988021389cb86854cc084cbbc8c4eb255ad83b0c75fd01ac6b69452",
+      "text_sha256": "f00f1e426e788ecb30cc5a253d71cbfd3297f3f1d9a318d80527cd330bc546a6"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-001/physics_verification.json.gz": {
+      "sha256": "2920cf76e045d056602d3630ebc75398e0dfda2d2e07c4187142c3d410a51112"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-002/calibration/fit.json": {
+      "sha256": "cffc513f402fb46f44f6320534f12c8b2fd513e1cf8add4803af567bf6a9fe91",
+      "text_sha256": "2886b08f0689232e43fb50b279c8326d44f1ac3f982b4787504ce1b34ff7e042"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-002/calibration/fitted_config.json": {
+      "sha256": "1604bfd6e1b88e65301ce0f187f685c2f193cb158e781249adef7368b33ccc7d",
+      "text_sha256": "8ef728249182b2dbc3f53c27ad8c949510e9013ce4587a1e13cc51156873f136"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-002/calibration/measurement.json": {
+      "sha256": "4aa841287758ae035368fcdbfc7aaf65216459d15d2f03605ad878f9dd79df12",
+      "text_sha256": "c2c93f35eb7dcef516041c95823e9c80e1c79b47e00b42eb2ae7fb0573253980"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-002/calibration/physics_recheck.json.gz": {
+      "sha256": "fd75affe6c3ea78329746c1957f6bd3f7ba6f6696d89575b3fc672c003275ccb"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-002/calibration/residuals.csv": {
+      "sha256": "cbc22cd104a006fa8b8df64ba412aa43ef3e858895aba374ee931d193a2e6f27",
+      "text_sha256": "0a40cc9bcafd64fe4e1f53a381862b2e58f0e66420438e8812b6753567791487"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-002/measurement.json": {
+      "sha256": "a8104b5125eaf096ce81dda57d2db7c980d09b0b5a6955d62dd6ee9a1a4c9d93",
+      "text_sha256": "0bba92cf713024c567a9ab651f9cc3ac9a910a55831de70b91c60a2f988878e1"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-002/physics_verification.json.gz": {
+      "sha256": "0b5014bd998c6fe97e48acf2a948dcb0e65945c97ee1beb233b86c228f70acc7"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-003/calibration/fit.json": {
+      "sha256": "9e749eae5a3b8d58a31b63665ba2c16dd4da12231b0aee60221264d6519b45d8",
+      "text_sha256": "387b72da91605aa6491d8c206ad0b9a7f1d720cb39a0b3853abeec8146bb9ac3"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-003/calibration/fitted_config.json": {
+      "sha256": "c2e7ccf3197e2fddbfceeff69c27a165332d111269cffe1219e84f2c6be396f6",
+      "text_sha256": "fbed64b25dbe6709b48c4122e6588443d5e8e45ad9fb742e7b76acf89c90dc23"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-003/calibration/measurement.json": {
+      "sha256": "e8d216422197759478e020dec717e4ec2c6b1bff7132e38e9aa5f4869ee62f10",
+      "text_sha256": "daba27185b1f446c6bf86686ffb8890b2e8e4ab77b54a31a8ba088262aa201cf"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-003/calibration/physics_recheck.json.gz": {
+      "sha256": "d725feee40c1bd902d13c15bce15624e4f2682fdf00545e807922832d0468f6f"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-003/calibration/residuals.csv": {
+      "sha256": "370da4b4eac2f22f34a29d82c9a807c23aeaf76ac7e59c6673f8071c6a8ec3ce",
+      "text_sha256": "83762718903ef36c7522598a924249d5df38fd4bd9ec509d1a8569624c71b3f9"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-003/measurement.json": {
+      "sha256": "f918e4abe81cda70234314171f22d44731af8ec3a1ffbc131502879ec21c6b08",
+      "text_sha256": "c7d74fab24d819bd8d5934a50320e051803d700a08b871ed1ae2b9c05c06269a"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-003/physics_verification.json.gz": {
+      "sha256": "94440d0e555361092ac146b5803dc05a9cda03309dba6c3dd83adb4c54a1c007"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-004/calibration/fit.json": {
+      "sha256": "2c84cb8faa3ddedd6b13c5f65f472ddb0813408d7ee67fc96bfea9b49bb8c601",
+      "text_sha256": "7a2b1e11dfa97c9c2f28fe2aaed740667ba16a49f369df01f9a16f005e3ce592"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-004/calibration/fitted_config.json": {
+      "sha256": "2812a0cc00425243b5ba72aef3a8b4d5196e9cc0240229c55949bc390ee376ac",
+      "text_sha256": "77ad97503d8e4253c5e5d0cefb74b88055265da0f1aacce2b319b81a383148f0"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-004/calibration/measurement.json": {
+      "sha256": "4c5782360a78274f283958f13a7971de950d6e99e8949e81d57faff9ca08a562",
+      "text_sha256": "a1d1f3e264beaf51f4b7a9a8eedd480b62009bb1e661459f263746c264d481f9"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-004/calibration/physics_recheck.json.gz": {
+      "sha256": "fbb037d9030d0b351aa11bccb68ad661168a2a85a09a8d29374984885123b7cf"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-004/calibration/residuals.csv": {
+      "sha256": "de4e1d78fdf6eb7f77b384877d882f261277a15976397aab8aa5d811a9edcd65",
+      "text_sha256": "a85c120db360ff07549a1ad9cab7d6a7e76955d0e8abf5c8225f887e8659fdd1"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-004/measurement.json": {
+      "sha256": "24420768e5e95eb7767fda9a3be21bfe8bebcf19321ef53ea4008c1caed51783",
+      "text_sha256": "adb3e63ae6ab4fc7d124ab93ba413d46f02cc58cedc95a90a2a6bc2f95c8b699"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-004/physics_verification.json.gz": {
+      "sha256": "f7891d67c9472a437ff9ddf5a5d7e11f1655b26084ddc4ed5aa2e634a42e9238"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-005/calibration/fit.json": {
+      "sha256": "755d2932856bc08ef6780c160252d295116325071f1b569428d0be306cb2ecf2",
+      "text_sha256": "2f2836cd9991cf5352be1d6dac8408647b6d59035172a1bac8e0e6a08a2fa03b"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-005/calibration/fitted_config.json": {
+      "sha256": "1edd0890172ca6427f81594e3acc967298ccdb9c68361b37a432bea8559f14b1",
+      "text_sha256": "5f67882eea66960fd983a1e3327f679f2f114edd2c52b98d01fbdad3ad944029"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-005/calibration/measurement.json": {
+      "sha256": "114d6fca9dae97f1ae77387684ffdc54995a637fd41cb3042ccf62e8c80dc47c",
+      "text_sha256": "42c106be2d0548a0260bee4bbb61915f0d14128cd12633e2cfd89c2ce6986665"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-005/calibration/physics_recheck.json.gz": {
+      "sha256": "30770a006a56d5616ea19f52c06b6fb2473cc7c32100c882ac974703b070411d"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-005/calibration/residuals.csv": {
+      "sha256": "26ec62b100a75823e94cdb0e8801c5c7ff75211fcc64b72400c5aa7379cefe69",
+      "text_sha256": "32b28c50c2b47f0c35fd69f7774d15118b9490f6d635431eb7a8d4cb42e21807"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-005/measurement.json": {
+      "sha256": "f8e39502f60765bda0f29bba4d05cf94d4c39c40afef196a0ab25bd549c31b12",
+      "text_sha256": "7d29aa3a39b2e9dbfb8f8082130fe5b2804ede05a8212cea45a8f9b715766b6a"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-005/physics_verification.json.gz": {
+      "sha256": "af69eaa628b2d524c89fed754a439f076f5a0141ad6e7b154a8bba92b235a14f"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-006/calibration/fit.json": {
+      "sha256": "4968f7ef7aac0a9203ebf7c6f7eae5ab96a738cf5ef4668cb384ec33a7b19d40",
+      "text_sha256": "6fb67f7b5e8807b4b15a21a5f084dd02a76e85fb35475fc1f9b17d53ccd14f1e"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-006/calibration/fitted_config.json": {
+      "sha256": "3f5e41bcbc7b8161f769b6a4844325ac2dcc5e833ace3b113aa7c976a004d0fc",
+      "text_sha256": "6d17739dc68bb2a7529064af171f03a4ede1637fca13d000a61722b6396d4751"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-006/calibration/measurement.json": {
+      "sha256": "379a69867e06b318e263d9850b7c976b48dc862ba1b640f1b7b58338b7ba3140",
+      "text_sha256": "7df20120e36deecf9646fd89b8729ec5e081ca90dba55d45d9364a535312ad3f"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-006/calibration/physics_recheck.json.gz": {
+      "sha256": "94b4f282e0d9fe904bf9f7ef0c79c6d6f2731dfdeeb6521d0ac2dd06beea7cd7"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-006/calibration/residuals.csv": {
+      "sha256": "ca6ae9727dfa1f087aab753af427db04c5d99fb8a50556d48678e22266240bdb",
+      "text_sha256": "30aad2d261a050dab565138688bf3dfc1a67a2b5f7f5eec92569f6412056c167"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-006/measurement.json": {
+      "sha256": "aa0889055f458c8d31b0c6e8d468cb7bf622c528f144452dd21a87530db970a9",
+      "text_sha256": "a2742d3884bd207d3cd854142f46b5cc71aa52f27ad1228d282a16c9a0504e9e"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/proposal-006/physics_verification.json.gz": {
+      "sha256": "fce16fdd7a2cba75520b2567ac6a78a9dd52b5e3b9b7665c87bf20023a265393"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/round_01_hidden_truth.json.gz": {
+      "sha256": "9eaf5a82acce4ac1e099b469f256b9f1668343b67e0252dbf365a3e45880845d"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/round_02_hidden_truth.json.gz": {
+      "sha256": "143bf5ff8fe5687080b88099d0f78656b9caf0f07d3151f7062281b5a09aa36b"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/round_03_hidden_truth.json.gz": {
+      "sha256": "6b30233ef4c129e6e88860b049b1b067ad22cca8d8773e51e72646addcdb9da8"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/round_04_hidden_truth.json.gz": {
+      "sha256": "193633dcbeeae5aaad1bd765dfaaac62822215f4455144892fc2ba38632fba84"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/round_05_hidden_truth.json.gz": {
+      "sha256": "cedd847c0988a364ae01498c514e74b3e8e77702701543572af317e20f249d31"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/random/round_06_hidden_truth.json.gz": {
+      "sha256": "19062808945dcdee31baf52bc6f708967e092a76183c650c6fa54892844c529d"
+    },
+    "validation/one_layer/evidence/fabrication/iv_only_ambiguous/target_hidden_truth.json.gz": {
+      "sha256": "92475f78391ff9c2ce6c5cfed75cdc87ce5a3c617acd8c68d2507f528b898468"
+    },
+    "validation/one_layer/evidence/fabrication/metrics.json": {
+      "sha256": "9a8e6e018b226b6bb0ab4ef2007b57fea3739c13da48adf241351d5bc84b254e",
+      "text_sha256": "9a8e6e018b226b6bb0ab4ef2007b57fea3739c13da48adf241351d5bc84b254e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/campaign.json": {
+      "sha256": "a30c313af0b5cc914f2001f540980d7809b4286032e5922a469d332e1945fb64",
+      "text_sha256": "fb8aa1721ff734a39460662e1dd434b3c947500279528e0449a3a6f29ce57c3f"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-001/calibration/fit.json": {
+      "sha256": "004fda4c2119456bd281d839e976703e05b8e83c7bfd68257f0784ed2fa14690",
+      "text_sha256": "1f83095823b3713e36f73cd53cd3796ac701e863b11ffa3fce74628fbdd4c9d4"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-001/calibration/fitted_config.json": {
+      "sha256": "ee4c2d2c6fea6e6e64301c4e774b76f38c7e8b1f68ad783c912e5123991125cd",
+      "text_sha256": "0a6308f3922dd220421a728405692a349f3fd53c4c72ff13198dda737dcfd1bd"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-001/calibration/measurement.json": {
+      "sha256": "76ce69ac5b9294dc8405cfa35fa748838fbc30cc427c6ed8b3ab159a30ca06c5",
+      "text_sha256": "a57b887cb8c58ae9abbf1a85bcbbfd4cb7d452e9969609a7067c21109130a055"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-001/calibration/physics_recheck.json.gz": {
+      "sha256": "dac5ba26d1335ef047aef4f74790bad65dda61d1418597da032828113a252a0e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-001/calibration/residuals.csv": {
+      "sha256": "2980eefa2a0ab461af68d5f00718645d07733df3345157116db1410eeedfb93b",
+      "text_sha256": "d29f57198994b8ce6903a4f87df357dd72d0ae6d9c5a749b8776f27ac0e80b14"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-001/measurement.json": {
+      "sha256": "f17f8bdcfb55c8a14a3ca05c2de986ae121632107ee329bf5f948f8338a290e9",
+      "text_sha256": "e44954d82d1d3e4830e30b6fb907edeedb17d051376f839169652cd338a5ea9a"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-001/physics_verification.json.gz": {
+      "sha256": "280884b37be64e423b8cc13402409cbb2cee9395a72337ddc84c96fa15d1d86b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-002/calibration/fit.json": {
+      "sha256": "97dca4e09660a55c3253e48b0e337396d16c8a16a2f37320017f910abce59826",
+      "text_sha256": "685f0be0ccc06f2d532f14d949376f09ab55f67eed7520a27f31b6cf3a2725b1"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-002/calibration/fitted_config.json": {
+      "sha256": "42dacebd0c5304941bceb908b14fbab12588f30c4d97b83f18418fb4da02ee21",
+      "text_sha256": "5dac06f8f8c206a66c9ee1c7950fc5960401f5c45ea4542f5962736bc503d53a"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-002/calibration/measurement.json": {
+      "sha256": "a18481b73be73f4e8d2492fa66cfe0a563b35910698a04d5fb6639a86bb46ae4",
+      "text_sha256": "af1bd3090ba9e82852727212c28f358b8d2e0580596000a26c9f01d8ea44a89a"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-002/calibration/physics_recheck.json.gz": {
+      "sha256": "242c24bd8c784c6e52f1c4dc8e6968e5c5c7b10468c0d6daf747f189ecf1a542"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-002/calibration/residuals.csv": {
+      "sha256": "75baa901476dcacea99d3e28ac594738c6520b5fafc12b0097a6f1bf4fefb3a7",
+      "text_sha256": "b437c7ee7de60f92ed20e87ff1a9d1e374cf2b9f3fb1e9849651e1a157784b75"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-002/measurement.json": {
+      "sha256": "9bc198db150322429744286e97a2290222cfee34427290aef17d349b13fbf97a",
+      "text_sha256": "1f62358c0d9956285d174c9efa9c442bdca00f6afb915de73246ce9a1c18af87"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-002/physics_verification.json.gz": {
+      "sha256": "f2ab47a1dd2185497cc7dd6017e70b8caebe5306c866b1ecc0c581dbfa94880b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-003/calibration/fit.json": {
+      "sha256": "3a5d2eb6e31980cd3484d4137dfbb2905688532d0db8222429db21cc812dc61b",
+      "text_sha256": "b87b500c4c94c819cc3ab7e6f001ae712189d52ab72046b7d42cbb75feb28744"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-003/calibration/fitted_config.json": {
+      "sha256": "424452ca371446b26ed11cb69ea5bd00c8dd734838a7a3fa0f8207117b8323fa",
+      "text_sha256": "49207694cdf1c3073f896a57a636f21a0ebf296e948b9f2a808a1e2264722d18"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-003/calibration/measurement.json": {
+      "sha256": "f94d8b43437c787aa5b0f823ad2aa24d257a096438410463ebb5a91298dcc412",
+      "text_sha256": "159fbda93b133f5bd21a867528f6b7dfe9cc0c3db11bb3295f20fa58b903d38c"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-003/calibration/physics_recheck.json.gz": {
+      "sha256": "e556cbd5e4cf3053ff350a5a2b7b8c0613cb60253e15293f2b1c18b9937ac35f"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-003/calibration/residuals.csv": {
+      "sha256": "ec284b25163bc4651fe6f1e0f3d787823ff3ae975fe7804d7e9a1379bdc54995",
+      "text_sha256": "76b06db885a20d7dc319aeefd8dc0d311dd87715405fb6bc3effdfa2a5711a7d"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-003/measurement.json": {
+      "sha256": "ad24737654d3d3ae48ac897c20dc2793377ce910158baec27cbacd3e3e9f1696",
+      "text_sha256": "1c6fee502c232f38d9cc5cdbd0a4b994fee0db32d963f980c343119dfc127620"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-003/physics_verification.json.gz": {
+      "sha256": "bf500cd6f9859ee99e849f4ccaaabcd2f4f789146eb55f036348ef463eca466e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-004/calibration/fit.json": {
+      "sha256": "453f5400b69e6c921acbc5677843c7f1b787c317a70c2732ab61cb60c6530479",
+      "text_sha256": "ca0cfdd6c55c4113e1548b8cb56f3bd377153e3965d4baeed7531de36344815d"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-004/calibration/fitted_config.json": {
+      "sha256": "222a08377b74b402a60336bcdff8e85e5ca5af8977766bd4d1b8716c9741a748",
+      "text_sha256": "16399604657cf7a29790069ffcdb7216fa68e9c45e62c2092248d31e0cbdaf7f"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-004/calibration/measurement.json": {
+      "sha256": "b2edecd7cd9d92dcf11813e68e32813cf0751ef8c2fd435d22a69d329e723a03",
+      "text_sha256": "7caeacf84f94e5c2675cb6fb4d4505a9dafbbd2bd3b285395081956eb4f81dd1"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-004/calibration/physics_recheck.json.gz": {
+      "sha256": "3cb372b4c5032555f73b1b66380f372710b85105b61948a5854df53d11c6ecd1"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-004/calibration/residuals.csv": {
+      "sha256": "a1a4fa40f49b00e6aa5ffe9dcf4d49ddc621cad29ef7c8ce990e3d41a9d332df",
+      "text_sha256": "035660337d0ccc29ca0c726f82b98ab2f3c3613db740e65d6f998f4ca9d063e8"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-004/measurement.json": {
+      "sha256": "67e500f3f076be62e1700a4009ea2cb2df7b1302a5a22af93a9ab69adeb3e9cd",
+      "text_sha256": "96083cb6de943a240e98dabf63d068d40398fb0d48093ebb7f7fe53ea1bb6107"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-004/physics_verification.json.gz": {
+      "sha256": "13c79836edd727dc96a673543491f376e61e3ba4442e88078decf55dd73e558b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-005/calibration/fit.json": {
+      "sha256": "897af4aec166ffe5fedf04c955761967f98e5f3b015ae5e9c1eff692c6830358",
+      "text_sha256": "d7b4fd84b8c34e771351c8be2bb1af4ddb303d21ae0245c4cf602d6a9bb25f83"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-005/calibration/fitted_config.json": {
+      "sha256": "8c7d986e8483829537c824add54c1918355982c0de3db52780360f9457ca6b73",
+      "text_sha256": "0f72b93733031c5a101b9d4232eda98c78eb45f4a3e12a39aba2869503fb200c"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-005/calibration/measurement.json": {
+      "sha256": "f7760b2cb2f26f8c521e18ca39fa7e43105065d62f3f0e944ba263f7bccba883",
+      "text_sha256": "d756e65596600d37e64762bf7f0d6c2a1ac4922519ac2dcd9865f57118b5d434"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-005/calibration/physics_recheck.json.gz": {
+      "sha256": "ef962367a2a4c8b23515fb50a35a33fee1055b2b589827841d5c38278d341812"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-005/calibration/residuals.csv": {
+      "sha256": "4448f2af8f6ee8e2ec98c15edddafee79fb85381f27bd29a288d0557ff497567",
+      "text_sha256": "022d397a320cb1d9a376363a4d2b2f7f1441e6815f3d0e17ead4151774b6d7b4"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-005/measurement.json": {
+      "sha256": "6faf09a92d39cc7c3cd303c56b1bf47ca149b22623ac8f28387627da875400ab",
+      "text_sha256": "9cca587db6efcfa4d9c1e0cb7160b698cc31ba31a0ec8948a8acae1974583fc5"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-005/physics_verification.json.gz": {
+      "sha256": "9c2f03c4c282e6e4c4d30a1940f2609ed92903f76916c778c7d7535cfe226b83"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-006/calibration/fit.json": {
+      "sha256": "06b39b4d16727f8d15d23e40d96af267d053d504decf04e24783c18b6f9722b2",
+      "text_sha256": "22425b9cee90461a39f77582e415b6b26cf2cc2f9141b06299d680d02c6e12f9"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-006/calibration/fitted_config.json": {
+      "sha256": "d0c0b2aea38d7a23f009b7a3ff671555eeda57fd6982751d602b3640faca5cd9",
+      "text_sha256": "16022580f527eb1a1a3a8b417cda8f04d95dffb2b820d5e134f385e151ece85f"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-006/calibration/measurement.json": {
+      "sha256": "a8f3e410fca357c0150da531aadb6e147e8bbf36a62a5a7f6658e3080cb20e39",
+      "text_sha256": "38a7faeb05755b6c10301c354d2713e5c27fc442192ea6da235071290ac55d66"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-006/calibration/physics_recheck.json.gz": {
+      "sha256": "15a83aed1a9d13ddcf27c0c4fdebc5db5abc59027ca79b7fc87c8ad461625d19"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-006/calibration/residuals.csv": {
+      "sha256": "de92727d0206c33a403a0c44fafbfc9c272495d17a29ac2505b9e0f4319b8e27",
+      "text_sha256": "acf6fed9d89ca3644419551e28d3650d848405d9af552208ca1c751ca44b745e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-006/measurement.json": {
+      "sha256": "9d15c1d868de1af1d987ee680f5a49d16a0cc806472230e1c88c6d6b1e142344",
+      "text_sha256": "ebade6e9d3c54cb6e865ad103d81ff37e5a33f4c53a484abfee341d6966ba95a"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/proposal-006/physics_verification.json.gz": {
+      "sha256": "37dd0545d3e58faa365fc715015965b0a8f8255df661369611f5e4f839900186"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/round_01_hidden_truth.json.gz": {
+      "sha256": "09a0b017801d883a73a01c15bb5327e9d3bed68d81aa1f37cfc43b83a6ac6620"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/round_02_hidden_truth.json.gz": {
+      "sha256": "f8db0bdf697ab9224936e034abb561a4f1304db531de896e04952bcc40bda598"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/round_03_hidden_truth.json.gz": {
+      "sha256": "cd683aec053c10a6ee62d7ac066eff6a8254ddcccf08e6ce1ab626b8af8175ef"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/round_04_hidden_truth.json.gz": {
+      "sha256": "84c61d940b0f5400007c4ca5039b57b407cd673a6f69a165c5c92f3d1f5ffb63"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/round_05_hidden_truth.json.gz": {
+      "sha256": "57b56451c0a6fb3a7454bebb4557d309b6531efa4ae4a13c386c60a3a8dfefec"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/feedback/round_06_hidden_truth.json.gz": {
+      "sha256": "543697107e18cfcfe6dd8972d602cbecbe731dec4a454fe7669b1d3aacd9fff2"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/campaign.json": {
+      "sha256": "8906728166bc3106e4c4a37bd053d2a5c53b8bf06a2599312d164f0c8d58fc4c",
+      "text_sha256": "39f0c1c4532e9aae364c414bba8f9f1d5cd628990731bfc27d8dc4dce99d09f6"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-001/calibration/fit.json": {
+      "sha256": "57c80f4c9e107f222f915488f43cbaabbbb0df65523b91dc32b139afa45555b6",
+      "text_sha256": "cf2ed502d336850d08286a5a5be15edb7fa6e69877d463b7e821ce30697f40a1"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-001/calibration/fitted_config.json": {
+      "sha256": "ee4c2d2c6fea6e6e64301c4e774b76f38c7e8b1f68ad783c912e5123991125cd",
+      "text_sha256": "0a6308f3922dd220421a728405692a349f3fd53c4c72ff13198dda737dcfd1bd"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-001/calibration/measurement.json": {
+      "sha256": "76ce69ac5b9294dc8405cfa35fa748838fbc30cc427c6ed8b3ab159a30ca06c5",
+      "text_sha256": "a57b887cb8c58ae9abbf1a85bcbbfd4cb7d452e9969609a7067c21109130a055"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-001/calibration/physics_recheck.json.gz": {
+      "sha256": "dac5ba26d1335ef047aef4f74790bad65dda61d1418597da032828113a252a0e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-001/calibration/residuals.csv": {
+      "sha256": "2980eefa2a0ab461af68d5f00718645d07733df3345157116db1410eeedfb93b",
+      "text_sha256": "d29f57198994b8ce6903a4f87df357dd72d0ae6d9c5a749b8776f27ac0e80b14"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-001/measurement.json": {
+      "sha256": "14602bcf4e7ca6ac9d8711e0ac07e112d2ef308e68e97ffcb1fe7d64775fe641",
+      "text_sha256": "1f0584af1f7ad05920dd3da15ab2e82b36df56856e58e46fe442df698799f782"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-001/physics_verification.json.gz": {
+      "sha256": "280884b37be64e423b8cc13402409cbb2cee9395a72337ddc84c96fa15d1d86b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-002/calibration/fit.json": {
+      "sha256": "d830c52336fafa17b7c0d101220f1f03f04a6b86194b3835195bf4c543b3dc31",
+      "text_sha256": "1b18ae429194975b14b4b896ddd41d62806785b5cfc3762be4643aa7fed0e4a5"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-002/calibration/fitted_config.json": {
+      "sha256": "5bccb20693a985af9409f3869dc3ba31545cb31b0dafb8f9132d8df6b025ab5c",
+      "text_sha256": "d5c9047d848c931aad857e708b707acc1df97af27af09f3114dedb7b75cf53fa"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-002/calibration/measurement.json": {
+      "sha256": "fb491bd522d0f29ff6afb0a59a83e7e844ca300680519e70b8a0f5a3ec30a8b5",
+      "text_sha256": "6519ba8faefac3065218588b4e103da1cefd243ddbdb92a54f9e9067624262f0"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-002/calibration/physics_recheck.json.gz": {
+      "sha256": "3667ff2193b3ca7f4d82a76a97aacf535bd3d67fa3a6c8a40d8dd1236b282b8d"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-002/calibration/residuals.csv": {
+      "sha256": "b1fc7366b00a80444dcb7f3ba40be04d7ee5c242d64f14c969556d01aa814dfd",
+      "text_sha256": "44fd10add3f921f721535429c2539bec109eaad404a2131a22482ed7271c5eb7"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-002/measurement.json": {
+      "sha256": "00ff563503d35fb1fb6e6d7808b6500638ecff972a661709a8a3bbaf522a910b",
+      "text_sha256": "d1ee6dedc13c35e96a807910dd5832eb75be077151376943eca79ec5bb644457"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-002/physics_verification.json.gz": {
+      "sha256": "280884b37be64e423b8cc13402409cbb2cee9395a72337ddc84c96fa15d1d86b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-003/calibration/fit.json": {
+      "sha256": "819862a20b343daa2a52c337e170af5c2c6cfad40f78916e1781a222486e17a2",
+      "text_sha256": "91bd1774d50f094f3389995701c756b92b97b7f969bd44c90972a0ab2593f22e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-003/calibration/fitted_config.json": {
+      "sha256": "8502b6db64be5c62caa4945b11f95230a5e16eee28d641e769b678b6d0724d9a",
+      "text_sha256": "ad2bc568ca07a0ded8c2fd113568299661dd51b9cb1b35ff91d23efa249c6236"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-003/calibration/measurement.json": {
+      "sha256": "cc84f5e998c6145564c2411d703472078b72326c21d45b0d2fff58fcd3416c80",
+      "text_sha256": "2f671b1d540f1d2546f85351e715d4733872906b18ffd98a3415e8cc5618c38d"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-003/calibration/physics_recheck.json.gz": {
+      "sha256": "2a5d52bd334fbf53bc259e97b0ff044ae471853a980060daf064644d6aaf8289"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-003/calibration/residuals.csv": {
+      "sha256": "9420433352aeb19f0d52f792c4ad799c08919c9ebe5376d35d578063982c0e15",
+      "text_sha256": "9fc01f9ade1f855411214ade445bdc233e4887ff7a4ee127e7fb0433eb3b73f7"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-003/measurement.json": {
+      "sha256": "81575eff007594bb969c4b6257c42186e15d647dd06b07211e55f4689264e44d",
+      "text_sha256": "2e591ef90fab3de3aaf533761419f9e3501fd7f7f4e441c5cc66fc3a64967b1e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-003/physics_verification.json.gz": {
+      "sha256": "280884b37be64e423b8cc13402409cbb2cee9395a72337ddc84c96fa15d1d86b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-004/calibration/fit.json": {
+      "sha256": "1c72ac351f5a53b5ebf36cadee3747084c6c16dc568c216253a4d09cac164c4c",
+      "text_sha256": "400f27f203bc0ea52a5f4de5090fdc5babedffaa51f8da5bd4d4eab09d0a0ed6"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-004/calibration/fitted_config.json": {
+      "sha256": "53e1d3f6f9ad2e238819c07c2801bac507615f1000a9727241613fc8c18d74d7",
+      "text_sha256": "5e5ca09f63a12dae01559bfd29a4b6095cf8333dc2bff9bfaa5276d8ce409bb2"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-004/calibration/measurement.json": {
+      "sha256": "23e9b33e427cfacc31ab3774dc36d28173dd9d097a039452d9afd0787bec0da1",
+      "text_sha256": "1c1ae9a9b406c23b93fa6b34ed66cce18dfd465f581b833d34e347754467c19e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-004/calibration/physics_recheck.json.gz": {
+      "sha256": "c14e3b0881d31961511d46f3003c1f0c6bf73bfcfd71bf499bc19a379eeed7ec"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-004/calibration/residuals.csv": {
+      "sha256": "26f8fcb6d3eb405d1b483236a22474aa8e62d5335a1c09d655c3faa4c6acf042",
+      "text_sha256": "cd5e89297b3b5bddf752dd4bc0a66feabc3984786ac0ddf794cb40b2397cabd8"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-004/measurement.json": {
+      "sha256": "23e61826eab65068b012328df1071d439fb644d89324445497eb0ac4785b1c9f",
+      "text_sha256": "f6239f537fd93cdba0649ce9b4842fd4c188cb6e92f513e91d4c492d0037a243"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-004/physics_verification.json.gz": {
+      "sha256": "280884b37be64e423b8cc13402409cbb2cee9395a72337ddc84c96fa15d1d86b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-005/calibration/fit.json": {
+      "sha256": "8a899efd6694ec1fa3e133c5a4e98e8c6556548a211a652fd73aab209b82d899",
+      "text_sha256": "97e9a69ca1a42d15564d8dcc28f711ec5b7e10fca2c6af503c4865e19b362604"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-005/calibration/fitted_config.json": {
+      "sha256": "eb3f9bfee005bf47d5a458c92bffe2dd10eeb29b86010af582991895087bf4a5",
+      "text_sha256": "041d4dc4304d35ece25508af4fb434e24ede517e50a7ac7ede49d13cba973cb8"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-005/calibration/measurement.json": {
+      "sha256": "78bb79f750992c19d0d0de1a8098c4cde973651130e1dced5339bedd7e54d961",
+      "text_sha256": "db57380848283bab472c4a840a0624b56381fcfe8123186e5774e440a500a172"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-005/calibration/physics_recheck.json.gz": {
+      "sha256": "928dc4687c963ddaf152481a79516c3ba54e74b51968d42fc4bef0a2cae28113"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-005/calibration/residuals.csv": {
+      "sha256": "c961e2c2a47f3e3ab6216ccd8ae9579a1e57aee43ddab8fd6acfa14c35101f93",
+      "text_sha256": "ddd66ad0c9e0d51fa52987490674981a181d4f7eb46df18e0d0ab71446f77eee"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-005/measurement.json": {
+      "sha256": "545e8e1ca3237f3fcd8edaae9dfe54bfcf0d9547afd6c182f6764af326a91317",
+      "text_sha256": "a2594209ee60127a0880f40f0e6623717f338a75f2cab23fa7e1851aa58420fe"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-005/physics_verification.json.gz": {
+      "sha256": "280884b37be64e423b8cc13402409cbb2cee9395a72337ddc84c96fa15d1d86b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-006/calibration/fit.json": {
+      "sha256": "188691b4946198392ab12609d719d13a6689a8cb4049d2e91988aa599d0becbe",
+      "text_sha256": "4293de695dc0e6928927598b62f8f2ed0923b6855992be4a543719f589db3e51"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-006/calibration/fitted_config.json": {
+      "sha256": "342e5645dc552859248a905313cd7dc9d27fa08495218ed8edab77f7c525f2df",
+      "text_sha256": "13519a56a50eb5817eb2f88ba0853b0455ae7faea7209012eb97f4c376a9059d"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-006/calibration/measurement.json": {
+      "sha256": "41e612aa732c64748f6a7e4eaa21fd0cdaf58d0d23146ace2ebe2a22af6215d4",
+      "text_sha256": "817738da4f55d60ff188fd0af672ec41656fee4c85d1eb2b0d235579488f5d2d"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-006/calibration/physics_recheck.json.gz": {
+      "sha256": "fe4c91226371abd872bc1679b23d7030018d588a9b26f198a5211ad701d6df25"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-006/calibration/residuals.csv": {
+      "sha256": "e5ae6649c0fb0bc783c759cd4b399726d01aa0bbed31da28ef80b30d96c0dba4",
+      "text_sha256": "b8132758380bff877c50994555fa07de10e708831fbcb3decd4d07d6213a85e5"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-006/measurement.json": {
+      "sha256": "b7615fc92d1c44c0dc0ce6748c84c1ba410125b13bf9170a24e5570dce14dcc6",
+      "text_sha256": "ab2ca4e9a0ef21764a6aa702700719b6fa6427158de767f1812761d2de3a8178"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/proposal-006/physics_verification.json.gz": {
+      "sha256": "280884b37be64e423b8cc13402409cbb2cee9395a72337ddc84c96fa15d1d86b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/round_01_hidden_truth.json.gz": {
+      "sha256": "09a0b017801d883a73a01c15bb5327e9d3bed68d81aa1f37cfc43b83a6ac6620"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/round_02_hidden_truth.json.gz": {
+      "sha256": "6ec7d59999520dec77374b76ad54d7a77041cc002a78b2562ad5b86a8b35adf1"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/round_03_hidden_truth.json.gz": {
+      "sha256": "2ca7fcb13b0eca293905837e6605cb92244c5cb9cf94a60149ae34a9e5d756ec"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/round_04_hidden_truth.json.gz": {
+      "sha256": "3f420bf51d05ee330165d4cb51bb4d662e5142752fb74197e3a0c00df61ddf7e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/round_05_hidden_truth.json.gz": {
+      "sha256": "de52a6c5885388d4e5bdda3a88e63f9f1eb00b3d3743bf3cb1871894a29d7dd5"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/no_feedback/round_06_hidden_truth.json.gz": {
+      "sha256": "43289f795067b7e1fa313659992b6343664ff8317a7ea84265c446c6cb39412d"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/observable_spec.json": {
+      "sha256": "127b996695148f5722fd2db11a3b59b92438f8b03b3ef0f46231d5631535082a",
+      "text_sha256": "127b996695148f5722fd2db11a3b59b92438f8b03b3ef0f46231d5631535082a"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/campaign.json": {
+      "sha256": "72446b957b898c7b344440be88cc689b5b734f9b97f533c0cdb6d805b695d46f",
+      "text_sha256": "17aaa7e3e48d174ce179a72d64957493b3022c0b3f1eb4e04b94de7f5d90b22b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-001/calibration/fit.json": {
+      "sha256": "78f96657b36f4c14baecc9a34d9fd202701f6b449e7c54e4637099b1a93d744f",
+      "text_sha256": "ca4b32d36f29165ed3bf09fd6f5f382f6cdd015e702ebb354d343f9e2a15abae"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-001/calibration/fitted_config.json": {
+      "sha256": "ee4c2d2c6fea6e6e64301c4e774b76f38c7e8b1f68ad783c912e5123991125cd",
+      "text_sha256": "0a6308f3922dd220421a728405692a349f3fd53c4c72ff13198dda737dcfd1bd"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-001/calibration/measurement.json": {
+      "sha256": "76ce69ac5b9294dc8405cfa35fa748838fbc30cc427c6ed8b3ab159a30ca06c5",
+      "text_sha256": "a57b887cb8c58ae9abbf1a85bcbbfd4cb7d452e9969609a7067c21109130a055"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-001/calibration/physics_recheck.json.gz": {
+      "sha256": "dac5ba26d1335ef047aef4f74790bad65dda61d1418597da032828113a252a0e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-001/calibration/residuals.csv": {
+      "sha256": "2980eefa2a0ab461af68d5f00718645d07733df3345157116db1410eeedfb93b",
+      "text_sha256": "d29f57198994b8ce6903a4f87df357dd72d0ae6d9c5a749b8776f27ac0e80b14"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-001/measurement.json": {
+      "sha256": "61f237a5503f2c0a33d193db90de59b54ce3a18e46f1bca221accfcd7217bc4f",
+      "text_sha256": "bb2a7b2934cda808ce84cd34bb8aa27bfa212a35704b3335ca2cabd3d2e1a3f4"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-001/physics_verification.json.gz": {
+      "sha256": "280884b37be64e423b8cc13402409cbb2cee9395a72337ddc84c96fa15d1d86b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-002/calibration/fit.json": {
+      "sha256": "8d27944b9dc0a3ba0b8d97acc4dce9becdc976d7131e614e842a93b8dc6963e9",
+      "text_sha256": "80196908406473733d4038301990d2892376bcd5703e5b2a21a02cd90479b889"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-002/calibration/fitted_config.json": {
+      "sha256": "5d0682f0e6b99ca3fe493af21eec3bf527e81dde0866592cf49e4fb7becbec91",
+      "text_sha256": "925f1160b2c3f29f4de00311525c31bee94111de7f1db4b9652a22c7e400c188"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-002/calibration/measurement.json": {
+      "sha256": "fc78193f0ba52fcfec4cda345d82f6e45b60d12a650af2e043dc48bab32b91f5",
+      "text_sha256": "443b90711dd31fb448774cb3f4673162b2ca41c9e52f8ae05bbb586ac6a80f20"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-002/calibration/physics_recheck.json.gz": {
+      "sha256": "71e88f223cde61a6fffd1cd2d1d422bead4b7a1c0fcc3ab4705a5b404589caa1"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-002/calibration/residuals.csv": {
+      "sha256": "c542ff5b841ba95055b9bfbd6dc0959350fe17c40cecf5c47bc6bdd16a432134",
+      "text_sha256": "0d90fb63ef0515b1bb3b24c631ca11c663cb21cfb08e747c828010acca2d0430"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-002/measurement.json": {
+      "sha256": "43b30a6675ae9143ef1ee3cc3552b10df242e5a63cedbed7e853fc90e795e183",
+      "text_sha256": "1f3a04fd539f6a3a22461e7e07060244b7d30b869d297b73cdd2533549b36b49"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-002/physics_verification.json.gz": {
+      "sha256": "da775332e5b69301adef3e0d753341905218011329bb13eebeeba3d83ee5c100"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-003/calibration/fit.json": {
+      "sha256": "bcf1e0fa8f2dac66a77c686d37319ace213e463277fbc7f2ae7ca88eaa88a75b",
+      "text_sha256": "aa3101442ad3e0bed11045897d31c41f7a8bfef39e36a9ea835c0ee606880214"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-003/calibration/fitted_config.json": {
+      "sha256": "55173f09d54bf5a19a7b0865a9966da327e07a345a5f9467fa39f158d47ef984",
+      "text_sha256": "e85999d479b55fe0594eed47a97e7a125802429e4842eca7f339d66b5751d5e8"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-003/calibration/measurement.json": {
+      "sha256": "4aa639a62b766cfd8ea5ada7b8bcf35f38d290e514af08455d397a5f37330ca8",
+      "text_sha256": "7271d7defd1bca69813ad73bd841e68f3835257f70d808073adf2065dc888567"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-003/calibration/physics_recheck.json.gz": {
+      "sha256": "b87c5a738c83c6c8c805bfe2b7259424963ef3cfe02f1938e480a13e8086812f"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-003/calibration/residuals.csv": {
+      "sha256": "c3348dcf98f6ee56b5145dffcb175ee9f5031b284ce7b618b9cc5ad45c9360e3",
+      "text_sha256": "8fea39f36fd18991b4053ca2286675330e5c5dc65daf566ce79a3940c747790c"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-003/measurement.json": {
+      "sha256": "559923fcca55426bbd421caf50ff74f775436ef6b02f42216b21767dc14bb3ed",
+      "text_sha256": "5557ea18b5f06214685b2d1d3971d5654d25f1b8d511e8b4b31a447660f2f033"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-003/physics_verification.json.gz": {
+      "sha256": "e61dae0e5f2aca3a4021b03c7536552cb52fede4a5f15597ec10c36bf6f03b2a"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-004/calibration/fit.json": {
+      "sha256": "8f30bf916746852902dd2314196db92ed4569b03657f4056b83ea068cc035099",
+      "text_sha256": "d0708783d8c7892bba0e448c92dbcda062a0df7122fe56275719f2eb23694af8"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-004/calibration/fitted_config.json": {
+      "sha256": "6fc0e69af24d6eb42dc6aa06f69858e562399897a6f84ea76a3ce5da94060e52",
+      "text_sha256": "9ffce6be2652dadf5efd9d5abea295a4e17eed652b8a901687e82ab7b978900f"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-004/calibration/measurement.json": {
+      "sha256": "3caf6b4714454fd24dc754833f7d4e2f8e276a611fdf29ab8507137874dc5a17",
+      "text_sha256": "92079588591e79cf288fb72873932cdbc362aafd6d675e434c35fe61435e3c2b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-004/calibration/physics_recheck.json.gz": {
+      "sha256": "7cb495436832055e8c4d21ce6a24d0f1f4f7f20be9a4b79d5a1875acea6e98b5"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-004/calibration/residuals.csv": {
+      "sha256": "26faf0834c1dd6fabcd2bf157ce9b2c40b7825d5c7a4489ac4a8203db97a6b2f",
+      "text_sha256": "956bfaaeca901005bc4a7824d0130a7dfe6da6825ef02eff281af68a83dd2aae"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-004/measurement.json": {
+      "sha256": "3db344b84f952332eb6fba64335eb9225639c7893d895448002294ad3ffa293f",
+      "text_sha256": "19714a76a42aef3e7a70987300f38401932b94f19ebd97fee5225d243e5ba803"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-004/physics_verification.json.gz": {
+      "sha256": "6cca3700a19a7760a0610da47a31d903f2911a44718af39578c7c0157f9401f7"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-005/calibration/fit.json": {
+      "sha256": "4aa3a9d7c7944a84fc41661aa4b1280844461ec7c86c91f4213427eaea466441",
+      "text_sha256": "72342c2df994e18efa98976f3bdb83131ebafcdbad56cc6a90f712e1c907695b"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-005/calibration/fitted_config.json": {
+      "sha256": "42ab6140303cb1d511ab4642951c17cc95e0b5478f6e31bb5c24d1cbf5e6a6d5",
+      "text_sha256": "367cc978e5edab2415234e4b0077aca780b52caf9790ef1d14fb32ff00e566a0"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-005/calibration/measurement.json": {
+      "sha256": "e52f049a318feb0a3f46454f047706cf938e4555a8a9e652da2cb68ca9e9bf9f",
+      "text_sha256": "efa56f2aa18539168400b4b72f81a2bfe29d70afef9556647fe592e83acafd73"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-005/calibration/physics_recheck.json.gz": {
+      "sha256": "1ab9f41ce25fe9ef6f0d53fbd724f45c020580c241f207372f530ba3e5fd1e7e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-005/calibration/residuals.csv": {
+      "sha256": "3700ef5806921a2b652ac0401f4e053dd01b01cb1fa705feae879b23a1ba2da1",
+      "text_sha256": "1c25df7c9c9f854edbb13be98a55462eac9ae01d61c2222bed50fb3f9915cee1"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-005/measurement.json": {
+      "sha256": "70eaefd963b0ff7d887b287e9c5feaf6e86f317a0928dce625bab357ad294fee",
+      "text_sha256": "d1fbf16b327cd7e46e487f6c6d4a9cca411c3c07f2a44a7f943feb42a96032ff"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-005/physics_verification.json.gz": {
+      "sha256": "fdcda1443942b306df46323c3b28e3eea6baef9ff4281e5be0c9697780cc13d7"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-006/calibration/fit.json": {
+      "sha256": "ed00122603ee7b5005bc2a0bca81c94ca272b3de6cba39f45eecb913a4ba4d49",
+      "text_sha256": "8247058c3cc0cedb782f702ce54466564b14407732c6eb6b36388fce4fb7daaf"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-006/calibration/fitted_config.json": {
+      "sha256": "59449c2a131a840766b7c3118ecd9edc9eb0aa5e22138bedb03b2b9b92acfe4f",
+      "text_sha256": "e039948c6de260798aa3b8a85eea363ec9a9612aab7c16528289c2efd1c38ce9"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-006/calibration/measurement.json": {
+      "sha256": "7e8f5d991b516c13bdf495b2de2fcf5f1d6ab342319223e13be4c3f544a24d2a",
+      "text_sha256": "4a0fba9068b6589fdf700d2887c68e134fb0a5c3837c2443c830f1b3d461931e"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-006/calibration/physics_recheck.json.gz": {
+      "sha256": "2cf6f945641c00a6dd98c6226fe7ec8050da3eb79f6e5d75f4bd6f75ec053ab8"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-006/calibration/residuals.csv": {
+      "sha256": "5c75966aaec89ca59301bc190d42c477a3ef3ada77e7a87e9a71a5f71518b1d3",
+      "text_sha256": "47215bb59f5fb18a8c50afe9c4ba001fb8287f90412d83bfa531cf9b1b4c3d5c"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-006/measurement.json": {
+      "sha256": "8c6e2c9055864b226cacea3d4a181268dabb0c1faf17cff7c38c2f64d10866ae",
+      "text_sha256": "7ce1b301c236284560e691f35df2dbb6b97e84dd582ff9ec9cc3ba8c236f66dd"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/proposal-006/physics_verification.json.gz": {
+      "sha256": "af984241aeeb65bb43c8b14c8fcd862503ecb32cc5ec003d3c6ebcdcfb056a77"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/round_01_hidden_truth.json.gz": {
+      "sha256": "09a0b017801d883a73a01c15bb5327e9d3bed68d81aa1f37cfc43b83a6ac6620"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/round_02_hidden_truth.json.gz": {
+      "sha256": "e1dc01be4399c6294e8153e5f91bbd05600f2927fa9e03117b65f667b9e9a4ef"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/round_03_hidden_truth.json.gz": {
+      "sha256": "3ed6a585507614cf46c2f065da97d3f64188acc7571512325aaddbbcf58cc73f"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/round_04_hidden_truth.json.gz": {
+      "sha256": "0e7b3d8bf90409e7373d37d8757308c3e41dcfb983336e458b6651bdf91e3ec9"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/round_05_hidden_truth.json.gz": {
+      "sha256": "860c41243f46b235cd4809f2dd37c02619d4b2389225f89cfa1c2c01681ddfac"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/random/round_06_hidden_truth.json.gz": {
+      "sha256": "ca0b5331d50a07f3136fb162def40e5594094163fded5ef7a1ab3115fb9362f8"
+    },
+    "validation/one_layer/evidence/fabrication/opposite_drift/target_hidden_truth.json.gz": {
+      "sha256": "c077ce0338f1a86e3ce831d594eb5d2629a165327e48572d0a8a98bf64cb844e"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/campaign.json": {
+      "sha256": "fb62f6d157b4e1d4f024d6322817199c248611bdc98b0ce3e4126b2424e66a87",
+      "text_sha256": "46ff197a04d6094d5a8ae646bb6c338e8a83de0738bd0c6f4ef2ada076cebcb4"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-001/calibration/fit.json": {
+      "sha256": "86f2a98d4955feca8fba21f42250dbd4611c478220d4d7e1b4ff66a8beafa6db",
+      "text_sha256": "925c3cebdb2820a40690986fcd5989e3bc33b9e84658e014a33088883eccb583"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-001/calibration/fitted_config.json": {
+      "sha256": "f3c18fed103daee9c5291b505bca3cb20edb653ef1b82c1dd2937b5560a0a30a",
+      "text_sha256": "34cf56d7a1cd6be000ab542774b09c6a02d35d9695797ac04adc14320b74bcc5"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-001/calibration/measurement.json": {
+      "sha256": "ba3e0d3643f65c15d2a77c1e486e3a74e97fbb387b7251bcd5c60ab04a3db73e",
+      "text_sha256": "f16c252ffdb71665feadddbd0dba2c55d6c8f8a4209ed7f2b42bfe1455c8659c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-001/calibration/physics_recheck.json.gz": {
+      "sha256": "1ee0536c92ca35ba3c82fe43e213df0d726a4a12488d1aeccb11ed634dda05b1"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-001/calibration/residuals.csv": {
+      "sha256": "474516792a0531b931610d2324b038162bb69895fee975ac3f08e432692b462d",
+      "text_sha256": "512e7397625cf3ecf8e20f3ecbdc3047b52301b939c542abdc3d0f77a18b19ce"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-001/measurement.json": {
+      "sha256": "775a9eb498c98915347401c89e0b1af613112223831baf40162967302f98070d",
+      "text_sha256": "0967f7d610944ba569619b21b306b2d8f8a50b2c07f11b08c70bd04ec1248e57"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-001/physics_verification.json.gz": {
+      "sha256": "a96028c738763dc88269203267ad599fc68aaffb3e8896d16792a346ddb61dee"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-002/calibration/fit.json": {
+      "sha256": "2e7fbac49a4ae85ec16e514fc11095d6e52811d91850ffadb69380b3e0b413c1",
+      "text_sha256": "858544f071f06586ea94fde6fbb509a3b79bab1f202831973ce278a8d639f794"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-002/calibration/fitted_config.json": {
+      "sha256": "2b11de857322a84560bb80f4aef0689c7249281ef0af8be026f232b90f599c7f",
+      "text_sha256": "5a4b61ff4bb1ae7dda0c0de6de426f43163beeae91e872ca6a7e1b85b3af1f29"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-002/calibration/measurement.json": {
+      "sha256": "e5b65b1fa03e18b6cd1f4e6978c5195538d1c8f92d44302c200a64ff9c44ada8",
+      "text_sha256": "9943206241cbf40e2aa50e586a147cb20b98e6664e86ff6acd82a1385f4b4efc"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-002/calibration/physics_recheck.json.gz": {
+      "sha256": "df82a357b220ef3f193e2bfd79623845372495220a54fa14758994aaa320fb8d"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-002/calibration/residuals.csv": {
+      "sha256": "e67f53e0cf95d7163e3db8a4261fca597cca5132b128bc3e3fc12e925fde2705",
+      "text_sha256": "336608594e19e31f1a87edb1063f7e5f1071123a2fffc296253824657898fb0c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-002/measurement.json": {
+      "sha256": "9766f9c2ba1a969ecef034c7e36af545abc171a5bdfb713641ad60355dc58d03",
+      "text_sha256": "51535d38e1d3ee3a0b684b7faffa1e50f3f1ecf176e65835db701b9bb1150a65"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-002/physics_verification.json.gz": {
+      "sha256": "909e41ff6f6061e45c891fe8f5ba8899d613df40663cb11cb419750a150dab06"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-003/calibration/fit.json": {
+      "sha256": "9f69622ed4c911535f618705408f0abb943a02cae75a15257728f805cb6a7e3a",
+      "text_sha256": "71db5698f0167ea154ed7fecb7fd8e68f06d2d045b5ef4d6823060632aafa710"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-003/calibration/fitted_config.json": {
+      "sha256": "eb950e386151e6a38d85c434620a4d0ca18a4bf25d7996f3478b68da2fb49982",
+      "text_sha256": "eb2e2c24aab9e06e5925ad52375ee7c09acd908ac5facfbe5f4b4931b0fab165"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-003/calibration/measurement.json": {
+      "sha256": "bf68cec9c8bdc584e5a96caf3d94fef7073fb8d33a11110732ab694a83d721ff",
+      "text_sha256": "caf1388113b48595b242bf7a0c2c1ca9fe99f31f040ca38f024dcbade8cf7e96"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-003/calibration/physics_recheck.json.gz": {
+      "sha256": "0983a284274b3ec7b2b557279366b3211a53a4bc2f227ca1d5d4c85eb0238412"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-003/calibration/residuals.csv": {
+      "sha256": "b41e41b6c7693871ee9c0ebeb6680e54ea822ad32e850282b498c47e50abe236",
+      "text_sha256": "541ef11e99c75576ac301100c26eb58013c1afc57fe57a94a0bce51902074f55"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-003/measurement.json": {
+      "sha256": "3a209ed67124cbeebcd6d5654dcae6aaa1af5abf622402ea5f800fceaeb44ea8",
+      "text_sha256": "523a903925d7d4b94fe6f0afc7a04c440fbd5fe0ae562eeac003748ff6ee9a7e"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-003/physics_verification.json.gz": {
+      "sha256": "911e87645c53a17d0e21f37e31bdc0945dc913e6eff0fe057182c2b9aaa5293d"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-004/calibration/fit.json": {
+      "sha256": "0c3e985d373ff0493792fa6e2af92240768c455852fcec0b3b24d5952c0de7a2",
+      "text_sha256": "a12831fb2ae5548dca0984e0d570f621928c50e892d7f87033bfa0f6461bf3ff"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-004/calibration/fitted_config.json": {
+      "sha256": "7b4d4b6a995db6c170cdc38146d3292b857d184142700d7b7fe0dc8771b9f3b7",
+      "text_sha256": "2931cd61428a64e70ef77599040c96b1b144e907d5234cbda60676f87b0dbf86"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-004/calibration/measurement.json": {
+      "sha256": "2991d906ee7540ee312f71b6db02e54c2543d35ead3d3e65020c47a16af265ef",
+      "text_sha256": "4a16a041ca844eea1ffbf6e9435a686713785365d51c01f17ee5e9a298c9b4d7"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-004/calibration/physics_recheck.json.gz": {
+      "sha256": "fd4414912923c19347311378bd31f7291d9a38686eaa97e293f386e95cac7d86"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-004/calibration/residuals.csv": {
+      "sha256": "b77e19b9d2a1618bb4d4b59e4d62a6d11d6f8a514b45a1a94de63ec9bf0c2321",
+      "text_sha256": "76e2dd612274a2050efe0f5e6d46a9aa3366b72e6c360d2b02ddf4ce1a0b2047"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-004/measurement.json": {
+      "sha256": "c2446033eca10f6c5bd187bf1d165fc272f8e032b362a7af2c5cac0994f975fe",
+      "text_sha256": "1dd7726b64f95dff446f3063502a3b47b4a80bf152171c12229bb84f123c7e52"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-004/physics_verification.json.gz": {
+      "sha256": "54f93015ae6d46e5a7b86a03b7c1f22dd56d873d63eff87cafffe8046e9b895a"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-005/calibration/fit.json": {
+      "sha256": "c2a45247a0953322f14745571e60ba7d82b3369abb53fa0932c3142a12509fd6",
+      "text_sha256": "ae254bc853c8d3a1c692f6209a2c50285499375fabe85a1a6f3fc970f5920c0a"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-005/calibration/fitted_config.json": {
+      "sha256": "e3e5117be89fd2812353d57b217bd7d7704cea036807a6d9b990535f39896690",
+      "text_sha256": "efc5904f8c9534ab24067d4a9062f3262f58ef4a5fb003b482bdc095dbff5db0"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-005/calibration/measurement.json": {
+      "sha256": "8af2945d44f1b88a1c1ffee074b3ded7246a3db455ec5b18abd4e79b3cb05619",
+      "text_sha256": "7ee7bc7f4d76118a220979465b18efbc585faa8c44d1049db846bae493c7478f"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-005/calibration/physics_recheck.json.gz": {
+      "sha256": "6b5bfe5546eb53daa81dd1e3bdbcf2dc1e9ddf92b8589a790cc57a64f83ec69b"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-005/calibration/residuals.csv": {
+      "sha256": "5093ea75d4800f53a4f8e6f8a4173c1a83df1cfdd0c7bd168ae94f0294ee77be",
+      "text_sha256": "a9f07ec9d81c2633d35474676f63c21bcdc6f7656a3e60b776810c31e46f4c00"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-005/measurement.json": {
+      "sha256": "6ae82178c64e6fd49021e64b991c514015cffbdd058a7e2e0719941d42a23d22",
+      "text_sha256": "732756549c7c008ed74c12bc225dfcdf712711fb3fd2ee554aade03f344bd69a"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-005/physics_verification.json.gz": {
+      "sha256": "a197c6eb81c5e03368013828971adda3584722abd49854dba508dd64a9c54653"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-006/calibration/fit.json": {
+      "sha256": "aa810553600aeeaebd23d9f84146c3896012b053c86526b80dbebf486e04a27b",
+      "text_sha256": "bee85ff40d55b964b9460f4697a3a798a650650dad5f6130d30f63ba2d1dc928"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-006/calibration/fitted_config.json": {
+      "sha256": "8c745f79f2f5f2870c29d425853af8b1232c0689d83d54f638c136a6ba0b8ea5",
+      "text_sha256": "b6a712ffc03ac2422e3746cba07879fbe2c8288b31abe0da9b7f0bcbff4b7737"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-006/calibration/measurement.json": {
+      "sha256": "e06eeecc23e58a93ff9f9a9edddc31b40ef14893ed3c3468ae5955ca517d1b71",
+      "text_sha256": "4ab34b7109422e496adf6b50c877553111ec320ad2c25a0e3946520e959a71f4"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-006/calibration/physics_recheck.json.gz": {
+      "sha256": "3131c0e609e41074eb384a0d61402190d793739332814788ec84926976159d18"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-006/calibration/residuals.csv": {
+      "sha256": "3085edf4efb630daa1b23408011c7d7e3502ddfdb35c0728bab52ff046633448",
+      "text_sha256": "eb9c0acb03ad20c038f62ec44657233909783ab3d9dc2f74117a71ef3eb95277"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-006/measurement.json": {
+      "sha256": "fe65df3ecb578c4ddff7dae81e719ef5d667f1e7d99758ac97c6a68cb4894d0c",
+      "text_sha256": "3e729e53ec9cf8931803db68048df13ae5d011e6915546d61c5f7a5dd9070b7f"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/proposal-006/physics_verification.json.gz": {
+      "sha256": "ec0cf70b3d448105ae02fc671e19c13f026dce2c1bdfb4baa31dee12af8172be"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/round_01_hidden_truth.json.gz": {
+      "sha256": "cb67e6bb4db13c74364e41aab4cb7f14ff07ed985ff94f8f5f9e5cd028673f5c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/round_02_hidden_truth.json.gz": {
+      "sha256": "78cd927da16046df40e7a93928d3b43f90c5ab0d31aa2fa117462c3b8e49f4e6"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/round_03_hidden_truth.json.gz": {
+      "sha256": "bb3b8583097867a155dc19008290c8f0445533035d730a1af98d919c813c50f9"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/round_04_hidden_truth.json.gz": {
+      "sha256": "31fb60415504c002b9378c14fbb7dd7ad14e05853b60438765d3a613d7f14e75"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/round_05_hidden_truth.json.gz": {
+      "sha256": "586e747079bd3fbb1aaaf01794612956d8afbd7d21ade91b712cabb949214b7d"
+    },
+    "validation/one_layer/evidence/fabrication/principal/feedback/round_06_hidden_truth.json.gz": {
+      "sha256": "669928735ee8b09b9750c736e2b2c060d81e176f0058ffcacf298ba8e1ea1e79"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/campaign.json": {
+      "sha256": "356159e6266b497d48ddd143569f20783c6cf06bb8c9a653535a6b293416de72",
+      "text_sha256": "05ada6a2fe016cb79d8f9db1a5e4a07ea00db76ae6186555e10f488799c71338"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-001/calibration/fit.json": {
+      "sha256": "8948f798d03780e5f8618651ed443a4cc6edd2db18389f8946bf184e1fbfd3be",
+      "text_sha256": "d7329419974c07e5b268b6afabbbc8bb1fedd12f9203bd04c488c862d093e56c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-001/calibration/fitted_config.json": {
+      "sha256": "f3c18fed103daee9c5291b505bca3cb20edb653ef1b82c1dd2937b5560a0a30a",
+      "text_sha256": "34cf56d7a1cd6be000ab542774b09c6a02d35d9695797ac04adc14320b74bcc5"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-001/calibration/measurement.json": {
+      "sha256": "ba3e0d3643f65c15d2a77c1e486e3a74e97fbb387b7251bcd5c60ab04a3db73e",
+      "text_sha256": "f16c252ffdb71665feadddbd0dba2c55d6c8f8a4209ed7f2b42bfe1455c8659c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-001/calibration/physics_recheck.json.gz": {
+      "sha256": "1ee0536c92ca35ba3c82fe43e213df0d726a4a12488d1aeccb11ed634dda05b1"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-001/calibration/residuals.csv": {
+      "sha256": "474516792a0531b931610d2324b038162bb69895fee975ac3f08e432692b462d",
+      "text_sha256": "512e7397625cf3ecf8e20f3ecbdc3047b52301b939c542abdc3d0f77a18b19ce"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-001/measurement.json": {
+      "sha256": "d956d896a79f2343be301e5fc6bdfadb1f03e8a211d63b0b70e3e04dd068cc47",
+      "text_sha256": "7c7dbfb53428659d3463b78800d611623fad10101f7124396c6722102260d71a"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-001/physics_verification.json.gz": {
+      "sha256": "a96028c738763dc88269203267ad599fc68aaffb3e8896d16792a346ddb61dee"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-002/calibration/fit.json": {
+      "sha256": "fce02cb1ba40b03978d61a8efd827767fd3c19d2aa98daab57997b8fd888c67d",
+      "text_sha256": "8de623e3f4f70a63121d2039b388cd42a880d14a35c398400eff7d86f2bc4689"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-002/calibration/fitted_config.json": {
+      "sha256": "2d0a6acdbef3e7e05b2724b1725de67c5fe07a2ea33e57d045248e4bec5eaa27",
+      "text_sha256": "f09a435345df0f66faadc7b3f786c1fb28dde49a4d1a24351e88c03d35ec8292"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-002/calibration/measurement.json": {
+      "sha256": "944ab18aa787274bd4c2cc8c8ea20c3c6aee7313c3bbfc03cb9b35c48c493cb0",
+      "text_sha256": "d09df78e27891208f1aad00e67ffcd778a17ff2929a0a1242c6cb22b08561182"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-002/calibration/physics_recheck.json.gz": {
+      "sha256": "dc7d95f0547029e9ecfe9c4310adda8b226516ee2f287a72910d930f7cc34284"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-002/calibration/residuals.csv": {
+      "sha256": "41c73d91d60417c5fed7d62d36ac0bc86febffa6371e299056cdc49f4b14694b",
+      "text_sha256": "528887feceb26fbaeff26efa42e18bf5e267ec8fdc65c9dec8f118529d50b47f"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-002/measurement.json": {
+      "sha256": "cd3e53a70bbfd07ee45eedcc8768175f2c7895251234819bcf98d3283448e176",
+      "text_sha256": "66aaea29788eeb0ebdfa322ef1ba5893d272c99ebceef3d13763b4639148606c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-002/physics_verification.json.gz": {
+      "sha256": "a96028c738763dc88269203267ad599fc68aaffb3e8896d16792a346ddb61dee"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-003/calibration/fit.json": {
+      "sha256": "0a244b50772b345cc11de6974eb891d2a2629a73022366f12ad08e78ab452411",
+      "text_sha256": "08daf5172633000cb541ce0b9c16ecc9e4156addb0657123ed847cc1d1aa3209"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-003/calibration/fitted_config.json": {
+      "sha256": "45e8e5032ac78decd9c2c722c7632053f24e5f4692d41cc2978584a3b021db52",
+      "text_sha256": "c17af4c2b1c28f16ff8758849921e2cef418ad2b61242e082c87cbd78e17e395"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-003/calibration/measurement.json": {
+      "sha256": "90661b162bce74c3e0d9001ccf6682cf248c4d0112afc5fd8f8cf903c926556b",
+      "text_sha256": "0c4e6a26466f6c7229e8252157deaf24136ce180271de4266398778768bb9ae2"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-003/calibration/physics_recheck.json.gz": {
+      "sha256": "6f0594669c528df5bc05cda73b8d69541eedbf74c25bc91c6395883b6ee4e677"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-003/calibration/residuals.csv": {
+      "sha256": "0d2c139cb458ff808852e280432bc807f8d847f87e3b5f621832539ebb972ab5",
+      "text_sha256": "dec69212db6fdc00816aee514949be8d7456d1d92ff5e6bd53b960d6cc0fc9ea"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-003/measurement.json": {
+      "sha256": "f35fdf6bd1bca4af3bf27f2b50274d54699541db36cbd4e39c3df81d44899570",
+      "text_sha256": "96b81f5fedf3a2507e907e2b8b26beda85f7e07d27bd773b535f1502c7f6fae2"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-003/physics_verification.json.gz": {
+      "sha256": "a96028c738763dc88269203267ad599fc68aaffb3e8896d16792a346ddb61dee"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-004/calibration/fit.json": {
+      "sha256": "6c9d20105ed30af34511254e6bfea44f817e8f00a04f9c8758af551b833d4452",
+      "text_sha256": "3c4b94dc111ef73cec7d2a18da1f4dc91c59f3c11b47dc2972e0644cbc76a4d7"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-004/calibration/fitted_config.json": {
+      "sha256": "cf48095b91dbd29755eb5e21388b4993d4cd04fe19af4aee782eefab68ed9ecd",
+      "text_sha256": "610f8b1d9f621ede803474fa405f40068b4623f7feaa53398579cbb50ab215db"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-004/calibration/measurement.json": {
+      "sha256": "f501503de1c92c6731023f66247f54e7211d97549a105f84fd959c3d029b7577",
+      "text_sha256": "4a99f2976f11e0958577a8a4fcb6010b772cdd7ae4362267908380191f8feb4b"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-004/calibration/physics_recheck.json.gz": {
+      "sha256": "d0546e23a351fc0ca8faf291cf6f959893933623bc0877f4572ecc0e21711554"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-004/calibration/residuals.csv": {
+      "sha256": "51c3daee633532af0e73a2283ac8326c295b4a5491890c92f9daf670be46747b",
+      "text_sha256": "8304a44c7c0c44fa1bd608ace533d577994fa3a8bdd6386e5e015a9957039806"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-004/measurement.json": {
+      "sha256": "da3a7d4dda976b52653e920dc771f8de3da6b5018107b8371bfce7df0e53876e",
+      "text_sha256": "7b2bcbcb0a6c18413e196905404958df8bcf6e31c7a4d3d1c158ecc8556793dc"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-004/physics_verification.json.gz": {
+      "sha256": "a96028c738763dc88269203267ad599fc68aaffb3e8896d16792a346ddb61dee"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-005/calibration/fit.json": {
+      "sha256": "5dbeeaf9073305f2318e95de60080db7ee32128159a20886b944d26926db73b4",
+      "text_sha256": "f7dc9b743f314f4deb58c555cd2c93e5896acb17e704e846252ac13a28e88fc5"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-005/calibration/fitted_config.json": {
+      "sha256": "50709598a41eac1dc7edab12a92980118a501a5e374c8c73b776d3a422dcf326",
+      "text_sha256": "08e9b14a1f7486ac429380e4a787dc1a00c44bbe079bfb1528ba40055730097d"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-005/calibration/measurement.json": {
+      "sha256": "73515d0d887e043b84444faf8fa4a1e1324d4aef19315624d6961f1040539c24",
+      "text_sha256": "228d3ca28b6c678dce1000b9dada43e6d28f153565f76974609bfd99bad6d653"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-005/calibration/physics_recheck.json.gz": {
+      "sha256": "f56310b5e1608e2c61b220e2e0531c25ffdfd03baf51e6816f71fe21c4c9a75c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-005/calibration/residuals.csv": {
+      "sha256": "e9cdba7e5ed1246189f72eba7ccd784218815894b89d5312b3b56be494b98952",
+      "text_sha256": "c5d9c2b2887e0180c7a9cb0007588c2bdbca6910b0c9f92ae85e40de9b07f2b4"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-005/measurement.json": {
+      "sha256": "413d7fad69311756b59a56760a52a55579e99dbac8ad5d5d0f17da4b07195eca",
+      "text_sha256": "20911c1b9700b403d3e5ca318e3f31d0c84589eb878367c819db28b41cffdd4c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-005/physics_verification.json.gz": {
+      "sha256": "a96028c738763dc88269203267ad599fc68aaffb3e8896d16792a346ddb61dee"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-006/calibration/fit.json": {
+      "sha256": "47d4cf139c518e043d093a7915e7be23dbb3cedf7336cf0582d0bf9846692697",
+      "text_sha256": "64ac96419fe09c72356da481ea50b3c9d93b7a71815f884d827e51cc16e53a51"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-006/calibration/fitted_config.json": {
+      "sha256": "d1b62ca07279587af726de0a3ad24b55f2b2055702063150ffe75673568ccc56",
+      "text_sha256": "8f23602fc43326f14671dc75a167dafddeaf07591a2fd67300705d6db25cc81d"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-006/calibration/measurement.json": {
+      "sha256": "d4a605ae9035756e6ae02e72a8035557523c1783cfd4d11eebbdff7d1c8f61f6",
+      "text_sha256": "abbf0d9b746a87cced23045bba2d3d57368fc28a9d0980bf399d64f9edc2e8b5"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-006/calibration/physics_recheck.json.gz": {
+      "sha256": "dbbb207000dd6aad9762171f149b283bd0a0808e8df13468a1924ce05741b1fb"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-006/calibration/residuals.csv": {
+      "sha256": "79783c64348d0a7aa7e6823968b7c0c5ee10b83bfaefff4ba87f2103582c3d59",
+      "text_sha256": "273abbb057df09761038dd3540beb4b34ccf48cb3cd57ba8541818f21a82b072"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-006/measurement.json": {
+      "sha256": "d80344b0cbbb0cfd712ec672dced0fcbdc115f51c299d093eed3c737917fe580",
+      "text_sha256": "ab849998410b33bd101bedad493eed7f7365017b537df12d01c77e98f716117b"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/proposal-006/physics_verification.json.gz": {
+      "sha256": "a96028c738763dc88269203267ad599fc68aaffb3e8896d16792a346ddb61dee"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/round_01_hidden_truth.json.gz": {
+      "sha256": "cb67e6bb4db13c74364e41aab4cb7f14ff07ed985ff94f8f5f9e5cd028673f5c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/round_02_hidden_truth.json.gz": {
+      "sha256": "8566aabe6df3f3fe75e13fca48d78e322da3e61689fcd356bb7959f894cb9e81"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/round_03_hidden_truth.json.gz": {
+      "sha256": "f1f5945cf6ceb305ae7c70bc9f45d752964c0da0732efc02130a839f1f39df5f"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/round_04_hidden_truth.json.gz": {
+      "sha256": "08fd769f870a8b368ffe200c1d4745b6627caddf201854a817f1b2b31f8cb822"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/round_05_hidden_truth.json.gz": {
+      "sha256": "c357e1383e513daf5cf726a10717688a7fa37c0e811682413dbf4baf70f3c637"
+    },
+    "validation/one_layer/evidence/fabrication/principal/no_feedback/round_06_hidden_truth.json.gz": {
+      "sha256": "eecf36503c8297f583ab87fd412337db1cbc474e8673ea501d5cfcafb77a33b3"
+    },
+    "validation/one_layer/evidence/fabrication/principal/observable_spec.json": {
+      "sha256": "105dc126952b0ee0aadeb71d8d8cb283cf370c0626bed6bf2a3c6291f68591e0",
+      "text_sha256": "105dc126952b0ee0aadeb71d8d8cb283cf370c0626bed6bf2a3c6291f68591e0"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/campaign.json": {
+      "sha256": "b7f6cb9ddc7a1e027d61a8b040f6bbd3648c2b3efce1d3e8ba139daf9491cc57",
+      "text_sha256": "c2164ae511b3b455cc9de0d0447856bb17ada68194d9471d827980336631892c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-001/calibration/fit.json": {
+      "sha256": "6d2a49be2ffb74f4d784155d818eb39c916acb0bd142e784442ed48c3a28afaa",
+      "text_sha256": "7e71cf75405f17567ee2586a6da15e2dcbb49835a61a6c4b165fa160da019324"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-001/calibration/fitted_config.json": {
+      "sha256": "f3c18fed103daee9c5291b505bca3cb20edb653ef1b82c1dd2937b5560a0a30a",
+      "text_sha256": "34cf56d7a1cd6be000ab542774b09c6a02d35d9695797ac04adc14320b74bcc5"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-001/calibration/measurement.json": {
+      "sha256": "ba3e0d3643f65c15d2a77c1e486e3a74e97fbb387b7251bcd5c60ab04a3db73e",
+      "text_sha256": "f16c252ffdb71665feadddbd0dba2c55d6c8f8a4209ed7f2b42bfe1455c8659c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-001/calibration/physics_recheck.json.gz": {
+      "sha256": "1ee0536c92ca35ba3c82fe43e213df0d726a4a12488d1aeccb11ed634dda05b1"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-001/calibration/residuals.csv": {
+      "sha256": "474516792a0531b931610d2324b038162bb69895fee975ac3f08e432692b462d",
+      "text_sha256": "512e7397625cf3ecf8e20f3ecbdc3047b52301b939c542abdc3d0f77a18b19ce"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-001/measurement.json": {
+      "sha256": "76aee6f4a4d6696a9d40b3a632a7a18dd52e62c4797da0104c52fe66fc099a7d",
+      "text_sha256": "bc430a2559aa2d3aa27847eec87aa6fcd922a4a5ae7d789ce8fad24e26168021"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-001/physics_verification.json.gz": {
+      "sha256": "a96028c738763dc88269203267ad599fc68aaffb3e8896d16792a346ddb61dee"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-002/calibration/fit.json": {
+      "sha256": "af3aa7ed5aca094572d8a24b406c9178137ca749998c983a24459366ed40759b",
+      "text_sha256": "d1479763f95874ac13df3c11dbfda615e718d8a83720dac53fca5f4b05834d12"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-002/calibration/fitted_config.json": {
+      "sha256": "5401abf731e8fff313f8cb05960e23a52de44cf30f61d8e5f5beb89bb93a68c5",
+      "text_sha256": "c8ff51c01e838b93dfd61058a070b5a48082ada910400ecddc0d0440aedbc31e"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-002/calibration/measurement.json": {
+      "sha256": "32a75c863ad57a979fd1030684c08507d41af3f2d4fa3c9db560819a42367b6d",
+      "text_sha256": "fad650d581cfa86ef9ad383548074ae186382eb81ce2c010cb76e4f5de2764c0"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-002/calibration/physics_recheck.json.gz": {
+      "sha256": "e237b9253250a7f5df59395a4fbb2e4a2469a857987ef1115b697c7306c6f5f8"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-002/calibration/residuals.csv": {
+      "sha256": "2e7e38d978d0cbed5c227398db7d143ac9a564b4810428d8eef413d6101c5073",
+      "text_sha256": "1d44ea5f42a65323bf85de8321a417eb5bd3dc16c0d4be11b351f0f1c205eadf"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-002/measurement.json": {
+      "sha256": "0a746c79f8fc0f3e895e9f061c52b851c3f95e85394e2c85e66822516e66baae",
+      "text_sha256": "6588f466aca39e034fffbfe6384aba9e0a5412ba4a995297c1c5f072346ec2e7"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-002/physics_verification.json.gz": {
+      "sha256": "637fc6ec712f3a0a9081516d854fc53aca4037054bb982e5f7df0030ce58ec98"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-003/calibration/fit.json": {
+      "sha256": "6b4e5d51e2937778d86823784119efb23144bf89c84aa508772fc10043b060e9",
+      "text_sha256": "4b5daedaf18ec427f49cdaf7544fcb9daef410a048f7689de184d86bf89e20ad"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-003/calibration/fitted_config.json": {
+      "sha256": "19e914060c28e1a82c40ed13d2c57652b063e56bff9e99087d111ac197dd0314",
+      "text_sha256": "bca1e806e2cb1de13ba15b83c7fef3d304cf736693865fda907fcf897a9c2d1b"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-003/calibration/measurement.json": {
+      "sha256": "c66148ed54118a97a496600c609970443b60fb6b14247ccf4445f6276b169ef0",
+      "text_sha256": "38a0fe6ef6106d04e4a6bddda8026927f495a288d827b3ed27567680659cb5c9"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-003/calibration/physics_recheck.json.gz": {
+      "sha256": "5edac53fb97803b56ea9e67b5245873f3b482913454ba813c95a316afc1e7444"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-003/calibration/residuals.csv": {
+      "sha256": "49f7b6c0da6b9f58c209043f5a789895231747f0877dfd255fac1a377ed5bcc1",
+      "text_sha256": "5e744737b7776f2042ae8f158cf3c570f8e61d5b64d7300830a07c75cfc002e5"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-003/measurement.json": {
+      "sha256": "b9a7754d7c02e89f084e5016dbb833954ec1a344fe9dabeca3609573f9a6c42d",
+      "text_sha256": "072d2ba471f86de0af97ebd06659a5d920ad66a019563315faa4f882ba973599"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-003/physics_verification.json.gz": {
+      "sha256": "1d972433ccb2bde7ef4027527af3b50a616f14fa7990fd722898d1b74da0be29"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-004/calibration/fit.json": {
+      "sha256": "96c6f50e192d5820e913320e2315bff1cccfcff3bff216fcf41408f161635298",
+      "text_sha256": "1da87c49a49228543b8ac39a8c3b079080c949d0486e31e6fb6c02c3147a83cf"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-004/calibration/fitted_config.json": {
+      "sha256": "f2e005a1d3830411db3ab3f58c5a3d1ddd17f803d1951d93e3e9d1878bfafa10",
+      "text_sha256": "2470a6fb27367445dbb4a0b8bcdf7ae1c46b86596a4ad7753fb8a031e419cfbe"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-004/calibration/measurement.json": {
+      "sha256": "cc4458648c7cc9c16f0420f37655f94dd4e0e2ffadb3272308559982d9eed06d",
+      "text_sha256": "5e71c9409930ca7eb1193bdf73726ee8d4de988952c6a63df73d98645f4c1395"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-004/calibration/physics_recheck.json.gz": {
+      "sha256": "31886defab08597708c54ab3e300044efc1d57205759c820f7c519f8e61a0c10"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-004/calibration/residuals.csv": {
+      "sha256": "a2db5bc83e70a0f02a8eeed5b46df6ef715e597e2555a479105d6c074017103f",
+      "text_sha256": "990660dd455f208f667cef7df3fb7ec5c9fa0bb5331171fb520d04df7d79d314"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-004/measurement.json": {
+      "sha256": "2586c1b564267c98a642f9b5258bf523afb68b308afff0b4dc39fae5ef84c42d",
+      "text_sha256": "9367ee2ca50c3237a6ef8a1b6ad41e4db48b813d2b1e1e593d8f1f8c8fd5e62c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-004/physics_verification.json.gz": {
+      "sha256": "066eb3a4bbbfd6ce44675748af0b5520266374ddec25103bad3d5c26f2b4ffe8"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-005/calibration/fit.json": {
+      "sha256": "626946a6f84dd5550668332928ee31163845992185dd16d904b83e1ca06dd309",
+      "text_sha256": "03b732c93f676319c5f40012d25276bbb88a2e30121758c409dae06ac29e4d56"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-005/calibration/fitted_config.json": {
+      "sha256": "58042934e07c660eaed26f3b0882ea6dacf372f1ecacfe7332d93fe93bf8bdb0",
+      "text_sha256": "bfe3749b23a9899766bc74607106d6e4dddaf4d90ff8e29d9617fed335d89f85"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-005/calibration/measurement.json": {
+      "sha256": "df241515651d9a3e6d71bdd3fab2d80125d2362f1e4932dea675fd1fac737c62",
+      "text_sha256": "e7f9a4abcd1759d89e52b558b6c0fcaf39b75bb536f25a81cfcfe701b4b1d325"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-005/calibration/physics_recheck.json.gz": {
+      "sha256": "a5ab46a71526084286cd81b0383e64fc9a8b711e110971ef8daf1a9bd265b84b"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-005/calibration/residuals.csv": {
+      "sha256": "e84d63a130c18de96b3672d58316442fb268c6d5cdb533f777b08abe20b5ad9f",
+      "text_sha256": "f94009371e15e1e05a14bc291cdabac1b4932e3144d5e5e6445beff5ee9b7c62"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-005/measurement.json": {
+      "sha256": "45eac55f9d0499b6926a3bd4733f122c7de08897124908f662d3d07dacd05140",
+      "text_sha256": "a6cd895dae9f23ce8f2c2b76dc7090078f4abacd4587ceac6c97a670d12ebe84"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-005/physics_verification.json.gz": {
+      "sha256": "dce4089ac3b7cc2fb870b83862d659e3f25ec66caea0031488bf458fba0ce888"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-006/calibration/fit.json": {
+      "sha256": "2374ac26fabb18891c6fe3d36928b68cee9541f80ecbbe05ac8839e838209d86",
+      "text_sha256": "251eb6a47dec603dc6d884612f6b82765fedd8af6ab02d6e2a381383751d932f"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-006/calibration/fitted_config.json": {
+      "sha256": "ef072b279da316e651eed41e99b37f869cbed67b4913723ed76d9acafb3c9ff2",
+      "text_sha256": "69f8fb3d23bcb3373656d8feaf5a9c0833e0d78af49431e8e0dca5317c077b6d"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-006/calibration/measurement.json": {
+      "sha256": "d7af08f4e2b5b8daa797ea0549c81134c529f691d6e90388e5f2a1a2af93dca6",
+      "text_sha256": "46322e1440b934d696a9b9910577f5bb4ba4e509ff5adce4e8bb8fd8138189ae"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-006/calibration/physics_recheck.json.gz": {
+      "sha256": "b2dee542cae2bf40270e395903aee909a1858058718b72d2b3f4764718f9ecd6"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-006/calibration/residuals.csv": {
+      "sha256": "048b60b24f6c9265bc1a60d7a7ca65bb20f21eb05c198299bea61095f29df170",
+      "text_sha256": "ddf9a47f3e607873cf55637db83f5366622fa58cbaa654628b25f17acddeebeb"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-006/measurement.json": {
+      "sha256": "4c277712a99c2cde50d6f346711da8d6142338b42282f49af379b9878f26543e",
+      "text_sha256": "755687ccb901d61ba6359f09a306f3748e4970e767868a1fc66145d9f0bad658"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/proposal-006/physics_verification.json.gz": {
+      "sha256": "e435688ec535cad9e1df3339063db59e3b11da2947bc8bdf288fc265e9a21112"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/round_01_hidden_truth.json.gz": {
+      "sha256": "cb67e6bb4db13c74364e41aab4cb7f14ff07ed985ff94f8f5f9e5cd028673f5c"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/round_02_hidden_truth.json.gz": {
+      "sha256": "61cfda6f7840fac8543b7ae1592a67fd0824d0c70acef2626767d8b3932bde0f"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/round_03_hidden_truth.json.gz": {
+      "sha256": "b09106a4a4e60f456554211ffcfa786a74deef497b76b6d13a75d6662e06654e"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/round_04_hidden_truth.json.gz": {
+      "sha256": "1668132732f4968f22207fd18960be4e6734b6ebd7aea9373195a6d1405440ad"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/round_05_hidden_truth.json.gz": {
+      "sha256": "f6cdba5672c20fe34197b869254f366a7a5cab86108006e35eaf500cfe16fa7e"
+    },
+    "validation/one_layer/evidence/fabrication/principal/random/round_06_hidden_truth.json.gz": {
+      "sha256": "8bc64f7daf7a6af19c03a01add2c5cfe15fd2c65a8ab8031dc2e6af0e1b14228"
+    },
+    "validation/one_layer/evidence/fabrication/principal/target_hidden_truth.json.gz": {
+      "sha256": "57ac6117280a98caa0c78f93f9e9c96018e052ad8b655020383e631305b5f5c4"
+    },
+    "validation/one_layer/evidence/figures/calibration.png": {
+      "sha256": "00b3b3b5db1e84287bfa5341404401db8675183c9d1418c323ad9a8f6fef1e23"
+    },
+    "validation/one_layer/evidence/figures/campaign_comparison.png": {
+      "sha256": "c60b915b086d0de8ffbf62fa7abc313a99818037a1215242c7deef57547fed10"
+    },
+    "validation/one_layer/evidence/figures/campaign_detail.png": {
+      "sha256": "9693cb28d826a37cbcad0a0ff6c1648a17cae783dffbf0841838c0a7c063b11f"
+    },
+    "validation/one_layer/evidence/figures/campaign_uncertainty.png": {
+      "sha256": "801d2ea4849e9ec015573ec252aa46c27a8d0371c6e555ea82f01a7530da384e"
+    },
+    "validation/one_layer/evidence/figures/simulator.png": {
+      "sha256": "37de7c1a26ab28d13122a9ad5e6e82e32116dd186890b8ec3ccfd74831102b61"
+    },
+    "validation/one_layer/evidence/figures/surrogate.png": {
+      "sha256": "fb44ca9a4202fbc7a7efecf60f28808add7877fe5a9eec61dce0a94f2ebed614"
+    },
+    "validation/one_layer/evidence/inventory.json": {
+      "sha256": "d33e855c826d008c011493e69a98d4b493b41e541896bcdc679793c5d01aa8a1",
+      "text_sha256": "d33e855c826d008c011493e69a98d4b493b41e541896bcdc679793c5d01aa8a1"
+    },
+    "validation/one_layer/evidence/simulator/matrix.json": {
+      "sha256": "c43b560c820c38e59d6026e5d24039745382429921b39017663400416baa8244",
+      "text_sha256": "c43b560c820c38e59d6026e5d24039745382429921b39017663400416baa8244"
+    },
+    "validation/one_layer/evidence/simulator/meshes.json": {
+      "sha256": "5c04a9489e81c85c25f1658c9328d047e962745fec5d9c52d380d7aab5b8e966",
+      "text_sha256": "5c04a9489e81c85c25f1658c9328d047e962745fec5d9c52d380d7aab5b8e966"
+    },
+    "validation/one_layer/evidence/simulator/metrics.json": {
+      "sha256": "79e3251efaf9f1b98eda5b03daf66f43cbc42ee932c316a72a55e04cb61254eb",
+      "text_sha256": "79e3251efaf9f1b98eda5b03daf66f43cbc42ee932c316a72a55e04cb61254eb"
+    },
+    "validation/one_layer/evidence/simulator/raw/S01.json.gz": {
+      "sha256": "f1fc3b2be9a52ea4bfbc00d418df065bf2a7bba7b09fd282b94b1f76b75d12b0"
+    },
+    "validation/one_layer/evidence/simulator/raw/S02.json.gz": {
+      "sha256": "0cca61cec2503f786e0f5ff3726bc6714a916f616832f996e5fd38fbc4c4a7c1"
+    },
+    "validation/one_layer/evidence/simulator/raw/S03.json.gz": {
+      "sha256": "66ccfb7f32c90030dd68c98cdbdbc9d98edbad06f7d9bbbcd214f67acc6b267f"
+    },
+    "validation/one_layer/evidence/simulator/raw/S04.json.gz": {
+      "sha256": "6d9df77f849a1e84dc80cfee73ad5f093026adbf9fd29f56d781114bded495db"
+    },
+    "validation/one_layer/evidence/simulator/raw/S05.json.gz": {
+      "sha256": "c42ac6fe26d75592b342185d0d32085890979d8213e12a6711b315c211adedec"
+    },
+    "validation/one_layer/evidence/simulator/raw/S06.json.gz": {
+      "sha256": "47643346616fe2291128ce1ed7a3d7adae6f1e0453b38dad3f75de95e7cc0996"
+    },
+    "validation/one_layer/evidence/simulator/raw/S07.json.gz": {
+      "sha256": "e298e8e37f482cee3dfc6e536c10c5ee7ff8e2a20c673f2771c89d12fc2bf1b2"
+    },
+    "validation/one_layer/evidence/simulator/raw/S08.json.gz": {
+      "sha256": "e683a0f72f4477c76a13492b6200a4a036206a7e0845bc321c1a79a34856f820"
+    },
+    "validation/one_layer/evidence/simulator/raw/S09.json.gz": {
+      "sha256": "6d739aa42a00dda5afc5c4fd6f05610a67020c73f2b9ee69d27b2d9702833c9f"
+    },
+    "validation/one_layer/evidence/simulator/raw/S10.json.gz": {
+      "sha256": "f962bade75a84a4c32db739d13a8ec64f2979d409ce50f584fed7370d7c1df51"
+    },
+    "validation/one_layer/evidence/simulator/raw/S11.json.gz": {
+      "sha256": "a48d900145fb5f7905b29897d169b8ae2216caa19effcb8dabca091295159fb2"
+    },
+    "validation/one_layer/evidence/simulator/raw/S12.json.gz": {
+      "sha256": "a07470e9fcef85a1f5168d97637705ac432ddd1ba95111158829831d9b5db7cf"
+    },
+    "validation/one_layer/evidence/simulator/raw/S13.json.gz": {
+      "sha256": "fa14a97926c7f31d5adec36efb00a3f91b758c22e19c4a8e351063907c7230a2"
+    },
+    "validation/one_layer/evidence/simulator/raw/S14.json.gz": {
+      "sha256": "9d85ebdce5398335a562de913e7f274dd986946467657b75434284ddc4589bab"
+    },
+    "validation/one_layer/evidence/simulator/raw/S15.json.gz": {
+      "sha256": "745fd519d4d6c3a00e427ab5b4724dd7f737c136d99a6250db22c6f5bfb18531"
+    },
+    "validation/one_layer/evidence/simulator/raw/S16.json.gz": {
+      "sha256": "a99164dc04f788a2ec301a60da03086141aa49124199deda019b17d98728532b"
+    },
+    "validation/one_layer/evidence/simulator/raw/S17.json.gz": {
+      "sha256": "6bee185eff678bc0025da1b64e711d0c7287554c8729326522eabdb737e930d5"
+    },
+    "validation/one_layer/evidence/simulator/raw/S18.json.gz": {
+      "sha256": "261e361430be78ff8759dd5c34f22bb1f177ff7e33fbaeb85c9f2ac37fb30ace"
+    },
+    "validation/one_layer/evidence/simulator/raw/S18_mesh2.json.gz": {
+      "sha256": "a05eca1efa86fa8bf9b521e3934c6fd2a4d9996ae183f64cf69ed6cf23e8707f"
+    },
+    "validation/one_layer/evidence/simulator/raw/S18_mesh4.json.gz": {
+      "sha256": "8382418e08a0fc0427219c8e1b81883ae028b66241f02b514f9ba6f3792d1c95"
+    },
+    "validation/one_layer/evidence/simulator/raw/S19.json.gz": {
+      "sha256": "e5e84b91dd6d1d55832ca76fb53bda669f35a7c6b7adcc4aa35e1dba01851013"
+    },
+    "validation/one_layer/evidence/simulator/raw/S20.json.gz": {
+      "sha256": "09d712fff55e62878d92754fb6f75e7c159b0e0ea8b92758f6d84185420a465a"
+    },
+    "validation/one_layer/evidence/simulator/raw/S21.json.gz": {
+      "sha256": "633771c3148e57f0cf5250456c0444dccf63eb350e8a78dab66685947318cb34"
+    },
+    "validation/one_layer/evidence/simulator/raw/S21_mesh2.json.gz": {
+      "sha256": "39b127b965c0a3d2bacd21aebe1fabecd0aff2bacec708a8e4c95b9e61f07d0a"
+    },
+    "validation/one_layer/evidence/simulator/raw/S21_mesh4.json.gz": {
+      "sha256": "b196281b580455aa5d8c5c3764f8ae1e38ff2f15a26a48efa7e934966577dc23"
+    },
+    "validation/one_layer/evidence/simulator/raw/S22.json.gz": {
+      "sha256": "5b21a15042bab2c07891a9020862141d2095c0ccd3daf24fc8c4c03fa50c3fc3"
+    },
+    "validation/one_layer/evidence/simulator/raw/S23.json.gz": {
+      "sha256": "1a5f2a6bce2cca65ce53e979c34718fa979149906593297adca2f74dfd1a731d"
+    },
+    "validation/one_layer/evidence/simulator/raw/S24.json.gz": {
+      "sha256": "2f138b000bcb7d6513bf8b6cf5ad4294e9819e3fe207e629b996baa7ea89ae60"
+    },
+    "validation/one_layer/evidence/simulator/raw/S25.json.gz": {
+      "sha256": "607ad46e0110a2c5ecdde0a9b897c0de8fe91cfe5ade526d9bc06ac4c858e0be"
+    },
+    "validation/one_layer/evidence/simulator/raw/S26.json.gz": {
+      "sha256": "b7f7db87e55887ecde699576c97ad6d7710a4798e1589334c1abf263e296ca6d"
+    },
+    "validation/one_layer/evidence/simulator/raw/S27.json.gz": {
+      "sha256": "5b5e47badb1542ff617fcaa116474e7c876b740d0ccc02e56fe46c2be20631c2"
+    },
+    "validation/one_layer/evidence/simulator/raw/S28.json.gz": {
+      "sha256": "ec6685b5ca097afd5b9d2ad6f28a93d754ec0d02c8fe5212c7038cf08cde1d7e"
+    },
+    "validation/one_layer/evidence/simulator/raw/S29.json.gz": {
+      "sha256": "678a3b81b492076f42e0ef4fefe5ec8bc195eb15f2a5594748330aa245e18a15"
+    },
+    "validation/one_layer/evidence/simulator/raw/S29_mesh2.json.gz": {
+      "sha256": "02424196ad0ee6964dd9c4f6a7c915612ef2b8b96a3e7008e7a2b7509f461752"
+    },
+    "validation/one_layer/evidence/simulator/raw/S29_mesh4.json.gz": {
+      "sha256": "831002e1fd2aaca5254dfac793c3d4aa85d316f1c5bed1c9980b9d18255b443c"
+    },
+    "validation/one_layer/evidence/simulator/raw/S30.json.gz": {
+      "sha256": "9a6b2991d56abeef470fad824da382d4cf70b5e6ec06ac12f586e1dcb10b1a8a"
+    },
+    "validation/one_layer/evidence/simulator/raw/S31.json.gz": {
+      "sha256": "2816e18285fe5846beb45746fabdcd51e9d77c86f1b157447daeeb80e7fcead5"
+    },
+    "validation/one_layer/evidence/simulator/raw/S32.json.gz": {
+      "sha256": "67d6c67736d38b2004933ebd68f83474a7def1fbd000053ff4498d221c3d513b"
+    },
+    "validation/one_layer/evidence/simulator/raw/S33.json.gz": {
+      "sha256": "36e3349e17c8171918267a9eb4ae9b0f6324947a26f8c44ef1d8d15359ba21c8"
+    },
+    "validation/one_layer/evidence/simulator/raw/S33_mesh2.json.gz": {
+      "sha256": "52c725ade3ca9c79ca74123f337389046f1867d8acd18db1010147474cad340c"
+    },
+    "validation/one_layer/evidence/simulator/raw/S33_mesh4.json.gz": {
+      "sha256": "64298463a7eb7fe5ada5d45bbe7ba5a9bd808367ab5baa2a2288800c18d19d45"
+    },
+    "validation/one_layer/evidence/simulator/raw/S34.json.gz": {
+      "sha256": "b562d5d6890aa632bfd66486fd4ef09ab7e0e2490e1b418fe1d15523bb33732f"
+    },
+    "validation/one_layer/evidence/simulator/raw/S35.json.gz": {
+      "sha256": "ba078bc4a910b7d8d22ffe011d2d8863abeb2501c95ad660263a7454a5213a4d"
+    },
+    "validation/one_layer/evidence/simulator/raw/S35_mesh2.json.gz": {
+      "sha256": "44a1c62bb92c99d020513997c6a6afedc55b6d28c2810348382c2899acf8437b"
+    },
+    "validation/one_layer/evidence/simulator/raw/S35_mesh4.json.gz": {
+      "sha256": "c3711b52151266866c3e07c31a262be25bfe02bd57455bcb2e2fe42f636b4549"
+    },
+    "validation/one_layer/evidence/summary.json": {
+      "sha256": "33b775e74bc4e877c71b48d1bed1498d166168c4067cc0ead38a57777a4182d4",
+      "text_sha256": "33b775e74bc4e877c71b48d1bed1498d166168c4067cc0ead38a57777a4182d4"
+    },
+    "validation/one_layer/evidence/surrogate/final_test_access.json": {
+      "sha256": "f7fbc3f984a33edb7257abc3db1e135d8ac13c2218c3cd20e30d07caff6b7d3a",
+      "text_sha256": "f7fbc3f984a33edb7257abc3db1e135d8ac13c2218c3cd20e30d07caff6b7d3a"
+    },
+    "validation/one_layer/evidence/surrogate/final_test_configs.json": {
+      "sha256": "60ca377e8ebd5c80cb9488403956b2493dc786b502e65e589b8b3d5463de10c0",
+      "text_sha256": "60ca377e8ebd5c80cb9488403956b2493dc786b502e65e589b8b3d5463de10c0"
+    },
+    "validation/one_layer/evidence/surrogate/guards.json": {
+      "sha256": "87a197fc61634f88f19348aa136f739a3072fa7085d549c6329a604b8fc4f29a",
+      "text_sha256": "87a197fc61634f88f19348aa136f739a3072fa7085d549c6329a604b8fc4f29a"
+    },
+    "validation/one_layer/evidence/surrogate/metrics.json": {
+      "sha256": "e9964dd75d6870975a3939c2e709bd8ce6ad893d468a442abaacaebbdf031a87",
+      "text_sha256": "e9964dd75d6870975a3939c2e709bd8ce6ad893d468a442abaacaebbdf031a87"
+    },
+    "validation/one_layer/evidence/surrogate/overlays.json": {
+      "sha256": "546ad3909de5940a3f624bc73faa71854e557fc8738b608a55233f8734a6f352",
+      "text_sha256": "546ad3909de5940a3f624bc73faa71854e557fc8738b608a55233f8734a6f352"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U01.json.gz": {
+      "sha256": "4b15d52a5e88f82f42d178fbc8cb901cf119904576f136845786db84c6b02ce6"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U02.json.gz": {
+      "sha256": "e26c7b159ccba6dab3a88988d3b2cace84bdfc270f33bf2edf6fb06c3a80e2de"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U03.json.gz": {
+      "sha256": "88e1df8628bd08a7226c539088f60081233da0ea3447ff4b4a7ebe27e835b2e8"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U04.json.gz": {
+      "sha256": "f543ddf5940777d26ef40691c43ad476a609eea192490eb0b117aa93a9d338d0"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U05.json.gz": {
+      "sha256": "49de52447b5487a0dab4d26287618b88a744d44af9ba8db39dedfc2f4fe2afdd"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U06.json.gz": {
+      "sha256": "9828a4130a1bd6c0beaa3fc784785265d2faa2224418308fcd8e687842cbe9c7"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U07.json.gz": {
+      "sha256": "4175c056eba22795eba3a088bbc5d59c944f3e705df0b04b6d8bd2d616606664"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U08.json.gz": {
+      "sha256": "4aaf4582c67dd1940dec4dbe89757839066d8bcd196527946c2521c3619139ba"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U09.json.gz": {
+      "sha256": "8d355abfd0e93ba6c10a740b7f40c960c432db602c3be5053bb60895733fbdcd"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U10.json.gz": {
+      "sha256": "66306d821ba8205c13fab6404e82a51aafb30d47733d1c391693a1058824ff88"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U11.json.gz": {
+      "sha256": "bce8b2c5f584c7ceee1408c4d8fb4d9c174e55303e2ebc356d9a443c24d47dee"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U12.json.gz": {
+      "sha256": "02faf91722b52611e788555c3118c9fbe983adb89ddc6e4437b25e0a688eeee1"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U13.json.gz": {
+      "sha256": "ad53580119d701022957ec565659043aa1b909d1674fa9f271fa083d81a1caee"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U14.json.gz": {
+      "sha256": "139d57f4283246b9a08874b1b96fc33142113457391fd3a6cfdf51b3723ccd44"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U15.json.gz": {
+      "sha256": "59f7b20e4bf672f2dfeb085cf1eab16040cd92f168d6d40036153f2c282c883f"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U16.json.gz": {
+      "sha256": "143bdbad94fe79497dea8743fcccb974084cfbbdc5a5a9be2ce08c663df4ab55"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U17.json.gz": {
+      "sha256": "b6b73da4b465d7c720e5080e370eac14c490870d771daeb1a9ad064df9c68424"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U18.json.gz": {
+      "sha256": "ad0597fa027bd84943223006262f0fca0cd3bf344b682f35d4d1f6ead71e3d8f"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U19.json.gz": {
+      "sha256": "7619e5410814a805a99257042f9a0f66543c56a83fbfef4f82d01dbc98533d77"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U20.json.gz": {
+      "sha256": "efe403aa3c0494e886d11292f369196c3bb54418abf6e66bffc9a90fc06e7df0"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U21.json.gz": {
+      "sha256": "e6b02b87f99d63f5aef8f3c230a941cfa81a93c6e71b9e7312faef65c3db6f88"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U22.json.gz": {
+      "sha256": "95fb03f6f38c111151e2a00ba40b572b94ea298234d96a328c0c780fc6b3eac4"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U23.json.gz": {
+      "sha256": "bf3a4c0d1b4e8ed9ceeb13ecfd4282aa392fca470019293b54a51b2744f60288"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U24.json.gz": {
+      "sha256": "d47ec44a7df32ad1cf8ec86c65e3ee2adb8d87cfedc45540f8a4caa990b72a98"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U25.json.gz": {
+      "sha256": "2a8ddf22d1ba16bcb410cee1062003331e04e0c6f7ee9cc78274921cde2cdd45"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U26.json.gz": {
+      "sha256": "8f154ec9201959062fcf64d21c76b848a2c26f83c4012a8a315de5a0cc74949b"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U27.json.gz": {
+      "sha256": "b60462c32c7e3d24980b03fc2ee723bd06c1203fb1fc6f62f25aad6536cc27cb"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U28.json.gz": {
+      "sha256": "bd6e655e235979672ef0cd8f68a0d117398693977e36baf7f1d03bf323f70206"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U29.json.gz": {
+      "sha256": "516096452de7d5d76b98d40853051ea23bc26ad0e581774e22aff3b041cda180"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U30.json.gz": {
+      "sha256": "49719669d281470fdf7c9e869aeff6c12e9f6169066addf6adf5206082fea386"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U31.json.gz": {
+      "sha256": "bdd6a3c6dfd116a88b1dd0eb08f99f87cfab19583dc6044c0f6689200f2c7595"
+    },
+    "validation/one_layer/evidence/surrogate/raw/U32.json.gz": {
+      "sha256": "dd797e92ee42287420e1d59406c5814ce6726e08becfc15292865b36161356cf"
+    },
+    "validation/one_layer/manufacturing.py": {
+      "sha256": "513edaa6ccfd9fe8be20e8ec68eabff844731342dac31919812f3b79ec7ec09d",
+      "text_sha256": "513edaa6ccfd9fe8be20e8ec68eabff844731342dac31919812f3b79ec7ec09d"
+    },
+    "validation/one_layer/report.py": {
+      "sha256": "c08a653b7c199449aa5680273a779bdbae99e07c1cf59554e193a690c5a9039e",
+      "text_sha256": "c08a653b7c199449aa5680273a779bdbae99e07c1cf59554e193a690c5a9039e"
+    },
+    "validation/one_layer/run.py": {
+      "sha256": "5cde997230af29ec4e2a1e5deca0878f4f3620b8f6ca86cedc86cff8a5f935f6",
+      "text_sha256": "5cde997230af29ec4e2a1e5deca0878f4f3620b8f6ca86cedc86cff8a5f935f6"
+    },
+    "validation/one_layer/ui_contracts.cjs": {
+      "sha256": "91fd92f4a5da129db99e954823434b914087dee36f239b198a967cf79322a90f",
+      "text_sha256": "91fd92f4a5da129db99e954823434b914087dee36f239b198a967cf79322a90f"
     }
   },
   "repository": "ZhenwenWan/PDetector",

@@ -1,0 +1,72 @@
+{
+  "seed": 261228,
+  "budget": 6,
+  "scenarios": [
+    {
+      "id": "principal",
+      "target_values": [
+        102300000000000.0,
+        1.017
+      ],
+      "noise": 0.005,
+      "material_measurement": true,
+      "bias_unit": [
+        0.1,
+        0.17
+      ],
+      "drift_unit": [
+        0.004,
+        -0.003
+      ],
+      "scatter_unit": [
+        0.012,
+        0.015
+      ]
+    },
+    {
+      "id": "opposite_drift",
+      "target_values": [
+        98100000000000.0,
+        1.032
+      ],
+      "noise": 0.01,
+      "material_measurement": true,
+      "bias_unit": [
+        -0.09,
+        0.12
+      ],
+      "drift_unit": [
+        -0.003,
+        0.004
+      ],
+      "scatter_unit": [
+        0.015,
+        0.018
+      ]
+    },
+    {
+      "id": "iv_only_ambiguous",
+      "target_values": [
+        101100000000000.0,
+        0.993
+      ],
+      "noise": 0.01,
+      "material_measurement": false,
+      "bias_unit": [
+        0.11,
+        -0.13
+      ],
+      "drift_unit": [
+        0.003,
+        0.004
+      ],
+      "scatter_unit": [
+        0.015,
+        0.015
+      ]
+    }
+  ],
+  "transform": "unit_realized = unit_nominal + systematic_bias + (round-1)*drift + independent Gaussian scatter",
+  "measurement": "clean native current + independent Gaussian(max(abs(clean)*relative_noise,1e-10 A)); independent mobility measurement sigma 0.002",
+  "fairness": "same initial design, bounds, budget, simulator, per-round exogenous process/noise/material random draws for all strategies; no oracle inputs"
+}

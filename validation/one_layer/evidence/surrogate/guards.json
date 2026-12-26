@@ -1,0 +1,54 @@
+[
+  {
+    "change": {
+      "doping_cm3": 89000000000000.0
+    },
+    "reason": "doping_cm3 is outside the trained domain",
+    "fallback_engine": "physics"
+  },
+  {
+    "change": {
+      "mobility_scale": 1.101
+    },
+    "reason": "mobility_scale is outside the trained domain",
+    "fallback_engine": "physics"
+  },
+  {
+    "change": {
+      "ambient_K": 301
+    },
+    "reason": "A fixed design, material or operating condition differs from training",
+    "fallback_engine": "physics"
+  },
+  {
+    "change": {
+      "doping_type": "p"
+    },
+    "reason": "A fixed design, material or operating condition differs from training",
+    "fallback_engine": "physics"
+  },
+  {
+    "change": {
+      "thickness_um": 11
+    },
+    "reason": "A fixed design, material or operating condition differs from training",
+    "fallback_engine": "physics"
+  },
+  {
+    "change": {
+      "optical_power_W": 0
+    },
+    "reason": "A fixed design, material or operating condition differs from training",
+    "fallback_engine": "physics"
+  },
+  {
+    "change": {
+      "voltages_V": [
+        0,
+        0.15
+      ]
+    },
+    "reason": "Voltage points are outside the verified grid",
+    "fallback_engine": "physics"
+  }
+]

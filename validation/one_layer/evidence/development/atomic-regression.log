@@ -1,0 +1,6 @@
+test_windows_transient_reader_lock_keeps_atomic_campaign_save (pdetector.test_fabrication.FabricationTests.test_windows_transient_reader_lock_keeps_atomic_campaign_save) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 2.257s
+
+OK
