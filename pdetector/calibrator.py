@@ -77,6 +77,34 @@ def read_csv(path, sidecar=None):
     return spec
 
 
+def emulator_error_budget(model, observed, voltages):
+    """Fixed validation-only error budget; independent of calibration starts.
+
+    The larger absolute/relative validation RMS is a discrepancy estimate, not
+    calibrated Gaussian coverage. Validation-RMS ensemble spread is a separate
+    conservative component. Neither final-test labels nor fitted truth enter.
+    """
+    observed=np.asarray(observed,dtype=float)
+    prediction,ensemble=model.predict_units(model.arrays['heldout_x'])
+    references=model.arrays['heldout_current']
+    error=prediction-references
+    absolute=np.sqrt(np.mean(error**2,axis=0))
+    relative=np.sqrt(np.mean((error/np.maximum(abs(references),1e-10))**2,axis=0))
+    spread=np.sqrt(np.mean(ensemble**2,axis=0))
+    grid=np.asarray(model.meta['base_config']['voltages_V'])
+    ids=[int(np.argmin(abs(grid-v))) for v in voltages]
+    relative_component=np.maximum(abs(observed),1e-10)*relative[ids]
+    discrepancy=np.maximum(absolute[ids],relative_component)
+    return {'rule':'validation_fixed_error_budget_v2','current_floor_A':1e-10,
+        'validation_absolute_rms_A':absolute[ids].tolist(),
+        'validation_relative_rms':relative[ids].tolist(),
+        'relative_component_A':relative_component.tolist(),
+        'discrepancy_sigma_A':discrepancy.tolist(),
+        'validation_ensemble_rms_A':spread[ids].tolist(),
+        'emulator_sigma_A':np.hypot(discrepancy,spread[ids]).tolist(),
+        'scope':'Fixed empirical validation error budget; not calibrated coverage or an exact Gaussian likelihood'}
+
+
 def fit(spec,model_path,output,starts=5,progress=print,loss=None,profile=False):
     """Shared physical parameters across compatible condition-specific models and priors."""
     if type(starts) is not int or not 2<=starts<=12:raise ValueError('Use 2..12 calibration starting points')
@@ -98,17 +126,11 @@ def fit(spec,model_path,output,starts=5,progress=print,loss=None,profile=False):
             raise ValueError('Prior needs a shared parameter, finite mean and positive sigma')
     def configured(u,index=0):
         return validate(dict(prepared[index][0],**dict(zip(names,(lo+span*u).tolist()))))
-    effective=[];emulator=[]
+    effective=[];emulator=[];budgets=[]
     for index,(model,data) in enumerate(zip(models,prepared)):
         observed,sigma=data[1:3]
-        # Per-bias empirical validation error and ensemble spread. No test labels.
-        prediction=model.predict_units(model.arrays['heldout_x'])[0]
-        references=model.arrays['heldout_current']
-        relative=np.sqrt(np.mean(((prediction-references)/np.maximum(abs(references),1e-10))**2,axis=0))
-        grid=np.asarray(model.meta['base_config']['voltages_V'])
-        ids=[int(np.argmin(abs(grid-v))) for v in data[0]['voltages_V']]
-        ensemble=model.predict(configured((initial-lo)/span,index))[1]
-        uncertainty=np.sqrt((abs(observed)*relative[ids])**2+ensemble**2)
+        budget=emulator_error_budget(model,observed,data[0]['voltages_V'])
+        uncertainty=np.asarray(budget['emulator_sigma_A']);budgets.append(budget)
         emulator.append(uncertainty);effective.append(np.hypot(sigma,uncertainty))
     def residual(u,raw=False):
         parts=[(model.predict(configured(u,i))[0]-data[1])/(data[2] if raw else effective[i])
@@ -145,6 +167,9 @@ def fit(spec,model_path,output,starts=5,progress=print,loss=None,profile=False):
     alternatives=[s for s in solutions if 2*s.cost<=2*best.cost+1 and np.linalg.norm(s.x-best.x)>.05]
     nonunique=bool(rank<len(names) or alternatives or np.any(1.96*std>.5))
     bound=bool(np.any((best.x<.005)|(best.x>.995)))
+    condition_number=float(singular[0]/max(singular[-1],1e-30))
+    high_correlation=bool(len(names)>1 and np.any(abs(correlation-np.diag(np.diag(correlation)))>.95))
+    ill_conditioned=condition_number>20
     status='non_unique' if nonunique else ('bound_limited' if bound else 'identified')
     conditions=[];rechecks=[]
     for i,(model,data,item) in enumerate(zip(models,prepared,specs)):
@@ -153,6 +178,7 @@ def fit(spec,model_path,output,starts=5,progress=print,loss=None,profile=False):
         recheck=solve_curve(configured(best.x,i),progress=progress);physical=currents(recheck);rechecks.append(recheck)
         conditions.append({'conditions':item['conditions'],'voltage_V':data[0]['voltages_V'],
             'measured_current_A':data[1].tolist(),'sigma_A':data[2].tolist(),'effective_sigma_A':effective[i].tolist(),
+            'uncertainty_budget':budgets[i],
             'emulator_sigma_A':emulator[i].tolist(),'fitted_current_A':predicted.tolist(),
             'physics_current_A':physical.tolist(),'residual_A':(predicted-data[1]).tolist(),
             'weighted_residual':((predicted-data[1])/effective[i]).tolist(),
@@ -171,6 +197,10 @@ def fit(spec,model_path,output,starts=5,progress=print,loss=None,profile=False):
     locked=deepcopy(c)
     for name in names:locked.pop(name)
     result={'framework':'PDetector','engine':'trained_PINN_calibration','status':status,'non_unique':nonunique,
+        'bound_limited':bound,'high_correlation':high_correlation,'ill_conditioned':ill_conditioned,
+        'identifiability_warnings':(['Strong parameter correlation; local full rank does not establish global uniqueness'] if high_correlation else [])+
+            (['Scaled sensitivity condition number exceeds 20'] if ill_conditioned else [])+
+            (['Fit is limited by selected parameter bounds'] if bound else []),
         'candidate_only':bool(nonunique or status!='identified'),'loss':loss,
         'parameters':{name:{'value':float(value),'bounds':[float(a),float(b)],
             'local_1sigma':float(s*scale) if rank==len(names) else None,
@@ -181,13 +211,13 @@ def fit(spec,model_path,output,starts=5,progress=print,loss=None,profile=False):
         'chi_squared':chi2,'chi2_raw':chi2_raw,'chi2_effective':chi2,'chi2_prior':chi2_prior,
         'reduced_chi2_raw':chi2_raw/max(1,dof),'reduced_chi2_effective':chi2/max(1,dof),
         'degrees_of_freedom':dof,'scaled_jacobian_rank':rank,'singular_values':singular.tolist(),
-        'condition_number':float(singular[0]/max(singular[-1],1e-30)),
+        'condition_number':condition_number,
         'parameter_correlation':correlation.tolist(),'covariance_physical':(covariance*np.outer(span,span)).tolist(),
         'confidence_region_area95':float(np.pi*5.991*np.sqrt(max(0,np.linalg.det(covariance*np.outer(span,span))))) if len(names)==2 and rank==2 else None,
         'alternatives':[{'values':dict(zip(names,(lo+span*s.x).tolist())),'cost':float(s.cost)} for s in solutions],
         'physics_rechecked':True,'model_version':models[0].meta['version'],'solver_fingerprint':models[0].meta['solver_fingerprint'],
         'priors':priors,'second_measurement':'Use independently measured C-V/SEM geometry or a separately trained condition model and repeat the sensitivity audit.' if nonunique else None,
-        'uncertainty_scope':'Local Gaussian sensitivity including per-bias validation error and ensemble variance; robust-loss intervals approximate; no experimental or global uniqueness claim.',
+        'uncertainty_scope':'Local fixed-weight Gaussian sensitivity using a validation-only empirical discrepancy/ensemble budget; coverage uncalibrated; robust-loss intervals approximate; correlation/bounds are separate co-flags, not automatic proof of nonuniqueness.',
         'seconds':time.perf_counter()-started}
     out=Path(output);write_json(out/'fit.json',result)
     for i,r in enumerate(rechecks):write_json(out/('physics_recheck.json' if i==0 else f'physics_recheck_{i}.json'),r)
@@ -209,6 +239,6 @@ def fit(spec,model_path,output,starts=5,progress=print,loss=None,profile=False):
         np.savetxt(out/'likelihood_surface.csv',np.column_stack((lo[0]+span[0]*xx.ravel(),lo[1]+span[1]*yy.ravel(),delta.ravel())),delimiter=',',header=','.join(names)+',delta_chi2',comments='')
         fig,ax=plt.subplots(figsize=(6,5))
         contour=ax.contour(lo[0]+span[0]*xx,lo[1]+span[1]*yy,delta,levels=[2.30,5.991,9.21])
-        ax.clabel(contour);ax.plot(*(lo+span*best.x),'rx');ax.set(xlabel=names[0],ylabel=names[1],title='Joint objective contours (68%, 95%, 99% asymptotic)')
+        ax.clabel(contour);ax.plot(*(lo+span*best.x),'rx');ax.set(xlabel=names[0],ylabel=names[1],title='Diagnostic objective contours; coverage uncalibrated')
         fig.tight_layout();fig.savefig(out/'identifiability.png',dpi=180);plt.close(fig)
     return result

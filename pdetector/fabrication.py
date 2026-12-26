@@ -46,6 +46,14 @@ def checked_model(state):
     return model
 
 
+def forecast_covariance(state,round_number):
+    """Elapsed random-walk uncertainty since the last actually applied update."""
+    last=state.get('bias_update_round',max((e['round'] for e in state['experiments']
+        if e.get('feedback_update_applied',e.get('update_accepted',False))),default=0))
+    elapsed=max(1,round_number-last)
+    return np.array(state['bias_covariance_unit'])+elapsed*np.diag(np.array(state['process_drift_unit'])**2)
+
+
 def create(spec,model_path,output):
     model=load(model_path);c=validate(spec.get('config',model.meta['base_config']))
     if c.get('workspace')!='one_layer':raise ValueError('Measured fabrication feedback is available only in the one-layer workspace')
@@ -62,13 +70,24 @@ def create(spec,model_path,output):
     budget=spec.get('budget',6);tolerance=target.get('nrmse_tolerance',.02)
     if type(budget) is not int or not 1<=budget<=20:raise ValueError('Experiment budget must be 1..20')
     if not isinstance(tolerance,(int,float)) or not np.isfinite(tolerance) or not .001<=tolerance<=.5:raise ValueError('NRMSE tolerance must be .001..0.5')
-    state={'format':1,'kind':'measured_fabrication_feedback','base_config':c,'target':target,'options':options,
+    process={}
+    for key,default in [('process_scatter_unit',[.015,.015]),('process_drift_unit',[.01,.01])]:
+        value=spec.get(key,default)
+        if not isinstance(value,list) or len(value)!=2 or any(isinstance(v,bool) or not isinstance(v,(int,float)) for v in value) or not np.isfinite(value).all() or np.any((np.array(value)<0)|(np.array(value)>1)):
+            raise ValueError(key+' needs two finite unit-coordinate standard deviations in [0,1]')
+        process[key]=deepcopy(value)
+    plan=deepcopy(spec.get('measurement_plan'))
+    if plan is not None:
+        if not isinstance(plan,dict) or set(plan)!={'relative_sigma','absolute_floor_A'} or any(isinstance(v,bool) or not isinstance(v,(int,float)) for v in plan.values()) or not np.isfinite(list(plan.values())).all() or not 0<=plan['relative_sigma']<=1 or plan['absolute_floor_A']<1e-10:
+            raise ValueError('measurement_plan needs relative_sigma in [0,1] and absolute_floor_A >=1e-10 A')
+    state={'format':2,'kind':'measured_fabrication_feedback','base_config':c,'target':target,'options':options,
         'model_path':portable(model_path),'model_sha256':hashlib.sha256(Path(model_path).read_bytes()).hexdigest(),
         'budget':budget,'nrmse_tolerance':tolerance,'status':'ready','pending':None,'experiments':[],'history':[],
         'bias_mean_unit':[0.,0.],'bias_covariance_unit':(np.eye(2)*.25**2).tolist(),
-        'process_scatter_unit':[.015,.015], 'process_drift_unit':[.01,.01],
+        **process,'measurement_plan':plan,'bias_update_round':0,
+        'calibration_accepted_count':0,'feedback_update_applied_count':0,
         'scope':'Synthetic-capable nominal-material-to-response prototype; not a growth-recipe model or real-wafer validation',
-        'uncertainty_scope':'Local Gaussian bias approximation plus declared process scatter; predictive band is heuristic, not certified coverage',
+        'uncertainty_scope':'Latent-device band includes elapsed random-walk drift and process scatter. Observation band additionally needs a declared instrument plan. Both are local heuristic approximations, not certified coverage.',
         'stopping_rule':'Fixed experiment budget; record first tolerance crossing but retain all observations',
         'first_success_round':None}
     save(Path(output)/'campaign.json',state);return state
@@ -107,16 +126,22 @@ def propose(path,design=None,use_feedback=True):
     reference=solve_curve(estimated,progress=lambda _:None);verified=currents(reference)
     gate=errors(verified,predicted)
     if gate['rms_relative']>.02 or gate['maximum_relative']>.05:raise ValueError('Independent candidate physics verification failed; no fabrication recommendation issued')
-    cov=np.array(state['bias_covariance_unit'])+np.diag(np.array(state['process_scatter_unit'])**2)
+    cov=forecast_covariance(state,len(state['experiments'])+1)+np.diag(np.array(state['process_scatter_unit'])**2)
     delta=1e-5;jac=[]
     for j in range(2):
         lo=x.copy();hi=x.copy();lo[j]=max(0,x[j]-delta);hi[j]=min(1,x[j]+delta)
         jac.append((model.predict_units([hi])[0][0]-model.predict_units([lo])[0][0])/(hi[j]-lo[j]))
     jac=np.array(jac).T;sig=np.sqrt(np.maximum(0,np.einsum('ij,jk,ik->i',jac,cov,jac))+ensemble**2)
+    plan=state.get('measurement_plan')
+    instrument=np.maximum(abs(predicted)*plan['relative_sigma'],plan['absolute_floor_A']) if plan is not None else None
     ident=f"proposal-{len(state['experiments'])+1:03d}"
     state['pending']={'proposal_id':ident,'round':len(state['experiments'])+1,'nominal_config':nominal,
         'expected_material_config':estimated,'predicted_current_A':predicted.tolist(),
-        'predictive_sigma_A':sig.tolist(),'physics_verified_current_A':verified.tolist(),
+        'predictive_sigma_A':sig.tolist(),'latent_predictive_sigma_A':sig.tolist(),
+        'predictive_sigma_kind':'latent_device','predictive_covariance_unit':cov.tolist(),
+        'planned_instrument_sigma_A':instrument.tolist() if instrument is not None else None,
+        'observation_predictive_sigma_A':np.hypot(sig,instrument).tolist() if instrument is not None else None,
+        'physics_verified_current_A':verified.tolist(),
         'verification_error':gate,'expected_nrmse':objective(state['target']['current_A'],verified),
         'bias_used_unit':bias.tolist(),'feedback_used':bool(use_feedback),'screening_trials':screening}
     save(Path(path).parent/ident/'physics_verification.json',reference)
@@ -156,23 +181,31 @@ def ingest(path,measurement):
     names=list(model.meta['domain']);spans=np.array([b-a for a,b in model.meta['domain'].values()])
     inferred={n:result['parameters'][n]['value'] for n in names}
     old_mean=deepcopy(state['bias_mean_unit']);old_cov=deepcopy(state['bias_covariance_unit'])
-    if accepted:
+    applied=bool(accepted and pending['feedback_used'])
+    if applied:
         sample=np.array([(inferred[n]-pending['nominal_config'][n])/spans[j] for j,n in enumerate(names)])
         observation_cov=np.array(result['covariance_physical'])/np.outer(spans,spans)+np.diag(np.array(state['process_scatter_unit'])**2)
-        covariance=np.array(old_cov)+np.diag(np.array(state['process_drift_unit'])**2)
+        covariance=forecast_covariance(state,pending['round'])
         gain=covariance@np.linalg.pinv(covariance+observation_cov)
         mean=np.array(old_mean)+gain@(sample-np.array(old_mean));updated=(np.eye(2)-gain)@covariance
         state['bias_mean_unit']=mean.tolist();state['bias_covariance_unit']=((updated+updated.T)/2).tolist()
+        state['bias_update_round']=pending['round']
     error=objective(state['target']['current_A'],observed)
     entry={'round':pending['round'],'proposal':pending,'measurement':deepcopy(measurement),
         'inferred_properties':inferred,'calibration_status':result['status'],'calibration_non_unique':result['non_unique'],
-        'update_accepted':bool(accepted),'rollback_reason':None if accepted else 'Ambiguous, bounded, incompatible with response model, or poor fit; prior bias model retained',
+        'calibration_accepted':bool(accepted),'update_accepted':applied,'feedback_update_applied':applied,
+        'calibration_flags':{k:result[k] for k in ('bound_limited','high_correlation','ill_conditioned')},
+        'conditional_observation_sigma_A':np.hypot(pending.get('latent_predictive_sigma_A',pending['predictive_sigma_A']),sigma).tolist(),
+        'rollback_reason':None if applied else ('Feedback disabled; calibration retained for audit only' if accepted else 'Ambiguous, bounded, incompatible with response model, or poor fit; prior bias model retained'),
         'bias_before_unit':old_mean,'covariance_before_unit':old_cov,
         'bias_after_unit':deepcopy(state['bias_mean_unit']),'covariance_after_unit':deepcopy(state['bias_covariance_unit']),
         'objective_nrmse':error,'zero_bias_residual_A':float(observed[0]-state['target']['current_A'][0]),
         'zero_bias_residual_instrument_sigma':float((observed[0]-state['target']['current_A'][0])/sigma[0])}
     state['experiments'].append(entry);best=min(e['objective_nrmse'] for e in state['experiments'])
-    state['history'].append({'round':pending['round'],'current_nrmse':error,'best_nrmse':best,'update_accepted':bool(accepted)})
+    state['history'].append({'round':pending['round'],'current_nrmse':error,'best_nrmse':best,
+        'calibration_accepted':bool(accepted),'update_accepted':applied,'feedback_update_applied':applied})
+    state['calibration_accepted_count']=sum(e.get('calibration_accepted',e['update_accepted']) for e in state['experiments'])
+    state['feedback_update_applied_count']=sum(e.get('feedback_update_applied',e['update_accepted']) for e in state['experiments'])
     if error<=state['nrmse_tolerance'] and state['first_success_round'] is None:state['first_success_round']=pending['round']
     state['pending']=None;state['status']='budget_complete' if len(state['experiments'])>=state['budget'] else 'ready'
     save(directory/'measurement.json',measurement);save(path,state);return state

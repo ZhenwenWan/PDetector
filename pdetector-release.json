@@ -203,16 +203,16 @@
       "text_sha256": "1781c88c221be9827c38c377d1cc7f324a51696f40933b73af2602bc7f185e3a"
     },
     "pdetector/app.js": {
-      "sha256": "657e4f2329ef4b49350d38f2b6b03810a8989682d40a49b1e50673b033075f8f",
-      "text_sha256": "657e4f2329ef4b49350d38f2b6b03810a8989682d40a49b1e50673b033075f8f"
+      "sha256": "286847aff7a5a70f20d28865249320372f7c58ab7d65043881024c496824283a",
+      "text_sha256": "286847aff7a5a70f20d28865249320372f7c58ab7d65043881024c496824283a"
     },
     "pdetector/benchmarks.py": {
       "sha256": "e781e3181b37f0cf18a1305a320b72d6a437c7f25bfc317aa27712294d5103cf",
       "text_sha256": "e781e3181b37f0cf18a1305a320b72d6a437c7f25bfc317aa27712294d5103cf"
     },
     "pdetector/calibrator.py": {
-      "sha256": "68874cb68558f84fd8376b6b33783fbd6cf54a2062e52573b401420deca06459",
-      "text_sha256": "68874cb68558f84fd8376b6b33783fbd6cf54a2062e52573b401420deca06459"
+      "sha256": "d2de09d326b9de3fa7bee19357fb0b50a85e2ec99e0aa57e6a44cd9e0671c48d",
+      "text_sha256": "d2de09d326b9de3fa7bee19357fb0b50a85e2ec99e0aa57e6a44cd9e0671c48d"
     },
     "pdetector/config.py": {
       "sha256": "a6ec3ba97d34b3c93627e3e39f7571ae16ba3458c39e0f8cf54f9306586f103b",
@@ -267,12 +267,12 @@
       "text_sha256": "2c0fd9a3018856702c36d5d0f09429df11946f8163c7bb78057f17a1659ec7e6"
     },
     "pdetector/fabrication.py": {
-      "sha256": "9fe360248b71b66d9ca7a61a50735761566acb5af71ce90b490867eb39609ed7",
-      "text_sha256": "9fe360248b71b66d9ca7a61a50735761566acb5af71ce90b490867eb39609ed7"
+      "sha256": "bdc617da91243b1d3d203b4fe4517aa0f26c54b92778b5e4e933a07f726f85f8",
+      "text_sha256": "bdc617da91243b1d3d203b4fe4517aa0f26c54b92778b5e4e933a07f726f85f8"
     },
     "pdetector/i18n.js": {
-      "sha256": "e9f753a91be613e865554e2d53c42b41cb762603e437c90789df72572d827c6b",
-      "text_sha256": "e9f753a91be613e865554e2d53c42b41cb762603e437c90789df72572d827c6b"
+      "sha256": "86238a05bff4e0a5c4292c8cf6ea0cd3ff5e8df5e0ea8d35719ed9dd1baf4450",
+      "text_sha256": "86238a05bff4e0a5c4292c8cf6ea0cd3ff5e8df5e0ea8d35719ed9dd1baf4450"
     },
     "pdetector/inverse.py": {
       "sha256": "b374c24062e08fafe3a2adeb4d7d74363d2ee5766dfd9e90ca45c1227af12ac6",
@@ -2657,9 +2657,13 @@
       "sha256": "8c09c7ef290ee397a80f6afed4aafe9bcb56302e69056a0bc70a77667fdbb7ec",
       "text_sha256": "8c09c7ef290ee397a80f6afed4aafe9bcb56302e69056a0bc70a77667fdbb7ec"
     },
+    "pdetector/test_validation_r2.py": {
+      "sha256": "0e36ad8cf3c2ca3a706a6a0ef39eef4ea65544b1d25cf378df2d350f439695b4",
+      "text_sha256": "0e36ad8cf3c2ca3a706a6a0ef39eef4ea65544b1d25cf378df2d350f439695b4"
+    },
     "pdetector/testing.py": {
-      "sha256": "b28d9ac7dc8fa648c5b0dbc68df90ba0eab5a8c03b798bd1ed0809bd35da5f72",
-      "text_sha256": "b28d9ac7dc8fa648c5b0dbc68df90ba0eab5a8c03b798bd1ed0809bd35da5f72"
+      "sha256": "8cc5c25e1d015692f954606e58cd0bc6a8ea202ce68462cfc8580e43d5fa9a4f",
+      "text_sha256": "8cc5c25e1d015692f954606e58cd0bc6a8ea202ce68462cfc8580e43d5fa9a4f"
     },
     "pdetector/validation.py": {
       "sha256": "7bc9711abf5e940a0e2ef29cbdd0f2997a0daa243cd2c7715a39fbdde7f8df89",
@@ -2851,6 +2855,10 @@
     "validation/__init__.py": {
       "sha256": "e478ecf03d5164b3b81b288165c6851d21ba2773da016ce85a7012250e230786",
       "text_sha256": "e478ecf03d5164b3b81b288165c6851d21ba2773da016ce85a7012250e230786"
+    },
+    "validation/one_layer/ANTIGRAVITY_REVIEW_R2.md": {
+      "sha256": "da4d500333aa3beaf83c05fe980e8650e1db0e13afeb666a8df491bb309b510a",
+      "text_sha256": "da4d500333aa3beaf83c05fe980e8650e1db0e13afeb666a8df491bb309b510a"
     },
     "validation/one_layer/DEVELOPMENT.md": {
       "sha256": "ce1639b7e741735dcbec81729cf6df652523875c83fe423ef1e418dd8eb98a33",
@@ -5268,6 +5276,10 @@
     "validation/one_layer/manufacturing.py": {
       "sha256": "513edaa6ccfd9fe8be20e8ec68eabff844731342dac31919812f3b79ec7ec09d",
       "text_sha256": "513edaa6ccfd9fe8be20e8ec68eabff844731342dac31919812f3b79ec7ec09d"
+    },
+    "validation/one_layer/r2/PLAN_R2.md": {
+      "sha256": "f739e7967da31b8010dcd7af2454f01ce5d2d768a1842d97ef48131f3a703efe",
+      "text_sha256": "f739e7967da31b8010dcd7af2454f01ce5d2d768a1842d97ef48131f3a703efe"
     },
     "validation/one_layer/report.py": {
       "sha256": "3c01b567e83a5092827db369bea4ec8c60b414c14b291462a053b21f12032726",

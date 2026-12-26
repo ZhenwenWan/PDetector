@@ -463,7 +463,12 @@ const messages={
   "Measurement global NRMSE": "实测曲线整体 NRMSE",
   "Measured campaign creation": "创建实测任务",
   "Fabrication proposal": "制造规格推荐",
-  "Measured feedback update": "实测反馈更新"
+  "Measured feedback update": "实测反馈更新",
+  "High parameter correlation; local full rank is not global uniqueness.": "参数高度相关；局部满秩不代表全局唯一。",
+  "Ill-conditioned sensitivity.": "灵敏度矩阵条件较差。",
+  "Fit reaches a parameter bound.": "拟合达到参数边界。",
+  "Calibration accepted: {accepted}; feedback updates applied: {applied}.": "校准满足接受条件：{accepted} 次；实际应用反馈更新：{applied} 次。",
+  "Latent-device uncertainty and observation uncertainty are recorded separately; coverage is uncalibrated.": "器件潜在响应与观测不确定性分别记录；覆盖率尚未校准。"
 };
 let locale='en';
 const supported=['en','zh-CN'];
