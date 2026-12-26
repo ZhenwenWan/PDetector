@@ -1,0 +1,27 @@
+{
+  "head_sha": "304544e073372db02d9d17f8400a1ef126a53db2",
+  "run_id": 51938455907,
+  "url": "https://github.com/ZhenwenWan/PDetector/actions/runs/51938455907",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 160583291491,
+      "name": "tests",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T11:03:30Z",
+      "completed_at": "2026-12-26T11:04:42Z",
+      "html_url": "https://github.com/ZhenwenWan/PDetector/actions/runs/51938455907/job/160583291491"
+    },
+    {
+      "id": 160583291738,
+      "name": "windows-launcher",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T11:03:18Z",
+      "completed_at": "2026-12-26T11:04:30Z",
+      "html_url": "https://github.com/ZhenwenWan/PDetector/actions/runs/51938455907/job/160583291738"
+    }
+  ]
+}

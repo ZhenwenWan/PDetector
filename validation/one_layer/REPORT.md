@@ -368,9 +368,9 @@ Reproduce from repository root with Python 3.12 and requirements installed:
 python -m pip install -r pdetector/requirements.txt
 $env:OPENBLAS_NUM_THREADS='1'
 $env:OMP_NUM_THREADS='1'
-python -m validation.one_layer.run --output validation/one_layer/evidence
-python -m validation.one_layer.report
-python -m validation.one_layer.audit
+python -m validation.one_layer.run --output tmp/one-layer-reproduction/evidence
+python -m validation.one_layer.report --output tmp/one-layer-reproduction/evidence
+python -m validation.one_layer.audit --output tmp/one-layer-reproduction/evidence
 python -m pdetector test
 .\run_PDetector.ps1 --offline serve --no-browser --port 8781
 ```
@@ -380,6 +380,10 @@ cannot replace validation work with main. The actual launcher was exercised
 using an isolated local venv pointing at already installed compatible packages;
 first-install/download behavior is covered by launcher fixtures, not a new live
 network installation. User's original installed checkout was not modified.
+The ignored `tmp/one-layer-reproduction` output keeps reruns from changing the
+committed runtime evidence and invalidating its release-manifest hashes. The
+reproduced report is at `tmp/one-layer-reproduction/REPORT.md`. Default output
+refreshes tracked evidence for maintainers and needs a new release manifest.
 
 Artifacts: `evidence/inventory.json` binds model/dataset/physics/source hashes,
 dependency versions and seeds; each chapter has full configs, metrics and gzip
