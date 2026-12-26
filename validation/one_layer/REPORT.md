@@ -49,7 +49,12 @@ Nominal case coverage is complemented by boundary and simultaneous mixed cases.
 Largest dark analytical point-relative error: 7.52353e-15;
 largest native scaled residual among converged points: 8.7055e-11.
 Largest independent photon relative defect: 2.85278e-16;
-continuity defect: 1.61276e-07; coupled heat relative defect:
+continuity defect with the diagnostic 1e-10 A current floor: 1.61276e-07.
+The protocol's stricter particle-rate normalization (one particle/s floor,
+equivalently q A) was separately reconstructed on all 183 converged points:
+maximum 1.61276e-07, versus the unchanged 1e-5 limit; no failures.
+Both absolute and relative values are retained in `evidence/simulator/conservation_strict.json`.
+Largest coupled heat relative defect:
 4.44909e-06.
 All converged points meet the predeclared conservation/reference gates.
 

@@ -1,7 +1,7 @@
 {
   "files": {
     "inventory.json": {
-      "sha256": "9e3fffd751ec5364e4b6bad8e2a7b4b9ab45d6e9ee2b428a3b46d6bbf63f4842",
+      "sha256": "d4eb76f985c1b3119b832ba4790dee7e97bc0a7989c8a3ba0a7e9ecd2ec4513e",
       "bytes": 6894
     },
     "summary.json": {
@@ -99,6 +99,10 @@
     "figures/surrogate.png": {
       "sha256": "fb44ca9a4202fbc7a7efecf60f28808add7877fe5a9eec61dce0a94f2ebed614",
       "bytes": 121020
+    },
+    "simulator/conservation_strict.json": {
+      "sha256": "3bf110ea66620cb6d29ed2d1a83ca18a65c213a8c7cd56b9a4f52777bdfe520e",
+      "bytes": 38573
     },
     "simulator/matrix.json": {
       "sha256": "c43b560c820c38e59d6026e5d24039745382429921b39017663400416baa8244",
@@ -2665,6 +2669,6 @@
       "bytes": 34455
     }
   },
-  "total_bytes": 9840827,
+  "total_bytes": 9879400,
   "strategy": "Tracked compact gzip raw profiles; frozen existing bundles referenced by SHA; no external artifact dependency"
 }

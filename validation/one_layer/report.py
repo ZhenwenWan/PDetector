@@ -89,6 +89,7 @@ def make(out):
     ax[1].set(xlabel='Experiment number',ylabel='N / 1e14 cm⁻³ or mobility scale',title='Observable inference versus nominal specification');ax[1].legend(fontsize=7);save(fig,'campaign_detail.png')
     failed=[m for m in s if m['failures']];dark=[m for m in s if m['kind']=='dark_analytic']
     balances=[b for m in s for b in m['balances']]
+    strict=read(out/'simulator/conservation_strict.json')
     report=f'''# PDetector one-layer synthetic validation report
 
 Protocol v1: [PLAN.md](PLAN.md). Baseline official main: `{inv['baseline_commit']}`.
@@ -140,7 +141,12 @@ Nominal case coverage is complemented by boundary and simultaneous mixed cases.
 Largest dark analytical point-relative error: {max(m['current_error']['maximum_relative'] for m in dark):.6g};
 largest native scaled residual among converged points: {max(m['maximum_residual'] for m in s):.6g}.
 Largest independent photon relative defect: {max(b['photon_relative'] for b in balances):.6g};
-continuity defect: {max(b['continuity_relative'] for b in balances):.6g}; coupled heat relative defect:
+continuity defect with the diagnostic 1e-10 A current floor: {max(b['continuity_relative'] for b in balances):.6g}.
+The protocol's stricter particle-rate normalization (one particle/s floor,
+equivalently q A) was separately reconstructed on all {len(strict['points'])} converged points:
+maximum {strict['maximum']:.6g}, versus the unchanged 1e-5 limit; no failures.
+Both absolute and relative values are retained in `evidence/simulator/conservation_strict.json`.
+Largest coupled heat relative defect:
 {max(b['thermal_relative'] for b in balances if b['thermal_enforced']):.6g}.
 All converged points meet the predeclared conservation/reference gates.
 

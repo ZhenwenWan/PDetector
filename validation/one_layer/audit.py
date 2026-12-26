@@ -31,6 +31,8 @@ def audit(out):
     assert access['model_sha256']==inventory['model_sha256']
     assert access['configs_sha256']==hashlib.sha256((out/'surrogate/final_test_configs.json').read_bytes()).hexdigest()
     physics=read(out/'simulator/metrics.json');assert len(physics)>=30
+    strict=read(out/'simulator/conservation_strict.json')
+    assert strict['maximum']<=strict['threshold']==1e-5 and not strict['failed_points']
     assert [r['id'] for r in physics if r['failures']]==['S33']
     for row in physics:
         curve=read(out/f"simulator/raw/{row['id']}.json.gz")
@@ -70,6 +72,7 @@ def audit(out):
                 count+=1
     result={'artifact_files':len(ledger['files']),'source_files':len(inventory['source_sha256']),
         'unseen_devices':len(configs),'simulator_configs':len(physics),'audited_fabrication_observations':count,
+        'strict_continuity_maximum':strict['maximum'],
         'status':'passed','scope':'Hash, split, saved native outputs and provenance accounting; not independent real-wafer validation'}
     print(json.dumps(result,indent=2));return result
 

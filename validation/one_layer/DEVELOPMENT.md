@@ -88,3 +88,13 @@ colors. Log line endings/trailing whitespace are normalized for repository revie
 numeric raw JSON/gzip/CSV and all failure messages are retained. The final
 artifact and release manifests bind the resulting bytes. Release/CI status is
 recorded in RELEASE.md. No main merge or deployment.
+
+Additional conservation audit: distinguished the current-floor diagnostic from
+the initial protocol's stricter one-particle/s normalization. Independently
+reconstructed all 183 converged bias points using the saved native profiles;
+maximum strict relative defect 1.6127588330221984e-7, below the unchanged 1e-5
+gate. No failures. Retained per-point absolute/floored/strict values in
+`evidence/simulator/conservation_strict.json`; future simulator runs produce it
+automatically. Reproduction helper:
+`python -c "from pathlib import Path; from validation.one_layer.run import recheck_conservation; recheck_conservation(Path('validation/one_layer/evidence/simulator'))"`.
+This adds no solver labels, training or application behavior changes.

@@ -101,6 +101,7 @@ def balance(c,p):
     photons=c['optical_power_W']*(1-c['reflectance'])/(HC/(c['wavelength_nm']*1e-9))*(1-np.exp(-c['absorption_m_inv']*x[-1]))
     absorbed=float(np.dot(d.volume,d.generation)*area)
     return {'continuity_relative':float(defect/scale), 'continuity_absolute_A':float(defect),
+        'continuity_particle_relative':float(defect/max(abs(pair)*area,np.max(abs(jn))*area,np.max(abs(jp))*area,Q)),
         'current_spread_floor_relative':float(np.ptp(jn+jp)*area/max(np.max(abs(jn+jp))*area,1e-10)),
         'sg_vs_native_max_A':float(np.max(abs(np.column_stack([jn,jp])-edge[:,1:3]))*area),
         'photons_absorbed_s':absorbed,'photons_reference_s':float(photons),
@@ -109,6 +110,25 @@ def balance(c,p):
         'thermal_relative':float(thermal_defect/max(abs(source),abs(left)+abs(right),1e-12)),
         'independent_heat_source_W':source,'independent_heat_outflow_W':[float(left),float(right)],
         'thermal_enforced':not c['isothermal'], 'native_reconstructed_diagnostics':diag}
+
+
+def recheck_conservation(out):
+    """Retain the protocol's one-particle/s normalization as well as current-floor diagnostics."""
+    out=Path(out);rows=[]
+    for row in read(out/'matrix.json'):
+        curve=read(out/'raw'/(row['id']+'.json.gz'))
+        for p in curve['profiles']:
+            if p is None:continue
+            b=balance(curve['config'],p)
+            rows.append({'id':row['id'],'voltage_V':p['voltage_V'],
+                'absolute_A':b['continuity_absolute_A'],'current_floor_relative':b['continuity_relative'],
+                'particle_floor_relative':b['continuity_particle_relative']})
+    result={'definition':'absolute continuity defect / max(integrated pair current, individual carrier transport currents, q*1 particle/s)',
+        'threshold':1e-5,'maximum':max(r['particle_floor_relative'] for r in rows),
+        'failed_points':[r for r in rows if r['particle_floor_relative']>1e-5],
+        'scope':'Independent exported-profile SG/SRH reconstruction; failed solver points remain unavailable',
+        'points':rows}
+    write(out/'conservation_strict.json',result);return result
 
 
 def matrix():
@@ -152,6 +172,7 @@ def simulator(out):
         m['balances']=[balance(c,p) for p in r['profiles'] if p is not None]
         if m['maximum_residual']>1e-8:m['failures'].append('residual')
         if max(b['continuity_relative'] for b in m['balances'])>1e-5:m['failures'].append('continuity')
+        if max(b['continuity_particle_relative'] for b in m['balances'])>1e-5:m['failures'].append('particle_continuity')
         if max(b['current_spread_floor_relative'] for b in m['balances'])>1e-5:m['failures'].append('current_spread')
         if max(b['photon_relative'] for b in m['balances'])>1e-11:m['failures'].append('photon')
         if not c['isothermal'] and max(b['thermal_relative'] for b in m['balances'])>1e-4:m['failures'].append('heat_balance')
@@ -183,6 +204,7 @@ def simulator(out):
         last=comparisons[-1];gate='failure' not in last and last['current']['rms_relative']<=.01 and last['fields']['potential_max_V']<=.01 and last['fields']['carrier_log10_rms']<=.05 and last['fields']['temperature_max_K']<=.1
         meshes.append({'id':sid,'comparisons':comparisons,'passed':bool(gate)})
     write(out/'meshes.json',meshes)
+    recheck_conservation(out)
     return {'configurations':len(rows),'biases':sum(len(r['config']['voltages_V']) for r in rows),'failed_cases':[m['id'] for m in metrics if m['failures']],'mesh_failed':[m['id'] for m in meshes if not m['passed']]}
 
 

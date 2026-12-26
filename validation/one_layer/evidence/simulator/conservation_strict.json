@@ -1,0 +1,1290 @@
+{
+  "definition": "absolute continuity defect / max(integrated pair current, individual carrier transport currents, q*1 particle/s)",
+  "threshold": 1e-05,
+  "maximum": 1.6127588330221984e-07,
+  "failed_points": [],
+  "scope": "Independent exported-profile SG/SRH reconstruction; failed solver points remain unavailable",
+  "points": [
+    {
+      "id": "S01",
+      "voltage_V": 0.0,
+      "absolute_A": 6.260884118769315e-35,
+      "current_floor_relative": 6.260884118769315e-25,
+      "particle_floor_relative": 3.907736504144596e-16
+    },
+    {
+      "id": "S01",
+      "voltage_V": 0.01,
+      "absolute_A": 2.9577124863167873e-23,
+      "current_floor_relative": 7.471377277925048e-15,
+      "particle_floor_relative": 7.471377277925048e-15
+    },
+    {
+      "id": "S01",
+      "voltage_V": 0.1,
+      "absolute_A": 1.2679099563960373e-21,
+      "current_floor_relative": 3.2028243727214194e-14,
+      "particle_floor_relative": 3.2028243727214194e-14
+    },
+    {
+      "id": "S01",
+      "voltage_V": 0.5,
+      "absolute_A": 1.0714732025888932e-22,
+      "current_floor_relative": 5.413224291927289e-16,
+      "particle_floor_relative": 5.413224291927289e-16
+    },
+    {
+      "id": "S01",
+      "voltage_V": 1.0,
+      "absolute_A": 1.1071889760078556e-20,
+      "current_floor_relative": 2.79683255082749e-14,
+      "particle_floor_relative": 2.79683255082749e-14
+    },
+    {
+      "id": "S01",
+      "voltage_V": 2.0,
+      "absolute_A": 1.314340461841586e-20,
+      "current_floor_relative": 1.660055449523388e-14,
+      "particle_floor_relative": 1.660055449523388e-14
+    },
+    {
+      "id": "S02",
+      "voltage_V": 0.0,
+      "absolute_A": 7.460779060653627e-35,
+      "current_floor_relative": 7.460779060653627e-25,
+      "particle_floor_relative": 4.656652020961647e-16
+    },
+    {
+      "id": "S02",
+      "voltage_V": 0.01,
+      "absolute_A": 7.143154683921609e-21,
+      "current_floor_relative": 2.838309717140326e-15,
+      "particle_floor_relative": 2.838309717140326e-15
+    },
+    {
+      "id": "S02",
+      "voltage_V": 0.1,
+      "absolute_A": 9.280386565351041e-19,
+      "current_floor_relative": 3.687531984514007e-14,
+      "particle_floor_relative": 3.687531984514007e-14
+    },
+    {
+      "id": "S02",
+      "voltage_V": 0.5,
+      "absolute_A": 4.388754237801477e-19,
+      "current_floor_relative": 3.4877149804273144e-15,
+      "particle_floor_relative": 3.4877149804273144e-15
+    },
+    {
+      "id": "S02",
+      "voltage_V": 1.0,
+      "absolute_A": 8.923800283529672e-18,
+      "current_floor_relative": 3.5458435634344806e-14,
+      "particle_floor_relative": 3.5458435634344806e-14
+    },
+    {
+      "id": "S02",
+      "voltage_V": 2.0,
+      "absolute_A": 2.3918710596018055e-17,
+      "current_floor_relative": 4.752011660832035e-14,
+      "particle_floor_relative": 4.752011660832035e-14
+    },
+    {
+      "id": "S03",
+      "voltage_V": 0.0,
+      "absolute_A": 0.0,
+      "current_floor_relative": 0.0,
+      "particle_floor_relative": 0.0
+    },
+    {
+      "id": "S03",
+      "voltage_V": 0.01,
+      "absolute_A": 3.4287142482824045e-18,
+      "current_floor_relative": 2.7126672049273405e-15,
+      "particle_floor_relative": 2.7126672049273405e-15
+    },
+    {
+      "id": "S03",
+      "voltage_V": 0.1,
+      "absolute_A": 3.2915656783511086e-17,
+      "current_floor_relative": 2.6041605167319165e-15,
+      "particle_floor_relative": 2.6041605167319165e-15
+    },
+    {
+      "id": "S03",
+      "voltage_V": 0.5,
+      "absolute_A": 1.6018952967975394e-15,
+      "current_floor_relative": 2.5347162362858924e-14,
+      "particle_floor_relative": 2.5347162362858924e-14
+    },
+    {
+      "id": "S03",
+      "voltage_V": 1.0,
+      "absolute_A": 1.85790596067249e-15,
+      "current_floor_relative": 1.4699039361135997e-14,
+      "particle_floor_relative": 1.4699039361135997e-14
+    },
+    {
+      "id": "S03",
+      "voltage_V": 2.0,
+      "absolute_A": 1.1322985933525681e-14,
+      "current_floor_relative": 4.4791560887783426e-14,
+      "particle_floor_relative": 4.4791560887783426e-14
+    },
+    {
+      "id": "S04",
+      "voltage_V": 0.0,
+      "absolute_A": 4.7267912119030287e-29,
+      "current_floor_relative": 4.726791211903028e-19,
+      "particle_floor_relative": 2.950231024217414e-10
+    },
+    {
+      "id": "S04",
+      "voltage_V": 0.01,
+      "absolute_A": 1.1668343128918143e-20,
+      "current_floor_relative": 4.826327925030266e-15,
+      "particle_floor_relative": 4.826327925030266e-15
+    },
+    {
+      "id": "S04",
+      "voltage_V": 0.1,
+      "absolute_A": 5.351880069689276e-19,
+      "current_floor_relative": 2.2136757503937515e-14,
+      "particle_floor_relative": 2.2136757503937515e-14
+    },
+    {
+      "id": "S04",
+      "voltage_V": 0.5,
+      "absolute_A": 2.73817119864542e-18,
+      "current_floor_relative": 2.2651565819637268e-14,
+      "particle_floor_relative": 2.2651565819637268e-14
+    },
+    {
+      "id": "S04",
+      "voltage_V": 1.0,
+      "absolute_A": 1.842042442722109e-18,
+      "current_floor_relative": 7.619163048411167e-15,
+      "particle_floor_relative": 7.619163048411167e-15
+    },
+    {
+      "id": "S04",
+      "voltage_V": 2.0,
+      "absolute_A": 6.870320462140743e-18,
+      "current_floor_relative": 1.4208709468857154e-14,
+      "particle_floor_relative": 1.4208709468857154e-14
+    },
+    {
+      "id": "S05",
+      "voltage_V": 0.0,
+      "absolute_A": 6.260884118769315e-35,
+      "current_floor_relative": 6.260884118769315e-25,
+      "particle_floor_relative": 3.907736504144596e-16
+    },
+    {
+      "id": "S05",
+      "voltage_V": 0.01,
+      "absolute_A": 2.9577124863167873e-23,
+      "current_floor_relative": 7.472656499206895e-15,
+      "particle_floor_relative": 7.472656499206895e-15
+    },
+    {
+      "id": "S05",
+      "voltage_V": 0.1,
+      "absolute_A": 1.2054073529117227e-21,
+      "current_floor_relative": 3.096638523971143e-14,
+      "particle_floor_relative": 3.096638523971143e-14
+    },
+    {
+      "id": "S05",
+      "voltage_V": 0.5,
+      "absolute_A": 7.8574701523144855e-22,
+      "current_floor_relative": 5.4083466520322605e-15,
+      "particle_floor_relative": 5.4083466520322605e-15
+    },
+    {
+      "id": "S05",
+      "voltage_V": 1.0,
+      "absolute_A": 1.1786205228470344e-21,
+      "current_floor_relative": 6.2626280748383215e-15,
+      "particle_floor_relative": 6.2626280748383215e-15
+    },
+    {
+      "id": "S05",
+      "voltage_V": 2.0,
+      "absolute_A": 1.4286309367843098e-21,
+      "current_floor_relative": 6.917845904972117e-15,
+      "particle_floor_relative": 6.917845904972117e-15
+    },
+    {
+      "id": "S06",
+      "voltage_V": 0.0,
+      "absolute_A": 7.460779060653627e-35,
+      "current_floor_relative": 7.460779060653627e-25,
+      "particle_floor_relative": 4.656652020961647e-16
+    },
+    {
+      "id": "S06",
+      "voltage_V": 0.01,
+      "absolute_A": 6.857428496564741e-21,
+      "current_floor_relative": 2.724850986015811e-15,
+      "particle_floor_relative": 2.724850986015811e-15
+    },
+    {
+      "id": "S06",
+      "voltage_V": 0.1,
+      "absolute_A": 9.188954185396844e-19,
+      "current_floor_relative": 3.661058561616454e-14,
+      "particle_floor_relative": 3.661058561616454e-14
+    },
+    {
+      "id": "S06",
+      "voltage_V": 0.5,
+      "absolute_A": 3.2915656783511076e-19,
+      "current_floor_relative": 2.7869657002658434e-15,
+      "particle_floor_relative": 2.7869657002658434e-15
+    },
+    {
+      "id": "S06",
+      "voltage_V": 1.0,
+      "absolute_A": 4.461900141764836e-18,
+      "current_floor_relative": 2.2006076500629204e-14,
+      "particle_floor_relative": 2.2006076500629204e-14
+    },
+    {
+      "id": "S06",
+      "voltage_V": 2.0,
+      "absolute_A": 3.2915656783511082e-18,
+      "current_floor_relative": 1.1629644394270624e-14,
+      "particle_floor_relative": 1.1629644394270624e-14
+    },
+    {
+      "id": "S07",
+      "voltage_V": 0.0,
+      "absolute_A": 0.0,
+      "current_floor_relative": 0.0,
+      "particle_floor_relative": 0.0
+    },
+    {
+      "id": "S07",
+      "voltage_V": 0.01,
+      "absolute_A": 3.4287142482824045e-18,
+      "current_floor_relative": 2.712670164421304e-15,
+      "particle_floor_relative": 2.712670164421304e-15
+    },
+    {
+      "id": "S07",
+      "voltage_V": 0.1,
+      "absolute_A": 3.2915656783511086e-17,
+      "current_floor_relative": 2.604444612810971e-15,
+      "particle_floor_relative": 2.604444612810971e-15
+    },
+    {
+      "id": "S07",
+      "voltage_V": 0.5,
+      "absolute_A": 1.5872661160048677e-15,
+      "current_floor_relative": 2.5184090720168048e-14,
+      "particle_floor_relative": 2.5184090720168048e-14
+    },
+    {
+      "id": "S07",
+      "voltage_V": 1.0,
+      "absolute_A": 1.784760056709132e-15,
+      "current_floor_relative": 1.4273557334238765e-14,
+      "particle_floor_relative": 1.4273557334238765e-14
+    },
+    {
+      "id": "S07",
+      "voltage_V": 2.0,
+      "absolute_A": 9.947842939014552e-15,
+      "current_floor_relative": 4.103313559001661e-14,
+      "particle_floor_relative": 4.103313559001661e-14
+    },
+    {
+      "id": "S08",
+      "voltage_V": 0.0,
+      "absolute_A": 4.7267912119030287e-29,
+      "current_floor_relative": 4.726791211903028e-19,
+      "particle_floor_relative": 2.950231024217414e-10
+    },
+    {
+      "id": "S08",
+      "voltage_V": 0.01,
+      "absolute_A": 1.205728790145768e-20,
+      "current_floor_relative": 4.9873281340788046e-15,
+      "particle_floor_relative": 4.9873281340788046e-15
+    },
+    {
+      "id": "S08",
+      "voltage_V": 0.1,
+      "absolute_A": 5.382995651492438e-19,
+      "current_floor_relative": 2.2320132961851802e-14,
+      "particle_floor_relative": 2.2320132961851802e-14
+    },
+    {
+      "id": "S08",
+      "voltage_V": 0.5,
+      "absolute_A": 2.73817119864542e-18,
+      "current_floor_relative": 2.4003467463205652e-14,
+      "particle_floor_relative": 2.4003467463205652e-14
+    },
+    {
+      "id": "S08",
+      "voltage_V": 1.0,
+      "absolute_A": 2.0411821662623507e-18,
+      "current_floor_relative": 1.0311724144443091e-14,
+      "particle_floor_relative": 1.0311724144443091e-14
+    },
+    {
+      "id": "S08",
+      "voltage_V": 2.0,
+      "absolute_A": 1.3441931338942405e-18,
+      "current_floor_relative": 4.788348406026201e-15,
+      "particle_floor_relative": 4.788348406026201e-15
+    },
+    {
+      "id": "S09",
+      "voltage_V": 0.0,
+      "absolute_A": 6.260884118769315e-35,
+      "current_floor_relative": 6.260884118769315e-25,
+      "particle_floor_relative": 3.907736504144596e-16
+    },
+    {
+      "id": "S09",
+      "voltage_V": 0.01,
+      "absolute_A": 4.1819543291054536e-23,
+      "current_floor_relative": 3.4931461350279184e-13,
+      "particle_floor_relative": 3.4931461350279184e-13
+    },
+    {
+      "id": "S09",
+      "voltage_V": 0.1,
+      "absolute_A": 6.347920666382365e-23,
+      "current_floor_relative": 5.302356935589484e-14,
+      "particle_floor_relative": 5.302356935589484e-14
+    },
+    {
+      "id": "S09",
+      "voltage_V": 0.5,
+      "absolute_A": 1.8527557461427555e-22,
+      "current_floor_relative": 3.095178026575031e-14,
+      "particle_floor_relative": 3.095178026575031e-14
+    },
+    {
+      "id": "S09",
+      "voltage_V": 1.0,
+      "absolute_A": 1.4509532951720025e-22,
+      "current_floor_relative": 1.2119672995624803e-14,
+      "particle_floor_relative": 1.2119672995624803e-14
+    },
+    {
+      "id": "S09",
+      "voltage_V": 2.0,
+      "absolute_A": 9.821837690389134e-23,
+      "current_floor_relative": 4.102043167747501e-15,
+      "particle_floor_relative": 4.102043167747501e-15
+    },
+    {
+      "id": "S10",
+      "voltage_V": 0.0,
+      "absolute_A": 7.460779060653627e-35,
+      "current_floor_relative": 7.460779060653627e-25,
+      "particle_floor_relative": 4.656652020961647e-16
+    },
+    {
+      "id": "S10",
+      "voltage_V": 0.01,
+      "absolute_A": 2.794759270084348e-20,
+      "current_floor_relative": 3.701628922773544e-13,
+      "particle_floor_relative": 3.701628922773544e-13
+    },
+    {
+      "id": "S10",
+      "voltage_V": 0.1,
+      "absolute_A": 3.5144321044894725e-20,
+      "current_floor_relative": 4.654827936116847e-14,
+      "particle_floor_relative": 4.654827936116847e-14
+    },
+    {
+      "id": "S10",
+      "voltage_V": 0.5,
+      "absolute_A": 1.5029197454971217e-19,
+      "current_floor_relative": 3.981202429914929e-14,
+      "particle_floor_relative": 3.981202429914929e-14
+    },
+    {
+      "id": "S10",
+      "voltage_V": 1.0,
+      "absolute_A": 1.6343537916812804e-19,
+      "current_floor_relative": 2.1646842109423374e-14,
+      "particle_floor_relative": 2.1646842109423374e-14
+    },
+    {
+      "id": "S10",
+      "voltage_V": 2.0,
+      "absolute_A": 5.051638992469409e-19,
+      "current_floor_relative": 3.345421053274582e-14,
+      "particle_floor_relative": 3.345421053274582e-14
+    },
+    {
+      "id": "S11",
+      "voltage_V": 0.0,
+      "absolute_A": 0.0,
+      "current_floor_relative": 0.0,
+      "particle_floor_relative": 0.0
+    },
+    {
+      "id": "S11",
+      "voltage_V": 0.01,
+      "absolute_A": 6.428839215529509e-20,
+      "current_floor_relative": 2.743245310453367e-15,
+      "particle_floor_relative": 2.743245310453367e-15
+    },
+    {
+      "id": "S11",
+      "voltage_V": 0.1,
+      "absolute_A": 8.486067764498952e-18,
+      "current_floor_relative": 3.621083809799242e-14,
+      "particle_floor_relative": 3.621083809799242e-14
+    },
+    {
+      "id": "S11",
+      "voltage_V": 0.5,
+      "absolute_A": 2.4229580686263548e-17,
+      "current_floor_relative": 2.0677973538769736e-14,
+      "particle_floor_relative": 2.0677973538769736e-14
+    },
+    {
+      "id": "S11",
+      "voltage_V": 1.0,
+      "absolute_A": 5.89738850693915e-17,
+      "current_floor_relative": 2.5164703647444325e-14,
+      "particle_floor_relative": 2.5164703647444325e-14
+    },
+    {
+      "id": "S11",
+      "voltage_V": 2.0,
+      "absolute_A": 4.2058894762943047e-17,
+      "current_floor_relative": 8.973460212118818e-15,
+      "particle_floor_relative": 8.973460212118818e-15
+    },
+    {
+      "id": "S12",
+      "voltage_V": 0.0,
+      "absolute_A": 4.7267912119030287e-29,
+      "current_floor_relative": 4.726791211903028e-19,
+      "particle_floor_relative": 2.950231024217414e-10
+    },
+    {
+      "id": "S12",
+      "voltage_V": 0.01,
+      "absolute_A": 2.7955410253070306e-22,
+      "current_floor_relative": 5.005613839266513e-15,
+      "particle_floor_relative": 5.005613839266513e-15
+    },
+    {
+      "id": "S12",
+      "voltage_V": 0.1,
+      "absolute_A": 1.1473870743845032e-20,
+      "current_floor_relative": 2.054477672315875e-14,
+      "particle_floor_relative": 2.054477672315875e-14
+    },
+    {
+      "id": "S12",
+      "voltage_V": 0.5,
+      "absolute_A": 8.634573946608216e-20,
+      "current_floor_relative": 3.09216301617896e-14,
+      "particle_floor_relative": 3.09216301617896e-14
+    },
+    {
+      "id": "S12",
+      "voltage_V": 1.0,
+      "absolute_A": 1.0268141990376771e-19,
+      "current_floor_relative": 1.838583414992312e-14,
+      "particle_floor_relative": 1.838583414992312e-14
+    },
+    {
+      "id": "S12",
+      "voltage_V": 2.0,
+      "absolute_A": 4.200603533734067e-20,
+      "current_floor_relative": 3.760738796424706e-15,
+      "particle_floor_relative": 3.760738796424706e-15
+    },
+    {
+      "id": "S13",
+      "voltage_V": 0.0,
+      "absolute_A": 6.260884118769315e-35,
+      "current_floor_relative": 6.260884118769315e-25,
+      "particle_floor_relative": 3.907736504144596e-16
+    },
+    {
+      "id": "S13",
+      "voltage_V": 0.01,
+      "absolute_A": 4.1802103948564495e-23,
+      "current_floor_relative": 3.491690496633657e-13,
+      "particle_floor_relative": 3.491690496633657e-13
+    },
+    {
+      "id": "S13",
+      "voltage_V": 0.1,
+      "absolute_A": 6.347920666382365e-23,
+      "current_floor_relative": 5.3025168489497464e-14,
+      "particle_floor_relative": 5.3025168489497464e-14
+    },
+    {
+      "id": "S13",
+      "voltage_V": 0.5,
+      "absolute_A": 1.8527557461427555e-22,
+      "current_floor_relative": 3.097510863321771e-14,
+      "particle_floor_relative": 3.097510863321771e-14
+    },
+    {
+      "id": "S13",
+      "voltage_V": 1.0,
+      "absolute_A": 1.4509532951720025e-22,
+      "current_floor_relative": 1.2156170218079539e-14,
+      "particle_floor_relative": 1.2156170218079539e-14
+    },
+    {
+      "id": "S13",
+      "voltage_V": 2.0,
+      "absolute_A": 9.821837690389134e-23,
+      "current_floor_relative": 4.151234245198765e-15,
+      "particle_floor_relative": 4.151234245198765e-15
+    },
+    {
+      "id": "S14",
+      "voltage_V": 0.0,
+      "absolute_A": 7.460779060653627e-35,
+      "current_floor_relative": 7.460779060653627e-25,
+      "particle_floor_relative": 4.656652020961647e-16
+    },
+    {
+      "id": "S14",
+      "voltage_V": 0.01,
+      "absolute_A": 2.792973481413367e-20,
+      "current_floor_relative": 3.699263838006683e-13,
+      "particle_floor_relative": 3.699263838006683e-13
+    },
+    {
+      "id": "S14",
+      "voltage_V": 0.1,
+      "absolute_A": 3.543004723225159e-20,
+      "current_floor_relative": 4.6926940533660096e-14,
+      "particle_floor_relative": 4.6926940533660096e-14
+    },
+    {
+      "id": "S14",
+      "voltage_V": 0.5,
+      "absolute_A": 1.508634269244259e-19,
+      "current_floor_relative": 3.996808180375883e-14,
+      "particle_floor_relative": 3.996808180375883e-14
+    },
+    {
+      "id": "S14",
+      "voltage_V": 1.0,
+      "absolute_A": 1.6457828391755553e-19,
+      "current_floor_relative": 2.180842989525258e-14,
+      "particle_floor_relative": 2.180842989525258e-14
+    },
+    {
+      "id": "S14",
+      "voltage_V": 2.0,
+      "absolute_A": 5.051638992469409e-19,
+      "current_floor_relative": 3.3516852404890026e-14,
+      "particle_floor_relative": 3.3516852404890026e-14
+    },
+    {
+      "id": "S15",
+      "voltage_V": 0.0,
+      "absolute_A": 0.0,
+      "current_floor_relative": 0.0,
+      "particle_floor_relative": 0.0
+    },
+    {
+      "id": "S15",
+      "voltage_V": 0.01,
+      "absolute_A": 6.428839215529509e-20,
+      "current_floor_relative": 2.7432453124347926e-15,
+      "particle_floor_relative": 2.7432453124347926e-15
+    },
+    {
+      "id": "S15",
+      "voltage_V": 0.1,
+      "absolute_A": 8.457495145763264e-18,
+      "current_floor_relative": 3.608891869086986e-14,
+      "particle_floor_relative": 3.608891869086986e-14
+    },
+    {
+      "id": "S15",
+      "voltage_V": 0.5,
+      "absolute_A": 2.4000999736378053e-17,
+      "current_floor_relative": 2.048293530327137e-14,
+      "particle_floor_relative": 2.048293530327137e-14
+    },
+    {
+      "id": "S15",
+      "voltage_V": 1.0,
+      "absolute_A": 5.89738850693915e-17,
+      "current_floor_relative": 2.516488540956574e-14,
+      "particle_floor_relative": 2.516488540956574e-14
+    },
+    {
+      "id": "S15",
+      "voltage_V": 2.0,
+      "absolute_A": 4.1144570963401075e-17,
+      "current_floor_relative": 8.778638608858998e-15,
+      "particle_floor_relative": 8.778638608858998e-15
+    },
+    {
+      "id": "S16",
+      "voltage_V": 0.0,
+      "absolute_A": 4.7267912119030287e-29,
+      "current_floor_relative": 4.726791211903028e-19,
+      "particle_floor_relative": 2.950231024217414e-10
+    },
+    {
+      "id": "S16",
+      "voltage_V": 0.01,
+      "absolute_A": 2.7955410253070306e-22,
+      "current_floor_relative": 5.005613965737955e-15,
+      "particle_floor_relative": 5.005613965737955e-15
+    },
+    {
+      "id": "S16",
+      "voltage_V": 0.1,
+      "absolute_A": 1.1473870743845032e-20,
+      "current_floor_relative": 2.054482863136302e-14,
+      "particle_floor_relative": 2.054482863136302e-14
+    },
+    {
+      "id": "S16",
+      "voltage_V": 0.5,
+      "absolute_A": 8.595679469354261e-20,
+      "current_floor_relative": 3.0784287838598176e-14,
+      "particle_floor_relative": 3.0784287838598176e-14
+    },
+    {
+      "id": "S16",
+      "voltage_V": 1.0,
+      "absolute_A": 1.0268141990376771e-19,
+      "current_floor_relative": 1.8390478913493882e-14,
+      "particle_floor_relative": 1.8390478913493882e-14
+    },
+    {
+      "id": "S16",
+      "voltage_V": 2.0,
+      "absolute_A": 4.045025624718252e-20,
+      "current_floor_relative": 3.625110299359701e-15,
+      "particle_floor_relative": 3.625110299359701e-15
+    },
+    {
+      "id": "S17",
+      "voltage_V": 0.0,
+      "absolute_A": 2.0887070594577213e-20,
+      "current_floor_relative": 2.088707059457721e-10,
+      "particle_floor_relative": 4.6379220704602576e-08
+    },
+    {
+      "id": "S17",
+      "voltage_V": 0.1,
+      "absolute_A": 3.723567887759861e-21,
+      "current_floor_relative": 5.978547319214329e-15,
+      "particle_floor_relative": 5.978547319214329e-15
+    },
+    {
+      "id": "S17",
+      "voltage_V": 0.5,
+      "absolute_A": 7.015345230680648e-20,
+      "current_floor_relative": 3.01794097176772e-14,
+      "particle_floor_relative": 3.01794097176772e-14
+    },
+    {
+      "id": "S17",
+      "voltage_V": 1.0,
+      "absolute_A": 8.219705596316658e-21,
+      "current_floor_relative": 2.729724498077284e-15,
+      "particle_floor_relative": 2.729724498077284e-15
+    },
+    {
+      "id": "S17",
+      "voltage_V": 2.0,
+      "absolute_A": 5.170691564630826e-20,
+      "current_floor_relative": 1.564874103459251e-14,
+      "particle_floor_relative": 1.564874103459251e-14
+    },
+    {
+      "id": "S18",
+      "voltage_V": 0.0,
+      "absolute_A": 1.8122964715652847e-22,
+      "current_floor_relative": 3.915980931521469e-13,
+      "particle_floor_relative": 3.915980931521469e-13
+    },
+    {
+      "id": "S18",
+      "voltage_V": 0.1,
+      "absolute_A": 2.4350205131997455e-21,
+      "current_floor_relative": 9.177901354498053e-13,
+      "particle_floor_relative": 9.177901354498053e-13
+    },
+    {
+      "id": "S18",
+      "voltage_V": 0.5,
+      "absolute_A": 3.732019292869235e-23,
+      "current_floor_relative": 3.0779168083605616e-15,
+      "particle_floor_relative": 3.0779168083605616e-15
+    },
+    {
+      "id": "S18",
+      "voltage_V": 1.0,
+      "absolute_A": 3.29743087801736e-22,
+      "current_floor_relative": 1.3830126123084513e-14,
+      "particle_floor_relative": 1.3830126123084513e-14
+    },
+    {
+      "id": "S18",
+      "voltage_V": 2.0,
+      "absolute_A": 2.9911960238922017e-22,
+      "current_floor_relative": 6.333299832148931e-15,
+      "particle_floor_relative": 6.333299832148931e-15
+    },
+    {
+      "id": "S19",
+      "voltage_V": 0.0,
+      "absolute_A": 9.415124320576514e-20,
+      "current_floor_relative": 2.646450679095416e-12,
+      "particle_floor_relative": 2.646450679095416e-12
+    },
+    {
+      "id": "S19",
+      "voltage_V": 0.1,
+      "absolute_A": 1.4380063273069824e-20,
+      "current_floor_relative": 8.464464508280896e-15,
+      "particle_floor_relative": 8.464464508280896e-15
+    },
+    {
+      "id": "S19",
+      "voltage_V": 0.5,
+      "absolute_A": 1.758153591296997e-19,
+      "current_floor_relative": 2.078243971882103e-14,
+      "particle_floor_relative": 2.078243971882103e-14
+    },
+    {
+      "id": "S19",
+      "voltage_V": 1.0,
+      "absolute_A": 7.508348467137172e-20,
+      "current_floor_relative": 4.447555435124849e-15,
+      "particle_floor_relative": 4.447555435124849e-15
+    },
+    {
+      "id": "S19",
+      "voltage_V": 2.0,
+      "absolute_A": 9.277172145743277e-21,
+      "current_floor_relative": 2.760786583666633e-16,
+      "particle_floor_relative": 2.760786583666633e-16
+    },
+    {
+      "id": "S20",
+      "voltage_V": 0.0,
+      "absolute_A": 2.6375257222105643e-20,
+      "current_floor_relative": 2.637525722210564e-10,
+      "particle_floor_relative": 9.670934467495872e-10
+    },
+    {
+      "id": "S20",
+      "voltage_V": 0.1,
+      "absolute_A": 2.0016119134656777e-19,
+      "current_floor_relative": 5.225374760669095e-14,
+      "particle_floor_relative": 5.225374760669095e-14
+    },
+    {
+      "id": "S20",
+      "voltage_V": 0.5,
+      "absolute_A": 2.7256422727804176e-19,
+      "current_floor_relative": 1.427222381012908e-14,
+      "particle_floor_relative": 1.427222381012908e-14
+    },
+    {
+      "id": "S20",
+      "voltage_V": 1.0,
+      "absolute_A": 8.872046192077643e-20,
+      "current_floor_relative": 2.3436243262342025e-15,
+      "particle_floor_relative": 2.3436243262342025e-15
+    },
+    {
+      "id": "S20",
+      "voltage_V": 2.0,
+      "absolute_A": 2.8297664394202373e-19,
+      "current_floor_relative": 3.867356643726452e-15,
+      "particle_floor_relative": 3.867356643726452e-15
+    },
+    {
+      "id": "S21",
+      "voltage_V": 0.0,
+      "absolute_A": 9.649978718160213e-17,
+      "current_floor_relative": 5.260624437251148e-08,
+      "particle_floor_relative": 5.260624437251148e-08
+    },
+    {
+      "id": "S21",
+      "voltage_V": 0.1,
+      "absolute_A": 1.1184931438584317e-16,
+      "current_floor_relative": 5.535394578816413e-14,
+      "particle_floor_relative": 5.535394578816413e-14
+    },
+    {
+      "id": "S21",
+      "voltage_V": 0.5,
+      "absolute_A": 7.76380693166832e-18,
+      "current_floor_relative": 7.999515632723359e-16,
+      "particle_floor_relative": 7.999515632723359e-16
+    },
+    {
+      "id": "S21",
+      "voltage_V": 1.0,
+      "absolute_A": 4.299918436429308e-16,
+      "current_floor_relative": 2.467986474954573e-14,
+      "particle_floor_relative": 2.467986474954573e-14
+    },
+    {
+      "id": "S21",
+      "voltage_V": 2.0,
+      "absolute_A": 1.8624474416928845e-16,
+      "current_floor_relative": 7.125630966568152e-15,
+      "particle_floor_relative": 7.125630966568152e-15
+    },
+    {
+      "id": "S22",
+      "voltage_V": 0.0,
+      "absolute_A": 2.614255099575413e-20,
+      "current_floor_relative": 1.2527779858064734e-11,
+      "particle_floor_relative": 1.2527779858064734e-11
+    },
+    {
+      "id": "S22",
+      "voltage_V": 0.1,
+      "absolute_A": 2.886253036524118e-19,
+      "current_floor_relative": 4.616941124947704e-14,
+      "particle_floor_relative": 4.616941124947704e-14
+    },
+    {
+      "id": "S22",
+      "voltage_V": 0.5,
+      "absolute_A": 1.9153615905340404e-19,
+      "current_floor_relative": 6.129368948750652e-15,
+      "particle_floor_relative": 6.129368948750652e-15
+    },
+    {
+      "id": "S22",
+      "voltage_V": 1.0,
+      "absolute_A": 6.9120903716656e-19,
+      "current_floor_relative": 1.106011792630009e-14,
+      "particle_floor_relative": 1.106011792630009e-14
+    },
+    {
+      "id": "S22",
+      "voltage_V": 2.0,
+      "absolute_A": 1.0780069568882011e-18,
+      "current_floor_relative": 8.624883943275289e-15,
+      "particle_floor_relative": 8.624883943275289e-15
+    },
+    {
+      "id": "S23",
+      "voltage_V": 0.0,
+      "absolute_A": 4.582849280298117e-20,
+      "current_floor_relative": 4.582849280298117e-10,
+      "particle_floor_relative": 1.183297102283352e-07
+    },
+    {
+      "id": "S23",
+      "voltage_V": 0.1,
+      "absolute_A": 4.518777190487644e-20,
+      "current_floor_relative": 2.719969183769859e-14,
+      "particle_floor_relative": 2.719969183769859e-14
+    },
+    {
+      "id": "S23",
+      "voltage_V": 0.5,
+      "absolute_A": 8.940879297322572e-20,
+      "current_floor_relative": 2.776564695384936e-14,
+      "particle_floor_relative": 2.776564695384936e-14
+    },
+    {
+      "id": "S23",
+      "voltage_V": 1.0,
+      "absolute_A": 3.9468456494022666e-20,
+      "current_floor_relative": 1.1716943418736487e-14,
+      "particle_floor_relative": 1.1716943418736487e-14
+    },
+    {
+      "id": "S23",
+      "voltage_V": 2.0,
+      "absolute_A": 2.4920651815253452e-20,
+      "current_floor_relative": 7.310454589263549e-15,
+      "particle_floor_relative": 7.310454589263549e-15
+    },
+    {
+      "id": "S24",
+      "voltage_V": 0.0,
+      "absolute_A": 6.254445790629077e-22,
+      "current_floor_relative": 1.852676223775931e-12,
+      "particle_floor_relative": 1.852676223775931e-12
+    },
+    {
+      "id": "S24",
+      "voltage_V": 0.1,
+      "absolute_A": 2.0731890352163302e-22,
+      "current_floor_relative": 2.86253330527701e-14,
+      "particle_floor_relative": 2.86253330527701e-14
+    },
+    {
+      "id": "S24",
+      "voltage_V": 0.5,
+      "absolute_A": 4.86543703998212e-21,
+      "current_floor_relative": 1.3753874558755252e-13,
+      "particle_floor_relative": 1.3753874558755252e-13
+    },
+    {
+      "id": "S24",
+      "voltage_V": 1.0,
+      "absolute_A": 9.112405237897349e-22,
+      "current_floor_relative": 1.2936848667921461e-14,
+      "particle_floor_relative": 1.2936848667921461e-14
+    },
+    {
+      "id": "S24",
+      "voltage_V": 2.0,
+      "absolute_A": 1.4248640388064858e-21,
+      "current_floor_relative": 1.014948514881427e-14,
+      "particle_floor_relative": 1.014948514881427e-14
+    },
+    {
+      "id": "S25",
+      "voltage_V": 0.0,
+      "absolute_A": 2.3318772659766343e-20,
+      "current_floor_relative": 1.148578729051969e-11,
+      "particle_floor_relative": 1.148578729051969e-11
+    },
+    {
+      "id": "S25",
+      "voltage_V": 0.1,
+      "absolute_A": 7.699818496203854e-21,
+      "current_floor_relative": 1.5227990246695063e-15,
+      "particle_floor_relative": 1.5227990246695063e-15
+    },
+    {
+      "id": "S25",
+      "voltage_V": 0.5,
+      "absolute_A": 2.5402788038800494e-19,
+      "current_floor_relative": 1.0075135489173536e-14,
+      "particle_floor_relative": 1.0075135489173536e-14
+    },
+    {
+      "id": "S25",
+      "voltage_V": 1.0,
+      "absolute_A": 3.028753391878759e-20,
+      "current_floor_relative": 6.055175124654021e-16,
+      "particle_floor_relative": 6.055175124654021e-16
+    },
+    {
+      "id": "S25",
+      "voltage_V": 2.0,
+      "absolute_A": 2.8182870358245226e-19,
+      "current_floor_relative": 2.9061198397191344e-15,
+      "particle_floor_relative": 2.9061198397191344e-15
+    },
+    {
+      "id": "S26",
+      "voltage_V": 0.0,
+      "absolute_A": 1.3472084505803127e-19,
+      "current_floor_relative": 1.3472084505803126e-09,
+      "particle_floor_relative": 9.939680972013191e-08
+    },
+    {
+      "id": "S26",
+      "voltage_V": 0.1,
+      "absolute_A": 2.1405665616529827e-20,
+      "current_floor_relative": 1.1175297438900267e-14,
+      "particle_floor_relative": 1.1175297438900267e-14
+    },
+    {
+      "id": "S26",
+      "voltage_V": 0.5,
+      "absolute_A": 1.640582465393585e-20,
+      "current_floor_relative": 1.7142442292780965e-15,
+      "particle_floor_relative": 1.7142442292780965e-15
+    },
+    {
+      "id": "S26",
+      "voltage_V": 1.0,
+      "absolute_A": 1.1731372611307409e-19,
+      "current_floor_relative": 6.142881765994597e-15,
+      "particle_floor_relative": 6.142881765994597e-15
+    },
+    {
+      "id": "S26",
+      "voltage_V": 2.0,
+      "absolute_A": 6.379859650440399e-20,
+      "current_floor_relative": 1.6852937657434187e-15,
+      "particle_floor_relative": 1.6852937657434187e-15
+    },
+    {
+      "id": "S27",
+      "voltage_V": 0.0,
+      "absolute_A": 2.049000531155769e-17,
+      "current_floor_relative": 1.6127588330221984e-07,
+      "particle_floor_relative": 1.6127588330221984e-07
+    },
+    {
+      "id": "S27",
+      "voltage_V": 0.1,
+      "absolute_A": 3.167006013448349e-17,
+      "current_floor_relative": 3.130588240354717e-14,
+      "particle_floor_relative": 3.130588240354717e-14
+    },
+    {
+      "id": "S27",
+      "voltage_V": 0.5,
+      "absolute_A": 4.875514534945548e-17,
+      "current_floor_relative": 9.739422306504033e-15,
+      "particle_floor_relative": 9.739422306504033e-15
+    },
+    {
+      "id": "S27",
+      "voltage_V": 1.0,
+      "absolute_A": 7.338726163824668e-17,
+      "current_floor_relative": 7.561530412105787e-15,
+      "particle_floor_relative": 7.561530412105787e-15
+    },
+    {
+      "id": "S27",
+      "voltage_V": 2.0,
+      "absolute_A": 1.6093623346013993e-16,
+      "current_floor_relative": 9.237116468225565e-15,
+      "particle_floor_relative": 9.237116468225565e-15
+    },
+    {
+      "id": "S28",
+      "voltage_V": 0.0,
+      "absolute_A": 2.574500025648261e-19,
+      "current_floor_relative": 1.7412207283745163e-09,
+      "particle_floor_relative": 1.7412207283745163e-09
+    },
+    {
+      "id": "S28",
+      "voltage_V": 0.1,
+      "absolute_A": 6.688894690741032e-20,
+      "current_floor_relative": 2.1405597986137982e-14,
+      "particle_floor_relative": 2.1405597986137982e-14
+    },
+    {
+      "id": "S28",
+      "voltage_V": 0.5,
+      "absolute_A": 1.5016083069418695e-19,
+      "current_floor_relative": 9.611164913551234e-15,
+      "particle_floor_relative": 9.611164913551234e-15
+    },
+    {
+      "id": "S28",
+      "voltage_V": 1.0,
+      "absolute_A": 4.4005094010003164e-20,
+      "current_floor_relative": 1.408298154570217e-15,
+      "particle_floor_relative": 1.408298154570217e-15
+    },
+    {
+      "id": "S28",
+      "voltage_V": 2.0,
+      "absolute_A": 5.281512895207115e-19,
+      "current_floor_relative": 8.451271684779884e-15,
+      "particle_floor_relative": 8.451271684779884e-15
+    },
+    {
+      "id": "S29",
+      "voltage_V": 0.0,
+      "absolute_A": 2.1932928103420778e-18,
+      "current_floor_relative": 8.566496579173169e-10,
+      "particle_floor_relative": 8.566496579173169e-10
+    },
+    {
+      "id": "S29",
+      "voltage_V": 0.1,
+      "absolute_A": 9.452960718042911e-20,
+      "current_floor_relative": 3.765307906454589e-15,
+      "particle_floor_relative": 3.765307906454589e-15
+    },
+    {
+      "id": "S29",
+      "voltage_V": 0.5,
+      "absolute_A": 1.4357735334092972e-18,
+      "current_floor_relative": 1.215573435263508e-14,
+      "particle_floor_relative": 1.215573435263508e-14
+    },
+    {
+      "id": "S29",
+      "voltage_V": 1.0,
+      "absolute_A": 9.657840903910737e-19,
+      "current_floor_relative": 4.763101430699864e-15,
+      "particle_floor_relative": 4.763101430699864e-15
+    },
+    {
+      "id": "S30",
+      "voltage_V": 0.0,
+      "absolute_A": 3.8433386619106384e-18,
+      "current_floor_relative": 1.5734527740235772e-10,
+      "particle_floor_relative": 1.5734527740235772e-10
+    },
+    {
+      "id": "S30",
+      "voltage_V": 0.1,
+      "absolute_A": 1.3383459260512427e-17,
+      "current_floor_relative": 6.621316034463068e-14,
+      "particle_floor_relative": 6.621316034463068e-14
+    },
+    {
+      "id": "S30",
+      "voltage_V": 0.5,
+      "absolute_A": 2.220498742685505e-18,
+      "current_floor_relative": 2.2877392065838364e-15,
+      "particle_floor_relative": 2.2877392065838364e-15
+    },
+    {
+      "id": "S30",
+      "voltage_V": 1.0,
+      "absolute_A": 5.870369524453802e-18,
+      "current_floor_relative": 3.369683975570277e-15,
+      "particle_floor_relative": 3.369683975570277e-15
+    },
+    {
+      "id": "S31",
+      "voltage_V": 0.0,
+      "absolute_A": 2.7086602596078334e-18,
+      "current_floor_relative": 1.0579403149670236e-09,
+      "particle_floor_relative": 1.0579403149670236e-09
+    },
+    {
+      "id": "S31",
+      "voltage_V": 0.1,
+      "absolute_A": 8.663943477307794e-19,
+      "current_floor_relative": 3.4510295854025656e-14,
+      "particle_floor_relative": 3.4510295854025656e-14
+    },
+    {
+      "id": "S31",
+      "voltage_V": 0.5,
+      "absolute_A": 3.690153709713938e-19,
+      "current_floor_relative": 3.1242742362310973e-15,
+      "particle_floor_relative": 3.1242742362310973e-15
+    },
+    {
+      "id": "S31",
+      "voltage_V": 1.0,
+      "absolute_A": 2.093117878725512e-18,
+      "current_floor_relative": 1.0323567263471171e-14,
+      "particle_floor_relative": 1.0323567263471171e-14
+    },
+    {
+      "id": "S32",
+      "voltage_V": 0.0,
+      "absolute_A": 1.7317239189664868e-18,
+      "current_floor_relative": 7.08963239720055e-11,
+      "particle_floor_relative": 7.08963239720055e-11
+    },
+    {
+      "id": "S32",
+      "voltage_V": 0.1,
+      "absolute_A": 2.030289926867703e-18,
+      "current_floor_relative": 1.004471041462376e-14,
+      "particle_floor_relative": 1.004471041462376e-14
+    },
+    {
+      "id": "S32",
+      "voltage_V": 0.5,
+      "absolute_A": 3.479978437213072e-17,
+      "current_floor_relative": 3.58598648826918e-14,
+      "particle_floor_relative": 3.58598648826918e-14
+    },
+    {
+      "id": "S32",
+      "voltage_V": 1.0,
+      "absolute_A": 5.240417391561756e-17,
+      "current_floor_relative": 3.0096229887930724e-14,
+      "particle_floor_relative": 3.0096229887930724e-14
+    },
+    {
+      "id": "S33",
+      "voltage_V": 0.0,
+      "absolute_A": 4.058563586714078e-18,
+      "current_floor_relative": 1.5851930751121549e-09,
+      "particle_floor_relative": 1.5851930751121549e-09
+    },
+    {
+      "id": "S33",
+      "voltage_V": 0.1,
+      "absolute_A": 1.1303779999595001e-18,
+      "current_floor_relative": 4.6189348780972076e-14,
+      "particle_floor_relative": 4.6189348780972076e-14
+    },
+    {
+      "id": "S33",
+      "voltage_V": 0.5,
+      "absolute_A": 4.1834555077138913e-19,
+      "current_floor_relative": 4.96337907592472e-15,
+      "particle_floor_relative": 4.96337907592472e-15
+    },
+    {
+      "id": "S34",
+      "voltage_V": 0.0,
+      "absolute_A": 6.817069672600651e-18,
+      "current_floor_relative": 2.790890499591971e-10,
+      "particle_floor_relative": 2.790890499591971e-10
+    },
+    {
+      "id": "S34",
+      "voltage_V": 0.1,
+      "absolute_A": 4.491392441666078e-18,
+      "current_floor_relative": 2.222121693185423e-14,
+      "particle_floor_relative": 2.222121693185423e-14
+    },
+    {
+      "id": "S34",
+      "voltage_V": 0.5,
+      "absolute_A": 1.637475796725321e-17,
+      "current_floor_relative": 1.6879990538595454e-14,
+      "particle_floor_relative": 1.6879990538595454e-14
+    },
+    {
+      "id": "S34",
+      "voltage_V": 1.0,
+      "absolute_A": 2.0643725965477e-17,
+      "current_floor_relative": 1.1868928909377448e-14,
+      "particle_floor_relative": 1.1868928909377448e-14
+    },
+    {
+      "id": "S35",
+      "voltage_V": 0.0,
+      "absolute_A": 4.058563586714078e-18,
+      "current_floor_relative": 1.5851930751121549e-09,
+      "particle_floor_relative": 1.5851930751121549e-09
+    },
+    {
+      "id": "S35",
+      "voltage_V": 0.1,
+      "absolute_A": 1.1303779999595001e-18,
+      "current_floor_relative": 4.6189348780972076e-14,
+      "particle_floor_relative": 4.6189348780972076e-14
+    },
+    {
+      "id": "S35",
+      "voltage_V": 0.3,
+      "absolute_A": 1.1793789249732835e-18,
+      "current_floor_relative": 1.9016538196895787e-14,
+      "particle_floor_relative": 1.9016538196895787e-14
+    },
+    {
+      "id": "S35",
+      "voltage_V": 0.5,
+      "absolute_A": 4.1834555077138913e-19,
+      "current_floor_relative": 4.96337907592472e-15,
+      "particle_floor_relative": 4.96337907592472e-15
+    }
+  ]
+}
